@@ -1,0 +1,903 @@
+{
+  "schema": "agile-signals.intentions.library.v1",
+  "version": "1.1",
+  "generated_at": "2026-02-10T23:02:51Z",
+  "groups": [
+    {
+      "id": "delivery_flow",
+      "label_fr": "Delivery / Flow",
+      "label_en": "Delivery / Flow",
+      "order": 1
+    },
+    {
+      "id": "quality",
+      "label_fr": "Qualité",
+      "label_en": "Quality",
+      "order": 2
+    },
+    {
+      "id": "product",
+      "label_fr": "Produit",
+      "label_en": "Product",
+      "order": 3
+    },
+    {
+      "id": "culture_management",
+      "label_fr": "Culture / Management",
+      "label_en": "Culture / Management",
+      "order": 4
+    }
+  ],
+  "intentions": [
+    {
+      "id": "improve_predictability",
+      "group": "delivery_flow",
+      "order": 1,
+      "label_fr": "Améliorer la prédictibilité",
+      "label_en": "Improve predictability",
+      "recommended_metric_refs": [
+        "delivery_predictability",
+        "planned_vs_unplanned_work_ratio",
+        "throughput_variability"
+      ],
+      "i18n_key": "intentions.improve_predictability",
+      "actions_fr": [
+        "Stabiliser la taille des items (split) avant de mesurer",
+        "Clarifier les critères d’acceptation et la Definition of Done"
+      ],
+      "actions_en": [
+        "Stabilize item size (split) before measuring",
+        "Clarify acceptance criteria and Definition of Done"
+      ],
+      "follow_fr": [
+        "Comparer prédictions vs réalité à la Review",
+        "Ajuster le refinment selon les écarts"
+      ],
+      "follow_en": [
+        "Compare forecast vs actual in the Review",
+        "Adjust refinement based on gaps"
+      ]
+    },
+    {
+      "id": "shorten_feedback_loops",
+      "group": "delivery_flow",
+      "order": 2,
+      "label_fr": "Raccourcir les boucles de feedback",
+      "label_en": "Shorten feedback loops",
+      "recommended_metric_refs": [
+        "cycle_time",
+        "deployment_frequency",
+        "time_to_market"
+      ],
+      "i18n_key": "intentions.shorten_feedback_loops",
+      "actions_fr": [
+        "Réduire le batch size (livraisons plus petites et plus fréquentes)",
+        "Installer des feedbacks utilisateurs courts (tests, interviews)"
+      ],
+      "actions_en": [
+        "Reduce batch size (smaller, more frequent releases)",
+        "Set up short user feedback loops (tests, interviews)"
+      ],
+      "follow_fr": [
+        "Mesurer la Time to First Value sur les nouveaux items",
+        "Ajouter une étape de feedback systématique"
+      ],
+      "follow_en": [
+        "Measure Time to First Value on new items",
+        "Add a systematic feedback step"
+      ]
+    },
+    {
+      "id": "reduce_waiting_time",
+      "group": "delivery_flow",
+      "order": 3,
+      "label_fr": "Réduire l’attente",
+      "label_en": "Reduce waiting time",
+      "recommended_metric_refs": [
+        "queue_length",
+        "flow_efficiency",
+        "wip"
+      ],
+      "i18n_key": "intentions.reduce_waiting_time",
+      "actions_fr": [
+        "Cartographier les files d’attente et supprimer un goulot",
+        "Limiter le WIP et finir avant de commencer"
+      ],
+      "actions_en": [
+        "Map queues and remove one bottleneck",
+        "Limit WIP and finish before starting"
+      ],
+      "follow_fr": [
+        "Suivre le % de temps d’attente dans le cycle time",
+        "Revoir les policies WIP chaque sprint"
+      ],
+      "follow_en": [
+        "Track waiting time % within cycle time",
+        "Review WIP policies each sprint"
+      ]
+    },
+    {
+      "id": "deliver_value_faster",
+      "group": "delivery_flow",
+      "order": 4,
+      "label_fr": "Livrer plus vite de la valeur",
+      "label_en": "Deliver value faster",
+      "recommended_metric_refs": [
+        "time_to_market",
+        "deployment_frequency",
+        "cycle_time"
+      ],
+      "i18n_key": "intentions.deliver_value_faster",
+      "actions_fr": [
+        "Découper les stories en tranches de valeur plus petites",
+        "Automatiser un pas qui ralentit (tests, CI, déploiement)"
+      ],
+      "actions_en": [
+        "Slice stories into smaller value increments",
+        "Automate a slowing step (tests, CI, deployment)"
+      ],
+      "follow_fr": [
+        "Comparer lead time et cycle time (où ça bloque)",
+        "Vérifier si la fréquence de déploiement augmente"
+      ],
+      "follow_en": [
+        "Compare lead time vs cycle time (where it blocks)",
+        "Check whether deployment frequency increases"
+      ]
+    },
+    {
+      "id": "increase_stability",
+      "group": "quality",
+      "order": 5,
+      "label_fr": "Augmenter la stabilité",
+      "label_en": "Increase stability",
+      "recommended_metric_refs": [
+        "change_failure_rate",
+        "mttr",
+        "availability_uptime"
+      ],
+      "i18n_key": "intentions.increase_stability",
+      "actions_fr": [
+        "Identifier les sources d’instabilité (incidents, dépendances, WIP)",
+        "Réserver de la capacité pour le travail non planifié"
+      ],
+      "actions_en": [
+        "Identify instability sources (incidents, dependencies, WIP)",
+        "Reserve capacity for unplanned work"
+      ],
+      "follow_fr": [
+        "Suivre le ratio planifié vs non planifié",
+        "Inspecter les causes d’interruptions"
+      ],
+      "follow_en": [
+        "Track planned vs unplanned ratio",
+        "Inspect interruption causes"
+      ]
+    },
+    {
+      "id": "reduce_rework",
+      "group": "quality",
+      "order": 6,
+      "label_fr": "Réduire le retravail",
+      "label_en": "Reduce rework",
+      "recommended_metric_refs": [
+        "rework_rate",
+        "bug_fix_rate",
+        "change_failure_rate"
+      ],
+      "i18n_key": "intentions.reduce_rework",
+      "actions_fr": [
+        "Renforcer la qualité en amont (DoR, critères, exemples)",
+        "Ajouter une revue qualité ciblée sur les défauts récurrents"
+      ],
+      "actions_en": [
+        "Strengthen upstream quality (DoR, criteria, examples)",
+        "Add a quality review focused on recurring defects"
+      ],
+      "follow_fr": [
+        "Mesurer le taux de retravail par type",
+        "Mettre à jour la DoD selon les défauts"
+      ],
+      "follow_en": [
+        "Measure rework rate by type",
+        "Update DoD based on defects"
+      ]
+    },
+    {
+      "id": "improve_reliability",
+      "group": "quality",
+      "order": 7,
+      "label_fr": "Améliorer la fiabilité",
+      "label_en": "Improve reliability",
+      "recommended_metric_refs": [
+        "availability_uptime",
+        "automated_test_pass_rate",
+        "change_failure_rate"
+      ],
+      "i18n_key": "intentions.improve_reliability",
+      "actions_fr": [
+        "Définir des SLO simples (disponibilité, latence) et les suivre",
+        "Rendre l’alerte actionnable (réduire le bruit, clarifier la gravité)"
+      ],
+      "actions_en": [
+        "Define simple SLOs (availability, latency) and track them",
+        "Make alerts actionable (reduce noise, clarify severity)"
+      ],
+      "follow_fr": [
+        "Suivre MTTR + incident rate",
+        "Faire un post-mortem léger sur 1 incident/semaine"
+      ],
+      "follow_en": [
+        "Track MTTR + incident rate",
+        "Run a lightweight postmortem on 1 incident/week"
+      ]
+    },
+    {
+      "id": "focus_on_outcomes",
+      "group": "product",
+      "order": 8,
+      "label_fr": "Se concentrer sur l’impact",
+      "label_en": "Focus on outcomes",
+      "recommended_metric_refs": [
+        "customer_value_delivery_rate",
+        "feature_adoption_rate",
+        "business_roi"
+      ],
+      "i18n_key": "intentions.focus_on_outcomes",
+      "actions_fr": [
+        "Écrire un Outcome attendu (comportement/valeur) avant la solution",
+        "Définir un indicateur d’impact mesurable (usage, conversion, NPS)"
+      ],
+      "actions_en": [
+        "Write the expected outcome (behavior/value) before the solution",
+        "Define a measurable impact indicator (usage, conversion, NPS)"
+      ],
+      "follow_fr": [
+        "Revoir l’impact à Sprint+1",
+        "Stopper / pivoter si l’impact est nul"
+      ],
+      "follow_en": [
+        "Review impact at Sprint+1",
+        "Stop/pivot if impact is flat"
+      ]
+    },
+    {
+      "id": "validate_assumptions",
+      "group": "product",
+      "order": 9,
+      "label_fr": "Valider les hypothèses",
+      "label_en": "Validate assumptions",
+      "recommended_metric_refs": [
+        "business_hypothesis_validation_rate",
+        "a_b_testing_win_rate",
+        "feature_waste_ratio"
+      ],
+      "i18n_key": "intentions.validate_assumptions",
+      "actions_fr": [
+        "Formuler l’hypothèse + le test minimal (MVP / expérience)",
+        "Limiter le risque : tester sur un segment réduit"
+      ],
+      "actions_en": [
+        "Formulate the hypothesis + minimal test (MVP/experiment)",
+        "Reduce risk: test on a small segment"
+      ],
+      "follow_fr": [
+        "Mesurer le taux de validation d’hypothèses",
+        "Capitaliser l’apprentissage (ce qu’on garde / jette)"
+      ],
+      "follow_en": [
+        "Measure hypothesis validation rate",
+        "Capture learnings (keep/discard)"
+      ]
+    },
+    {
+      "id": "increase_user_value",
+      "group": "product",
+      "order": 10,
+      "label_fr": "Augmenter la valeur utilisateur",
+      "label_en": "Increase user value",
+      "recommended_metric_refs": [
+        "customer_value_delivery_rate",
+        "feature_adoption_rate",
+        "nps"
+      ],
+      "i18n_key": "intentions.increase_user_value",
+      "actions_fr": [
+        "Clarifier le 'job to be done' et le problème utilisateur",
+        "Prioriser par valeur : supprimer 1 item faible valeur"
+      ],
+      "actions_en": [
+        "Clarify the job-to-be-done and user problem",
+        "Prioritize by value: remove 1 low-value item"
+      ],
+      "follow_fr": [
+        "Mesurer usage/engagement sur la fonctionnalité livrée",
+        "Comparer valeur perçue vs effort"
+      ],
+      "follow_en": [
+        "Measure usage/engagement on delivered feature",
+        "Compare perceived value vs effort"
+      ]
+    },
+    {
+      "id": "enable_learning",
+      "group": "culture_management",
+      "order": 11,
+      "label_fr": "Favoriser l’apprentissage",
+      "label_en": "Enable learning",
+      "recommended_metric_refs": [
+        "safe_to_fail_experiments_rate",
+        "experiment_throughput",
+        "ebm_l_experimentation_l_inspection"
+      ],
+      "i18n_key": "intentions.enable_learning",
+      "actions_fr": [
+        "Instaurer une routine d’expérimentation (1 test / sprint)",
+        "Rendre visibles les apprentissages (log de décisions/expériences)"
+      ],
+      "actions_en": [
+        "Establish an experimentation routine (1 test/sprint)",
+        "Make learnings visible (decision/experiment log)"
+      ],
+      "follow_fr": [
+        "Suivre le throughput d’expériences",
+        "Mesurer le taux d’expériences 'safe-to-fail'"
+      ],
+      "follow_en": [
+        "Track experiment throughput",
+        "Measure safe-to-fail experiments rate"
+      ]
+    },
+    {
+      "id": "increase_trust",
+      "group": "culture_management",
+      "order": 12,
+      "label_fr": "Augmenter la confiance",
+      "label_en": "Increase trust",
+      "recommended_metric_refs": [
+        "psychological_safety_score",
+        "participation_rate_in_meetings",
+        "alignment_gap"
+      ],
+      "i18n_key": "intentions.increase_trust",
+      "actions_fr": [
+        "Rendre les engagements explicites (ce qui est promis vs exploré)",
+        "Partager les métriques + leurs limites (anti-gaming)"
+      ],
+      "actions_en": [
+        "Make commitments explicit (promised vs explored)",
+        "Share metrics + their limits (anti-gaming)"
+      ],
+      "follow_fr": [
+        "Mesurer la confiance perçue (pulse survey)",
+        "Inspecter les causes de rupture de confiance"
+      ],
+      "follow_en": [
+        "Measure perceived trust (pulse survey)",
+        "Inspect trust breaks"
+      ]
+    },
+    {
+      "id": "reduce_control",
+      "group": "culture_management",
+      "order": 13,
+      "label_fr": "Réduire le contrôle excessif",
+      "label_en": "Reduce excessive control",
+      "recommended_metric_refs": [
+        "decision_autonomy_index",
+        "alignment_gap",
+        "meeting_efficiency_score"
+      ],
+      "i18n_key": "intentions.reduce_control",
+      "actions_fr": [
+        "Passer d’un pilotage 'command & control' à des objectifs clairs",
+        "Définir des garde-fous (policies) plutôt que des validations"
+      ],
+      "actions_en": [
+        "Move from command-and-control to clear goals",
+        "Use guardrails (policies) instead of approvals"
+      ],
+      "follow_fr": [
+        "Mesurer le niveau d’autonomie décisionnelle",
+        "Observer la réduction des handoffs"
+      ],
+      "follow_en": [
+        "Measure decision autonomy level",
+        "Observe reduced handoffs"
+      ]
+    },
+    {
+      "id": "improve_transparency",
+      "group": "culture_management",
+      "order": 14,
+      "label_fr": "Améliorer la transparence",
+      "label_en": "Improve transparency",
+      "recommended_metric_refs": [
+        "participation_rate_in_meetings",
+        "meeting_efficiency_score",
+        "alignment_gap"
+      ],
+      "i18n_key": "intentions.improve_transparency",
+      "actions_fr": [
+        "Rendre le flux visible (WIP, blocages, files)",
+        "Rendre les décisions visibles (pourquoi, options, trade-offs)"
+      ],
+      "actions_en": [
+        "Make flow visible (WIP, blockers, queues)",
+        "Make decisions visible (why, options, trade-offs)"
+      ],
+      "follow_fr": [
+        "Mesurer la fraîcheur du backlog (churn, santé)",
+        "Revue hebdo des blocages"
+      ],
+      "follow_en": [
+        "Measure backlog freshness/health",
+        "Weekly blocker review"
+      ]
+    },
+    {
+      "id": "support_autonomy",
+      "group": "culture_management",
+      "order": 15,
+      "label_fr": "Soutenir l’autonomie",
+      "label_en": "Support autonomy",
+      "recommended_metric_refs": [
+        "decision_autonomy_index",
+        "psychological_safety_score",
+        "interruptions_context_switching_rate"
+      ],
+      "i18n_key": "intentions.support_autonomy",
+      "actions_fr": [
+        "Clarifier le 'why' (objectif) et laisser le 'how' à l’équipe",
+        "Définir le niveau de délégation sur 2 décisions clés"
+      ],
+      "actions_en": [
+        "Clarify the why (goal) and let the team own the how",
+        "Set delegation levels for 2 key decisions"
+      ],
+      "follow_fr": [
+        "Mesurer l’autonomie décisionnelle + l’engagement",
+        "Inspecter les décisions encore bloquées"
+      ],
+      "follow_en": [
+        "Measure decision autonomy + engagement",
+        "Inspect remaining blocked decisions"
+      ]
+    },
+    {
+      "id": "reduce_batch_size",
+      "group": "delivery_flow",
+      "order": 16,
+      "label_fr": "Réduire le batch size",
+      "label_en": "Reduce batch size",
+      "recommended_metric_refs": [
+        "batch_size",
+        "deployment_frequency",
+        "cycle_time"
+      ],
+      "actions_fr": [
+        "Découper les items jusqu’à livrer en moins de 1–2 jours",
+        "Mettre une policy : pas de merge sans livraison possible"
+      ],
+      "actions_en": [
+        "Slice items until they can ship within 1–2 days",
+        "Adopt a policy: no merge unless it can be shipped"
+      ],
+      "follow_fr": [
+        "Vérifier si la fréquence de déploiement augmente",
+        "Mesurer la baisse du cycle time"
+      ],
+      "follow_en": [
+        "Check if deployment frequency increases",
+        "Measure cycle time reduction"
+      ],
+      "i18n_key": "intentions.reduce_batch_size"
+    },
+    {
+      "id": "limit_wip",
+      "group": "delivery_flow",
+      "order": 17,
+      "label_fr": "Limiter le WIP",
+      "label_en": "Limit WIP",
+      "recommended_metric_refs": [
+        "wip",
+        "cycle_time",
+        "throughput"
+      ],
+      "actions_fr": [
+        "Définir une limite WIP par étape (et la respecter)",
+        "Arrêter de 'pull' tant qu’un item est bloqué"
+      ],
+      "actions_en": [
+        "Set WIP limits per step (and enforce them)",
+        "Stop pulling new work while an item is blocked"
+      ],
+      "follow_fr": [
+        "Suivre WIP moyen et cycle time",
+        "Ajuster les limites si le flux sature"
+      ],
+      "follow_en": [
+        "Track average WIP and cycle time",
+        "Adjust limits if flow stalls"
+      ],
+      "i18n_key": "intentions.limit_wip"
+    },
+    {
+      "id": "improve_handovers",
+      "group": "delivery_flow",
+      "order": 18,
+      "label_fr": "Réduire les handoffs",
+      "label_en": "Reduce handoffs",
+      "recommended_metric_refs": [
+        "work_handoffs",
+        "cycle_time",
+        "interruptions_context_switching_rate"
+      ],
+      "actions_fr": [
+        "Former des binômes cross-fonctionnels (dev+test+ops)",
+        "Rendre la Definition of Done réellement 'finie en équipe'"
+      ],
+      "actions_en": [
+        "Create cross-functional pairs (dev+test+ops)",
+        "Make Definition of Done truly 'team-done'"
+      ],
+      "follow_fr": [
+        "Mesurer le nombre de handoffs par item",
+        "Observer la baisse du context switching"
+      ],
+      "follow_en": [
+        "Measure handoffs per work item",
+        "Observe reduced context switching"
+      ],
+      "i18n_key": "intentions.improve_handovers"
+    },
+    {
+      "id": "stabilize_release_cadence",
+      "group": "delivery_flow",
+      "order": 19,
+      "label_fr": "Stabiliser la cadence de release",
+      "label_en": "Stabilize release cadence",
+      "recommended_metric_refs": [
+        "release_cadence_consistency",
+        "deployment_frequency",
+        "lead_time_for_changes"
+      ],
+      "actions_fr": [
+        "Mettre une cadence fixe de livraison (ex: 2×/semaine)",
+        "Réduire les dépendances en amont (préparer avant)"
+      ],
+      "actions_en": [
+        "Set a fixed shipping cadence (e.g., 2×/week)",
+        "Reduce upstream dependencies (prepare earlier)"
+      ],
+      "follow_fr": [
+        "Suivre la consistance de cadence",
+        "Mesurer le lead time des changements"
+      ],
+      "follow_en": [
+        "Track cadence consistency",
+        "Measure lead time for changes"
+      ],
+      "i18n_key": "intentions.stabilize_release_cadence"
+    },
+    {
+      "id": "improve_release_quality",
+      "group": "quality",
+      "order": 20,
+      "label_fr": "Améliorer la qualité des releases",
+      "label_en": "Improve release quality",
+      "recommended_metric_refs": [
+        "change_failure_rate",
+        "defect_escape_rate",
+        "ebm_rollback_echec"
+      ],
+      "actions_fr": [
+        "Automatiser des checks de qualité (tests, lint, sécurité) en CI",
+        "Faire une revue des causes des échecs de changement (pas de blame)"
+      ],
+      "actions_en": [
+        "Automate quality checks (tests, lint, security) in CI",
+        "Review change failure causes (blameless)"
+      ],
+      "follow_fr": [
+        "Suivre Change Failure Rate + Defect Escape Rate",
+        "Ajouter 1 garde-fou à la DoD"
+      ],
+      "follow_en": [
+        "Track Change Failure Rate + Defect Escape Rate",
+        "Add 1 guardrail to the DoD"
+      ],
+      "i18n_key": "intentions.improve_release_quality"
+    },
+    {
+      "id": "improve_testing_effectiveness",
+      "group": "quality",
+      "order": 21,
+      "label_fr": "Améliorer l’efficacité des tests",
+      "label_en": "Improve test effectiveness",
+      "recommended_metric_refs": [
+        "test_coverage",
+        "test_flakiness_rate",
+        "automated_test_pass_rate"
+      ],
+      "actions_fr": [
+        "Stabiliser les tests flaky (top 5) avant d’en ajouter",
+        "Tester les comportements critiques (pas les détails d’implémentation)"
+      ],
+      "actions_en": [
+        "Stabilize flaky tests (top 5) before adding more",
+        "Test critical behaviors (not implementation details)"
+      ],
+      "follow_fr": [
+        "Suivre flakiness + pass rate",
+        "Mesurer la couverture sur zones à risque"
+      ],
+      "follow_en": [
+        "Track flakiness + pass rate",
+        "Measure coverage on high-risk areas"
+      ],
+      "i18n_key": "intentions.improve_testing_effectiveness"
+    },
+    {
+      "id": "reduce_incidents",
+      "group": "quality",
+      "order": 22,
+      "label_fr": "Réduire les incidents en production",
+      "label_en": "Reduce production incidents",
+      "recommended_metric_refs": [
+        "incident_rate",
+        "recurring_incident_rate",
+        "critical_incident"
+      ],
+      "actions_fr": [
+        "Traiter les incidents récurrents (1 cause racine à la fois)",
+        "Ajouter un 'production readiness check' minimal"
+      ],
+      "actions_en": [
+        "Address recurring incidents (one root cause at a time)",
+        "Add a minimal production readiness check"
+      ],
+      "follow_fr": [
+        "Suivre incident rate + recurring incident rate",
+        "Faire un post-mortem sur les incidents critiques"
+      ],
+      "follow_en": [
+        "Track incident rate + recurring incident rate",
+        "Run postmortems on critical incidents"
+      ],
+      "i18n_key": "intentions.reduce_incidents"
+    },
+    {
+      "id": "improve_alerting",
+      "group": "quality",
+      "order": 23,
+      "label_fr": "Améliorer l’alerting (moins de bruit)",
+      "label_en": "Improve alerting (reduce noise)",
+      "recommended_metric_refs": [
+        "alert_accuracy",
+        "time_to_acknowledge_alerts",
+        "mttr"
+      ],
+      "actions_fr": [
+        "Supprimer ou regrouper les alertes non actionnables",
+        "Définir la gravité + runbook pour les 10 alertes principales"
+      ],
+      "actions_en": [
+        "Remove or group non-actionable alerts",
+        "Define severity + runbook for the top 10 alerts"
+      ],
+      "follow_fr": [
+        "Suivre l’alert accuracy + TTA",
+        "Mesurer l’impact sur le MTTR"
+      ],
+      "follow_en": [
+        "Track alert accuracy + TTA",
+        "Measure impact on MTTR"
+      ],
+      "i18n_key": "intentions.improve_alerting"
+    },
+    {
+      "id": "improve_discovery",
+      "group": "product",
+      "order": 24,
+      "label_fr": "Améliorer la discovery produit",
+      "label_en": "Improve product discovery",
+      "recommended_metric_refs": [
+        "experiment_throughput",
+        "safe_to_fail_experiments_rate",
+        "business_hypothesis_validation_rate"
+      ],
+      "actions_fr": [
+        "Réaliser 3 interviews utilisateurs avant de construire",
+        "Lancer 1 expérience 'safe-to-fail' par sprint"
+      ],
+      "actions_en": [
+        "Run 3 user interviews before building",
+        "Run 1 safe-to-fail experiment per sprint"
+      ],
+      "follow_fr": [
+        "Suivre experiment throughput + validation rate",
+        "Documenter les apprentissages (décisions)"
+      ],
+      "follow_en": [
+        "Track experiment throughput + validation rate",
+        "Document learnings (decisions)"
+      ],
+      "i18n_key": "intentions.improve_discovery"
+    },
+    {
+      "id": "reduce_time_to_first_value",
+      "group": "product",
+      "order": 25,
+      "label_fr": "Réduire le Time to First Value",
+      "label_en": "Reduce Time to First Value",
+      "recommended_metric_refs": [
+        "time_to_first_value",
+        "customer_engagement_score",
+        "customer_satisfaction_score_csat"
+      ],
+      "actions_fr": [
+        "Supprimer 1 friction majeure d’onboarding (écran, étape, champ)",
+        "Ajouter un 'aha moment' visible dans les 5 premières minutes"
+      ],
+      "actions_en": [
+        "Remove one major onboarding friction (screen, step, field)",
+        "Add a visible 'aha moment' within the first 5 minutes"
+      ],
+      "follow_fr": [
+        "Mesurer Time to First Value sur un cohort",
+        "Vérifier l’impact sur engagement/CSAT"
+      ],
+      "follow_en": [
+        "Measure Time to First Value on a cohort",
+        "Check impact on engagement/CSAT"
+      ],
+      "i18n_key": "intentions.reduce_time_to_first_value"
+    },
+    {
+      "id": "improve_retention",
+      "group": "product",
+      "order": 26,
+      "label_fr": "Améliorer la rétention",
+      "label_en": "Improve retention",
+      "recommended_metric_refs": [
+        "customer_retention_rate",
+        "customer_churn_rate",
+        "customer_engagement_score"
+      ],
+      "actions_fr": [
+        "Identifier les raisons de churn (qualitatif + quanti)",
+        "Cibler 1 segment à fort churn et tester une amélioration"
+      ],
+      "actions_en": [
+        "Identify churn reasons (qualitative + quantitative)",
+        "Target one high-churn segment and test an improvement"
+      ],
+      "follow_fr": [
+        "Suivre retention + churn par segment",
+        "Mesurer l’évolution de l’engagement"
+      ],
+      "follow_en": [
+        "Track retention + churn by segment",
+        "Measure engagement changes"
+      ],
+      "i18n_key": "intentions.improve_retention"
+    },
+    {
+      "id": "improve_customer_satisfaction",
+      "group": "product",
+      "order": 27,
+      "label_fr": "Améliorer la satisfaction client",
+      "label_en": "Improve customer satisfaction",
+      "recommended_metric_refs": [
+        "customer_satisfaction_score_csat",
+        "customer_satisfaction_score",
+        "nps"
+      ],
+      "actions_fr": [
+        "Traiter les 3 irritants clients les plus fréquents",
+        "Ajouter une boucle feedback (NPS/CSAT) après un moment clé"
+      ],
+      "actions_en": [
+        "Fix the top 3 recurring customer pain points",
+        "Add a feedback loop (NPS/CSAT) after a key moment"
+      ],
+      "follow_fr": [
+        "Suivre CSAT + NPS sur 4 semaines",
+        "Vérifier la baisse des tickets liés aux irritants"
+      ],
+      "follow_en": [
+        "Track CSAT + NPS over 4 weeks",
+        "Check reduction in pain-related tickets"
+      ],
+      "i18n_key": "intentions.improve_customer_satisfaction"
+    },
+    {
+      "id": "improve_alignment",
+      "group": "culture_management",
+      "order": 28,
+      "label_fr": "Améliorer l’alignement sur les objectifs",
+      "label_en": "Improve goal alignment",
+      "recommended_metric_refs": [
+        "objective_alignment_score",
+        "alignment_gap",
+        "purpose_alignment_score"
+      ],
+      "actions_fr": [
+        "Clarifier 1 objectif et ses critères de succès (mesurable)",
+        "Supprimer 1 initiative non alignée (ou la recadrer)"
+      ],
+      "actions_en": [
+        "Clarify one goal and its measurable success criteria",
+        "Stop or reframe one misaligned initiative"
+      ],
+      "follow_fr": [
+        "Mesurer objective alignment score",
+        "Inspecter les écarts d’alignement à la Review"
+      ],
+      "follow_en": [
+        "Measure objective alignment score",
+        "Inspect alignment gaps in the Review"
+      ],
+      "i18n_key": "intentions.improve_alignment"
+    },
+    {
+      "id": "improve_team_health",
+      "group": "culture_management",
+      "order": 29,
+      "label_fr": "Améliorer la santé de l’équipe",
+      "label_en": "Improve team health",
+      "recommended_metric_refs": [
+        "psychological_safety_score",
+        "employee_engagement",
+        "wellbeing_engagement"
+      ],
+      "actions_fr": [
+        "Faire un pulse survey mensuel (2–3 questions) + actions",
+        "Réduire 1 irritant majeur (réunions, interruptions, charge)"
+      ],
+      "actions_en": [
+        "Run a monthly pulse survey (2–3 questions) + actions",
+        "Remove one major irritant (meetings, interruptions, load)"
+      ],
+      "follow_fr": [
+        "Mesurer safety + engagement sur 2 sprints",
+        "Revoir les actions en rétro"
+      ],
+      "follow_en": [
+        "Track safety + engagement over 2 sprints",
+        "Review actions in the retro"
+      ],
+      "i18n_key": "intentions.improve_team_health"
+    },
+    {
+      "id": "reduce_cognitive_load",
+      "group": "culture_management",
+      "order": 30,
+      "label_fr": "Réduire la charge cognitive",
+      "label_en": "Reduce cognitive load",
+      "recommended_metric_refs": [
+        "cognitive_load_index",
+        "interruptions_context_switching_rate",
+        "wip"
+      ],
+      "actions_fr": [
+        "Réduire les context switches (moins de tickets en parallèle)",
+        "Standardiser 1 zone floue (definitions, process, ownership)"
+      ],
+      "actions_en": [
+        "Reduce context switching (fewer parallel tickets)",
+        "Standardize one fuzzy area (definitions, process, ownership)"
+      ],
+      "follow_fr": [
+        "Mesurer cognitive load + context switching",
+        "Observer la baisse du WIP"
+      ],
+      "follow_en": [
+        "Measure cognitive load + context switching",
+        "Observe reduced WIP"
+      ],
+      "i18n_key": "intentions.reduce_cognitive_load"
+    }
+  ]
+}

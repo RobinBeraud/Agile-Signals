@@ -1,0 +1,1600 @@
+{
+  "generated_at": "2026-03-03T00:14:33.681Z",
+  "version": "2.0",
+  "signals_count": 37,
+  "metrics_count_in_map": 57,
+  "notes": [
+    "v2.0 : ajout du champ 'workshops' à chaque entrée signal.",
+    "Chaque entrée contient 3-5 IDs d'ateliers recommandés (signal-based + métrique-spécifique).",
+    "Sources: workshops-library.json v3 (168 ateliers)."
+  ],
+  "map": {
+    "throughput": [
+      {
+        "signal_id": 1,
+        "problem": "On ne termine pas les sprints",
+        "dimension": "Delivery",
+        "role": null,
+        "workshops": [
+          "planning-poker",
+          "sprint-goal-canvas",
+          "retro-starfish",
+          "flow-metrics-workshop",
+          "kanban-bootstrap"
+        ]
+      }
+    ],
+    "cycle_time": [
+      {
+        "signal_id": 1,
+        "problem": "On ne termine pas les sprints",
+        "dimension": "Delivery",
+        "role": null,
+        "workshops": [
+          "planning-poker",
+          "sprint-goal-canvas",
+          "retro-starfish",
+          "flow-metrics-workshop",
+          "value-stream-analysis"
+        ]
+      },
+      {
+        "signal_id": 7,
+        "problem": "Les estimations sont toujours fausses",
+        "dimension": "Delivery",
+        "role": null,
+        "workshops": [
+          "planning-poker",
+          "t-shirt-sizing",
+          "team-estimation-game",
+          "flow-metrics-workshop",
+          "value-stream-analysis"
+        ]
+      },
+      {
+        "signal_id": 20,
+        "problem": "On refait souvent le travail (rework)",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "definition-of-done-workshop",
+          "three-amigos",
+          "example-mapping",
+          "flow-metrics-workshop",
+          "value-stream-analysis"
+        ]
+      }
+    ],
+    "wip": [
+      {
+        "signal_id": 1,
+        "problem": "On ne termine pas les sprints",
+        "dimension": "Delivery",
+        "role": null,
+        "workshops": [
+          "planning-poker",
+          "sprint-goal-canvas",
+          "retro-starfish",
+          "kanban-bootstrap",
+          "kanbanzine"
+        ]
+      },
+      {
+        "signal_id": 9,
+        "problem": "L’équipe fait trop de multitâche",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "kanbanzine",
+          "visual-management"
+        ]
+      },
+      {
+        "signal_id": 22,
+        "problem": "La dette de flux s’accumule (trop de “presque fini”)",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "value-stream-mapping",
+          "visual-management",
+          "kanbanzine"
+        ]
+      }
+    ],
+    "delivery_predictability": [
+      {
+        "signal_id": 1,
+        "problem": "On ne termine pas les sprints",
+        "dimension": "Delivery",
+        "role": null,
+        "workshops": [
+          "planning-poker",
+          "sprint-goal-canvas",
+          "retro-starfish",
+          "release-planning-canvas"
+        ]
+      },
+      {
+        "signal_id": 7,
+        "problem": "Les estimations sont toujours fausses",
+        "dimension": "Delivery",
+        "role": null,
+        "workshops": [
+          "planning-poker",
+          "t-shirt-sizing",
+          "team-estimation-game",
+          "release-planning-canvas",
+          "sprint-goal-canvas"
+        ]
+      },
+      {
+        "signal_id": 20,
+        "problem": "On refait souvent le travail (rework)",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "definition-of-done-workshop",
+          "three-amigos",
+          "example-mapping",
+          "release-planning-canvas",
+          "sprint-goal-canvas"
+        ]
+      },
+      {
+        "signal_id": 15,
+        "problem": "Le management manque de visibilité",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "team-metrics-dashboard",
+          "visual-management",
+          "obeya-setup",
+          "release-planning-canvas",
+          "sprint-goal-canvas"
+        ]
+      },
+      {
+        "signal_id": 12,
+        "problem": "Les décisions sont lentes à être prises",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "delegation-poker",
+          "okr-workshop",
+          "cynefin-sense-making",
+          "release-planning-canvas",
+          "sprint-goal-canvas"
+        ]
+      },
+      {
+        "signal_id": 27,
+        "problem": "La sécurité est traitée trop tard",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "risk-storming",
+          "pre-mortem",
+          "three-amigos",
+          "release-planning-canvas",
+          "sprint-goal-canvas"
+        ]
+      }
+    ],
+    "learning_culture_score": [
+      {
+        "signal_id": 2,
+        "problem": "Les rétros ne débouchent sur rien",
+        "dimension": "Amélioration continue",
+        "role": null,
+        "workshops": [
+          "retro-4ls",
+          "retro-start-stop-continue",
+          "retro-prime-directive",
+          "improvement-kata",
+          "world-cafe"
+        ]
+      },
+      {
+        "signal_id": 25,
+        "problem": "On manque de culture d’apprentissage",
+        "dimension": "Amélioration continue",
+        "role": null,
+        "workshops": [
+          "improvement-kata",
+          "retro-futurospective",
+          "agile-fluency-assessment",
+          "world-cafe"
+        ]
+      },
+      {
+        "signal_id": 32,
+        "problem": "On reçoit du feedback, mais on ne le transforme pas en décisions",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "retro-lean-coffee",
+          "assumption-mapping",
+          "hypothesis-driven-development",
+          "improvement-kata",
+          "world-cafe"
+        ]
+      }
+    ],
+    "participation_rate_in_meetings": [
+      {
+        "signal_id": 2,
+        "problem": "Les rétros ne débouchent sur rien",
+        "dimension": "Amélioration continue",
+        "role": null,
+        "workshops": [
+          "retro-4ls",
+          "retro-start-stop-continue",
+          "retro-prime-directive",
+          "retro-lean-coffee",
+          "orid-facilitation"
+        ]
+      },
+      {
+        "signal_id": 6,
+        "problem": "L’équipe ne s’engage pas vraiment",
+        "dimension": "Collaboration",
+        "role": null,
+        "workshops": [
+          "moving-motivators",
+          "team-charter",
+          "psychological-safety-workshop",
+          "retro-lean-coffee",
+          "orid-facilitation"
+        ]
+      },
+      {
+        "signal_id": 8,
+        "problem": "Les réunions prennent trop de temps",
+        "dimension": "Collaboration",
+        "role": null,
+        "workshops": [
+          "retro-lean-coffee",
+          "working-agreements",
+          "orid-facilitation"
+        ]
+      },
+      {
+        "signal_id": 24,
+        "problem": "On évite les sujets difficiles (conflits latents)",
+        "dimension": "Collaboration",
+        "role": null,
+        "workshops": [
+          "psychological-safety-workshop",
+          "cnv-workshop",
+          "retro-prime-directive",
+          "retro-lean-coffee",
+          "orid-facilitation"
+        ]
+      }
+    ],
+    "psychological_safety_score": [
+      {
+        "signal_id": 2,
+        "problem": "Les rétros ne débouchent sur rien",
+        "dimension": "Amélioration continue",
+        "role": null,
+        "workshops": [
+          "retro-4ls",
+          "retro-start-stop-continue",
+          "retro-prime-directive",
+          "psychological-safety-workshop"
+        ]
+      },
+      {
+        "signal_id": 6,
+        "problem": "L’équipe ne s’engage pas vraiment",
+        "dimension": "Collaboration",
+        "role": null,
+        "workshops": [
+          "moving-motivators",
+          "team-charter",
+          "psychological-safety-workshop",
+          "retro-prime-directive"
+        ]
+      },
+      {
+        "signal_id": 24,
+        "problem": "On évite les sujets difficiles (conflits latents)",
+        "dimension": "Collaboration",
+        "role": null,
+        "workshops": [
+          "psychological-safety-workshop",
+          "cnv-workshop",
+          "retro-prime-directive"
+        ]
+      }
+    ],
+    "queue_length": [
+      {
+        "signal_id": 3,
+        "problem": "Les tickets restent bloqués trop longtemps",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "value-stream-mapping",
+          "impediment-removal"
+        ]
+      },
+      {
+        "signal_id": 10,
+        "problem": "Les dépendances externes bloquent souvent l’équipe",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "value-stream-mapping",
+          "pi-planning-intro",
+          "matrice-des-attendus",
+          "kanban-bootstrap"
+        ]
+      },
+      {
+        "signal_id": 19,
+        "problem": "On subit trop d’urgences (support, incidents, demandes)",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "value-stream-mapping",
+          "impediment-removal"
+        ]
+      }
+    ],
+    "flow_debt": [
+      {
+        "signal_id": 3,
+        "problem": "Les tickets restent bloqués trop longtemps",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "value-stream-mapping",
+          "impediment-removal",
+          "visual-management",
+          "retro-circles-soup"
+        ]
+      },
+      {
+        "signal_id": 22,
+        "problem": "La dette de flux s’accumule (trop de “presque fini”)",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "value-stream-mapping",
+          "visual-management",
+          "retro-circles-soup"
+        ]
+      }
+    ],
+    "flow_efficiency": [
+      {
+        "signal_id": 3,
+        "problem": "Les tickets restent bloqués trop longtemps",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "value-stream-mapping",
+          "impediment-removal",
+          "value-stream-analysis",
+          "flow-metrics-workshop"
+        ]
+      },
+      {
+        "signal_id": 9,
+        "problem": "L’équipe fait trop de multitâche",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "kanbanzine",
+          "visual-management",
+          "value-stream-analysis",
+          "flow-metrics-workshop"
+        ]
+      },
+      {
+        "signal_id": 23,
+        "problem": "Trop de transferts entre équipes (handoffs)",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "value-stream-mapping",
+          "event-storming",
+          "matrice-des-attendus",
+          "value-stream-analysis",
+          "flow-metrics-workshop"
+        ]
+      }
+    ],
+    "interruptions_context_switching_rate": [
+      {
+        "signal_id": 8,
+        "problem": "Les réunions prennent trop de temps",
+        "dimension": "Collaboration",
+        "role": null,
+        "workshops": [
+          "retro-lean-coffee",
+          "working-agreements",
+          "orid-facilitation",
+          "kanban-bootstrap"
+        ]
+      },
+      {
+        "signal_id": 3,
+        "problem": "Les tickets restent bloqués trop longtemps",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "value-stream-mapping",
+          "impediment-removal",
+          "working-agreements"
+        ]
+      },
+      {
+        "signal_id": 16,
+        "problem": "Les équipes sont fatiguées / sous pression",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "team-health-check-spotify",
+          "retro-mad-sad-glad",
+          "feedforward",
+          "kanban-bootstrap",
+          "working-agreements"
+        ]
+      },
+      {
+        "signal_id": 19,
+        "problem": "On subit trop d’urgences (support, incidents, demandes)",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "value-stream-mapping",
+          "impediment-removal",
+          "working-agreements"
+        ]
+      }
+    ],
+    "lead_time_for_bug_fixes": [
+      {
+        "signal_id": 4,
+        "problem": "Trop de bugs en production",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "definition-of-done-workshop",
+          "three-amigos",
+          "example-mapping"
+        ]
+      }
+    ],
+    "availability_uptime": [
+      {
+        "signal_id": 4,
+        "problem": "Trop de bugs en production",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "definition-of-done-workshop",
+          "three-amigos",
+          "example-mapping",
+          "risk-storming",
+          "pre-mortem"
+        ]
+      }
+    ],
+    "sla_violations": [
+      {
+        "signal_id": 4,
+        "problem": "Trop de bugs en production",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "definition-of-done-workshop",
+          "three-amigos",
+          "example-mapping",
+          "retro-5-whys",
+          "fishbone-ishikawa"
+        ]
+      }
+    ],
+    "technical_debt_ratio": [
+      {
+        "signal_id": 4,
+        "problem": "Trop de bugs en production",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "definition-of-done-workshop",
+          "three-amigos",
+          "example-mapping",
+          "mob-programming-intro"
+        ]
+      },
+      {
+        "signal_id": 13,
+        "problem": "La qualité se dégrade au fil du temps",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "definition-of-done-workshop",
+          "retro-4ls",
+          "risk-storming",
+          "mob-programming-intro"
+        ]
+      }
+    ],
+    "time_to_market": [
+      {
+        "signal_id": 26,
+        "problem": "On n’arrive pas à arbitrer (tout est prioritaire)",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "moscow-prioritization",
+          "impact-effort-matrix",
+          "value-stream-analysis",
+          "lean-inception"
+        ]
+      },
+      {
+        "signal_id": 5,
+        "problem": "Le Product Owner change souvent les priorités",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "product-vision-board",
+          "moscow-prioritization",
+          "value-stream-analysis",
+          "lean-inception"
+        ]
+      },
+      {
+        "signal_id": 11,
+        "problem": "Le backlog est trop gros et peu lisible",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "story-mapping",
+          "moscow-prioritization",
+          "affinity-mapping",
+          "value-stream-analysis",
+          "lean-inception"
+        ]
+      },
+      {
+        "signal_id": 12,
+        "problem": "Les décisions sont lentes à être prises",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "delegation-poker",
+          "okr-workshop",
+          "cynefin-sense-making",
+          "value-stream-analysis",
+          "lean-inception"
+        ]
+      },
+      {
+        "signal_id": 32,
+        "problem": "On reçoit du feedback, mais on ne le transforme pas en décisions",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "retro-lean-coffee",
+          "assumption-mapping",
+          "hypothesis-driven-development",
+          "value-stream-analysis",
+          "lean-inception"
+        ]
+      }
+    ],
+    "cost_of_delay": [
+      {
+        "signal_id": 26,
+        "problem": "On n’arrive pas à arbitrer (tout est prioritaire)",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "moscow-prioritization",
+          "impact-effort-matrix",
+          "rice-scoring"
+        ]
+      },
+      {
+        "signal_id": 37,
+        "problem": "Les parties prenantes ne partagent pas la même définition de la valeur",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "okr-workshop",
+          "matrice-des-attendus",
+          "rice-scoring"
+        ]
+      },
+      {
+        "signal_id": 5,
+        "problem": "Le Product Owner change souvent les priorités",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "product-vision-board",
+          "moscow-prioritization",
+          "rice-scoring"
+        ]
+      },
+      {
+        "signal_id": 12,
+        "problem": "Les décisions sont lentes à être prises",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "delegation-poker",
+          "okr-workshop",
+          "cynefin-sense-making",
+          "impact-mapping",
+          "rice-scoring"
+        ]
+      }
+    ],
+    "abandoned_work_rate": [
+      {
+        "signal_id": 5,
+        "problem": "Le Product Owner change souvent les priorités",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "product-vision-board",
+          "moscow-prioritization",
+          "okr-workshop"
+        ]
+      },
+      {
+        "signal_id": 11,
+        "problem": "Le backlog est trop gros et peu lisible",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "story-mapping",
+          "moscow-prioritization",
+          "affinity-mapping",
+          "product-vision-board",
+          "okr-workshop"
+        ]
+      }
+    ],
+    "feature_waste_ratio": [
+      {
+        "signal_id": 26,
+        "problem": "On n’arrive pas à arbitrer (tout est prioritaire)",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "moscow-prioritization",
+          "impact-effort-matrix",
+          "hypothesis-driven-development"
+        ]
+      },
+      {
+        "signal_id": 5,
+        "problem": "Le Product Owner change souvent les priorités",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "product-vision-board",
+          "moscow-prioritization",
+          "hypothesis-driven-development"
+        ]
+      },
+      {
+        "signal_id": 11,
+        "problem": "Le backlog est trop gros et peu lisible",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "story-mapping",
+          "moscow-prioritization",
+          "affinity-mapping",
+          "impact-mapping",
+          "hypothesis-driven-development"
+        ]
+      },
+      {
+        "signal_id": 17,
+        "problem": "On livre des features, mais personne ne les utilise",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "jobs-to-be-done",
+          "user-journey-mapping",
+          "customer-interview",
+          "impact-mapping",
+          "hypothesis-driven-development"
+        ]
+      }
+    ],
+    "meeting_efficiency_score": [
+      {
+        "signal_id": 6,
+        "problem": "L’équipe ne s’engage pas vraiment",
+        "dimension": "Collaboration",
+        "role": null,
+        "workshops": [
+          "moving-motivators",
+          "team-charter",
+          "psychological-safety-workshop",
+          "retro-lean-coffee",
+          "working-agreements"
+        ]
+      },
+      {
+        "signal_id": 8,
+        "problem": "Les réunions prennent trop de temps",
+        "dimension": "Collaboration",
+        "role": null,
+        "workshops": [
+          "retro-lean-coffee",
+          "working-agreements",
+          "orid-facilitation"
+        ]
+      },
+      {
+        "signal_id": 24,
+        "problem": "On évite les sujets difficiles (conflits latents)",
+        "dimension": "Collaboration",
+        "role": null,
+        "workshops": [
+          "psychological-safety-workshop",
+          "cnv-workshop",
+          "retro-prime-directive",
+          "retro-lean-coffee",
+          "working-agreements"
+        ]
+      }
+    ],
+    "throughput_variability": [
+      {
+        "signal_id": 7,
+        "problem": "Les estimations sont toujours fausses",
+        "dimension": "Delivery",
+        "role": null,
+        "workshops": [
+          "planning-poker",
+          "t-shirt-sizing",
+          "team-estimation-game",
+          "flow-metrics-workshop"
+        ]
+      }
+    ],
+    "flow_load": [
+      {
+        "signal_id": 9,
+        "problem": "L’équipe fait trop de multitâche",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "kanbanzine",
+          "visual-management"
+        ]
+      },
+      {
+        "signal_id": 22,
+        "problem": "La dette de flux s’accumule (trop de “presque fini”)",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "value-stream-mapping",
+          "visual-management"
+        ]
+      }
+    ],
+    "lead_time_for_features": [
+      {
+        "signal_id": 10,
+        "problem": "Les dépendances externes bloquent souvent l’équipe",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "value-stream-mapping",
+          "pi-planning-intro",
+          "matrice-des-attendus",
+          "value-stream-analysis"
+        ]
+      },
+      {
+        "signal_id": 23,
+        "problem": "Trop de transferts entre équipes (handoffs)",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "value-stream-mapping",
+          "event-storming",
+          "matrice-des-attendus",
+          "value-stream-analysis",
+          "pi-planning-intro"
+        ]
+      }
+    ],
+    "work_handoffs": [
+      {
+        "signal_id": 10,
+        "problem": "Les dépendances externes bloquent souvent l’équipe",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "value-stream-mapping",
+          "pi-planning-intro",
+          "matrice-des-attendus",
+          "event-storming"
+        ]
+      },
+      {
+        "signal_id": 23,
+        "problem": "Trop de transferts entre équipes (handoffs)",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "value-stream-mapping",
+          "event-storming",
+          "matrice-des-attendus"
+        ]
+      }
+    ],
+    "rework_rate": [
+      {
+        "signal_id": 25,
+        "problem": "On manque de culture d’apprentissage",
+        "dimension": "Amélioration continue",
+        "role": null,
+        "workshops": [
+          "improvement-kata",
+          "retro-futurospective",
+          "agile-fluency-assessment",
+          "three-amigos",
+          "example-mapping"
+        ]
+      },
+      {
+        "signal_id": 20,
+        "problem": "On refait souvent le travail (rework)",
+        "dimension": "Flow",
+        "role": null,
+        "workshops": [
+          "definition-of-done-workshop",
+          "three-amigos",
+          "example-mapping"
+        ]
+      },
+      {
+        "signal_id": 13,
+        "problem": "La qualité se dégrade au fil du temps",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "definition-of-done-workshop",
+          "retro-4ls",
+          "risk-storming",
+          "three-amigos",
+          "example-mapping"
+        ]
+      }
+    ],
+    "defect_density": [
+      {
+        "signal_id": 13,
+        "problem": "La qualité se dégrade au fil du temps",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "definition-of-done-workshop",
+          "retro-4ls",
+          "risk-storming",
+          "sg_dod-kards"
+        ]
+      }
+    ],
+    "change_failure_rate": [
+      {
+        "signal_id": 13,
+        "problem": "La qualité se dégrade au fil du temps",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "definition-of-done-workshop",
+          "retro-4ls",
+          "risk-storming",
+          "dora-metrics-intro",
+          "pre-mortem"
+        ]
+      },
+      {
+        "signal_id": 14,
+        "problem": "Les releases sont stressantes et risquées",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "risk-storming",
+          "pre-mortem",
+          "release-planning-canvas",
+          "dora-metrics-intro"
+        ]
+      },
+      {
+        "signal_id": 21,
+        "problem": "Nos mises en prod génèrent trop d’incidents",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "pre-mortem",
+          "risk-storming",
+          "dora-metrics-intro"
+        ]
+      }
+    ],
+    "batch_size": [
+      {
+        "signal_id": 18,
+        "problem": "On déploie trop rarement",
+        "dimension": "Delivery",
+        "role": null,
+        "workshops": [
+          "dora-metrics-intro",
+          "walking-skeleton",
+          "release-planning-canvas",
+          "story-slicing"
+        ]
+      },
+      {
+        "signal_id": 14,
+        "problem": "Les releases sont stressantes et risquées",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "risk-storming",
+          "pre-mortem",
+          "release-planning-canvas",
+          "walking-skeleton",
+          "story-slicing"
+        ]
+      },
+      {
+        "signal_id": 21,
+        "problem": "Nos mises en prod génèrent trop d’incidents",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "pre-mortem",
+          "risk-storming",
+          "dora-metrics-intro",
+          "walking-skeleton",
+          "story-slicing"
+        ]
+      }
+    ],
+    "release_cadence_consistency": [
+      {
+        "signal_id": 14,
+        "problem": "Les releases sont stressantes et risquées",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "risk-storming",
+          "pre-mortem",
+          "release-planning-canvas",
+          "dora-metrics-intro"
+        ]
+      }
+    ],
+    "mttr": [
+      {
+        "signal_id": 14,
+        "problem": "Les releases sont stressantes et risquées",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "risk-storming",
+          "pre-mortem",
+          "release-planning-canvas",
+          "retro-5-whys",
+          "fishbone-ishikawa"
+        ]
+      },
+      {
+        "signal_id": 21,
+        "problem": "Nos mises en prod génèrent trop d’incidents",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "pre-mortem",
+          "risk-storming",
+          "dora-metrics-intro",
+          "retro-5-whys",
+          "fishbone-ishikawa"
+        ]
+      }
+    ],
+    "flow_predictability": [
+      {
+        "signal_id": 15,
+        "problem": "Le management manque de visibilité",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "team-metrics-dashboard",
+          "visual-management",
+          "obeya-setup",
+          "flow-metrics-workshop"
+        ]
+      }
+    ],
+    "customer_value_delivery_rate": [
+      {
+        "signal_id": 15,
+        "problem": "Le management manque de visibilité",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "team-metrics-dashboard",
+          "visual-management",
+          "obeya-setup",
+          "ebm-workshop",
+          "impact-mapping"
+        ]
+      },
+      {
+        "signal_id": 28,
+        "problem": "On ne sait pas si on crée vraiment de la valeur",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "jobs-to-be-done",
+          "okr-workshop",
+          "ebm-workshop"
+        ]
+      },
+      {
+        "signal_id": 37,
+        "problem": "Les parties prenantes ne partagent pas la même définition de la valeur",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "okr-workshop",
+          "matrice-des-attendus",
+          "ebm-workshop"
+        ]
+      },
+      {
+        "signal_id": 30,
+        "problem": "On veut améliorer l’impact social (accessibilité, inclusion)",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "user-journey-mapping",
+          "proto-persona",
+          "customer-interview",
+          "ebm-workshop",
+          "impact-mapping"
+        ]
+      },
+      {
+        "signal_id": 17,
+        "problem": "On livre des features, mais personne ne les utilise",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "jobs-to-be-done",
+          "user-journey-mapping",
+          "customer-interview",
+          "ebm-workshop",
+          "impact-mapping"
+        ]
+      },
+      {
+        "signal_id": 31,
+        "problem": "On ne sait pas pourquoi les utilisateurs churn",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "customer-interview",
+          "user-journey-mapping",
+          "jobs-to-be-done",
+          "ebm-workshop",
+          "impact-mapping"
+        ]
+      },
+      {
+        "signal_id": 36,
+        "problem": "On sort des améliorations, mais les notes ou avis ne bougent pas",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "customer-interview",
+          "user-journey-mapping",
+          "hypothesis-driven-development",
+          "ebm-workshop",
+          "impact-mapping"
+        ]
+      }
+    ],
+    "wellbeing_engagement": [
+      {
+        "signal_id": 16,
+        "problem": "Les équipes sont fatiguées / sous pression",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "team-health-check-spotify",
+          "retro-mad-sad-glad",
+          "feedforward",
+          "retro-energie"
+        ]
+      }
+    ],
+    "planned_vs_unplanned_work_ratio": [
+      {
+        "signal_id": 25,
+        "problem": "On manque de culture d’apprentissage",
+        "dimension": "Amélioration continue",
+        "role": null,
+        "workshops": [
+          "improvement-kata",
+          "retro-futurospective",
+          "agile-fluency-assessment",
+          "kanban-bootstrap",
+          "visual-management"
+        ]
+      },
+      {
+        "signal_id": 16,
+        "problem": "Les équipes sont fatiguées / sous pression",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "team-health-check-spotify",
+          "retro-mad-sad-glad",
+          "feedforward",
+          "kanban-bootstrap",
+          "visual-management"
+        ]
+      },
+      {
+        "signal_id": 19,
+        "problem": "On subit trop d’urgences (support, incidents, demandes)",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "kanban-bootstrap",
+          "value-stream-mapping",
+          "impediment-removal",
+          "visual-management"
+        ]
+      }
+    ],
+    "feature_adoption_rate": [
+      {
+        "signal_id": 28,
+        "problem": "On ne sait pas si on crée vraiment de la valeur",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "jobs-to-be-done",
+          "okr-workshop",
+          "hypothesis-driven-development"
+        ]
+      },
+      {
+        "signal_id": 17,
+        "problem": "On livre des features, mais personne ne les utilise",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "jobs-to-be-done",
+          "user-journey-mapping",
+          "customer-interview",
+          "hypothesis-driven-development"
+        ]
+      },
+      {
+        "signal_id": 31,
+        "problem": "On ne sait pas pourquoi les utilisateurs churn",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "customer-interview",
+          "user-journey-mapping",
+          "jobs-to-be-done",
+          "hypothesis-driven-development"
+        ]
+      },
+      {
+        "signal_id": 36,
+        "problem": "On sort des améliorations, mais les notes ou avis ne bougent pas",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "customer-interview",
+          "user-journey-mapping",
+          "hypothesis-driven-development",
+          "jobs-to-be-done"
+        ]
+      }
+    ],
+    "conversion_rate": [
+      {
+        "signal_id": 28,
+        "problem": "On ne sait pas si on crée vraiment de la valeur",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "jobs-to-be-done",
+          "okr-workshop",
+          "user-journey-mapping",
+          "lean-ux-canvas"
+        ]
+      },
+      {
+        "signal_id": 17,
+        "problem": "On livre des features, mais personne ne les utilise",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "jobs-to-be-done",
+          "user-journey-mapping",
+          "customer-interview",
+          "lean-ux-canvas"
+        ]
+      }
+    ],
+    "deployment_frequency": [
+      {
+        "signal_id": 18,
+        "problem": "On déploie trop rarement",
+        "dimension": "Delivery",
+        "role": null,
+        "workshops": [
+          "dora-metrics-intro",
+          "walking-skeleton",
+          "release-planning-canvas",
+          "sg_devops-game"
+        ]
+      }
+    ],
+    "lead_time_for_changes": [
+      {
+        "signal_id": 18,
+        "problem": "On déploie trop rarement",
+        "dimension": "Delivery",
+        "role": null,
+        "workshops": [
+          "dora-metrics-intro",
+          "walking-skeleton",
+          "release-planning-canvas",
+          "value-stream-analysis"
+        ]
+      },
+      {
+        "signal_id": 21,
+        "problem": "Nos mises en prod génèrent trop d’incidents",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "pre-mortem",
+          "risk-storming",
+          "dora-metrics-intro",
+          "value-stream-analysis"
+        ]
+      }
+    ],
+    "patch_deployment_time": [
+      {
+        "signal_id": 27,
+        "problem": "La sécurité est traitée trop tard",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "risk-storming",
+          "pre-mortem",
+          "three-amigos"
+        ]
+      }
+    ],
+    "data_loss_leakage_rate": [
+      {
+        "signal_id": 27,
+        "problem": "La sécurité est traitée trop tard",
+        "dimension": "Qualité",
+        "role": null,
+        "workshops": [
+          "risk-storming",
+          "pre-mortem",
+          "three-amigos",
+          "event-storming"
+        ]
+      }
+    ],
+    "co2_footprint_per_feature": [
+      {
+        "signal_id": 29,
+        "problem": "On veut réduire notre impact environnemental (Green IT)",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "value-stream-analysis",
+          "lean-inception",
+          "impact-mapping"
+        ]
+      }
+    ],
+    "green_coding_index": [
+      {
+        "signal_id": 29,
+        "problem": "On veut réduire notre impact environnemental (Green IT)",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "value-stream-analysis",
+          "lean-inception",
+          "impact-mapping",
+          "world-cafe"
+        ]
+      }
+    ],
+    "sustainability_impact_score": [
+      {
+        "signal_id": 29,
+        "problem": "On veut réduire notre impact environnemental (Green IT)",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "value-stream-analysis",
+          "lean-inception",
+          "impact-mapping",
+          "world-cafe"
+        ]
+      },
+      {
+        "signal_id": 30,
+        "problem": "On veut améliorer l’impact social (accessibilité, inclusion)",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "user-journey-mapping",
+          "proto-persona",
+          "customer-interview",
+          "impact-mapping",
+          "world-cafe"
+        ]
+      }
+    ],
+    "social_impact_score": [
+      {
+        "signal_id": 30,
+        "problem": "On veut améliorer l’impact social (accessibilité, inclusion)",
+        "dimension": "Organisation",
+        "role": null,
+        "workshops": [
+          "user-journey-mapping",
+          "proto-persona",
+          "customer-interview",
+          "world-cafe"
+        ]
+      }
+    ],
+    "customer_churn_rate": [
+      {
+        "signal_id": 31,
+        "problem": "On ne sait pas pourquoi les utilisateurs churn",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "customer-interview",
+          "user-journey-mapping",
+          "jobs-to-be-done"
+        ]
+      }
+    ],
+    "time_to_first_value": [
+      {
+        "signal_id": 31,
+        "problem": "On ne sait pas pourquoi les utilisateurs churn",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "customer-interview",
+          "user-journey-mapping",
+          "jobs-to-be-done",
+          "walking-skeleton"
+        ]
+      }
+    ],
+    "experiment_throughput": [
+      {
+        "signal_id": 32,
+        "problem": "On reçoit du feedback, mais on ne le transforme pas en décisions",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "retro-lean-coffee",
+          "assumption-mapping",
+          "hypothesis-driven-development",
+          "sprint-review-canvas"
+        ]
+      }
+    ],
+    "support_ticket_volume": [
+      {
+        "signal_id": 33,
+        "problem": "Le support reçoit toujours les mêmes plaintes",
+        "dimension": "Qualité perçue",
+        "role": null,
+        "workshops": [
+          "retro-5-whys",
+          "customer-interview",
+          "fishbone-ishikawa"
+        ]
+      }
+    ],
+    "recurring_incident_rate": [
+      {
+        "signal_id": 33,
+        "problem": "Le support reçoit toujours les mêmes plaintes",
+        "dimension": "Qualité perçue",
+        "role": null,
+        "workshops": [
+          "retro-5-whys",
+          "customer-interview",
+          "fishbone-ishikawa",
+          "definition-of-done-workshop"
+        ]
+      }
+    ],
+    "customer_satisfaction_score": [
+      {
+        "signal_id": 33,
+        "problem": "Le support reçoit toujours les mêmes plaintes",
+        "dimension": "Qualité perçue",
+        "role": null,
+        "workshops": [
+          "retro-5-whys",
+          "customer-interview",
+          "fishbone-ishikawa",
+          "kano-model"
+        ]
+      },
+      {
+        "signal_id": 35,
+        "problem": "On ne sait pas mesurer la satisfaction autrement que le NPS",
+        "dimension": "Qualité perçue",
+        "role": null,
+        "workshops": [
+          "customer-interview",
+          "jobs-to-be-done",
+          "team-metrics-dashboard",
+          "kano-model"
+        ]
+      }
+    ],
+    "response_time": [
+      {
+        "signal_id": 34,
+        "problem": "Les temps de réponse ou performances dégradent l’expérience",
+        "dimension": "Qualité perçue",
+        "role": null,
+        "workshops": [
+          "value-stream-analysis",
+          "user-journey-mapping",
+          "risk-storming",
+          "retro-5-whys"
+        ]
+      }
+    ],
+    "error_rate": [
+      {
+        "signal_id": 34,
+        "problem": "Les temps de réponse ou performances dégradent l’expérience",
+        "dimension": "Qualité perçue",
+        "role": null,
+        "workshops": [
+          "value-stream-analysis",
+          "user-journey-mapping",
+          "risk-storming",
+          "retro-5-whys"
+        ]
+      }
+    ],
+    "abandonment_rate": [
+      {
+        "signal_id": 34,
+        "problem": "Les temps de réponse ou performances dégradent l’expérience",
+        "dimension": "Qualité perçue",
+        "role": null,
+        "workshops": [
+          "value-stream-analysis",
+          "user-journey-mapping",
+          "risk-storming",
+          "lean-ux-canvas"
+        ]
+      }
+    ],
+    "nps": [
+      {
+        "signal_id": 35,
+        "problem": "On ne sait pas mesurer la satisfaction autrement que le NPS",
+        "dimension": "Qualité perçue",
+        "role": null,
+        "workshops": [
+          "customer-interview",
+          "jobs-to-be-done",
+          "team-metrics-dashboard",
+          "kano-model"
+        ]
+      }
+    ],
+    "task_success_rate": [
+      {
+        "signal_id": 35,
+        "problem": "On ne sait pas mesurer la satisfaction autrement que le NPS",
+        "dimension": "Qualité perçue",
+        "role": null,
+        "workshops": [
+          "customer-interview",
+          "jobs-to-be-done",
+          "team-metrics-dashboard",
+          "user-journey-mapping"
+        ]
+      }
+    ],
+    "customer_rating_score": [
+      {
+        "signal_id": 36,
+        "problem": "On sort des améliorations, mais les notes ou avis ne bougent pas",
+        "dimension": "Produit",
+        "role": null,
+        "workshops": [
+          "customer-interview",
+          "user-journey-mapping",
+          "hypothesis-driven-development"
+        ]
+      }
+    ],
+    "objective_alignment_score": [
+      {
+        "signal_id": 37,
+        "problem": "Les parties prenantes ne partagent pas la même définition de la valeur",
+        "dimension": "Management",
+        "role": null,
+        "workshops": [
+          "impact-mapping",
+          "okr-workshop",
+          "matrice-des-attendus",
+          "lean-inception"
+        ]
+      }
+    ]
+  }
+}

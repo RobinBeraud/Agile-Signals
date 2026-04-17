@@ -1,0 +1,3891 @@
+{
+  "meta": {
+    "name": "Agile Signals – Workshops Library",
+    "version": "v3",
+    "generated_at": "2026-03-03T00:03:37.775Z",
+    "counts": {
+      "total": 168,
+      "from_pdf": 84,
+      "curated_seed": 12,
+      "enriched": 79
+    },
+    "notes": [
+      "Fusion de la bibliothèque curatée (Moving Motivators, Kanbanzine, etc.) + extraction SERIOUS-GAME-RECUEIL-AGILE.pdf.",
+      "Dédoublonnage basé sur le titre normalisé ; conservation de l’entrée la plus riche et fusion des tags/intents.",
+      "Si une URL manquait, valeur par défaut: https://coach-agile.com/",
+      "Enrichissement v3 : +79 ateliers curatés (rétrospectives, discovery, priorisation, planning, team building, coaching, métriques)."
+    ]
+  },
+  "workshops": [
+    {
+      "id": "impact-mapping",
+      "name": "Impact Mapping",
+      "type": "atelier",
+      "intent": [
+        "hypotheses",
+        "produit",
+        "strategie",
+        "valeur"
+      ],
+      "description_short": "Relier un objectif business à des acteurs, des impacts attendus et des livrables (hypothèses testables).",
+      "when_to_use": "Quand il faut arbitrer, aligner des stakeholders, ou éviter de livrer des features sans impact.",
+      "duration_min": 90,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "impact",
+        "okrs",
+        "product"
+      ],
+      "url": "https://coach-agile.com/2017/05/impact-mapping-atelier-agile/",
+      "source": {
+        "origin": "coach-agile.com",
+        "curated": true
+      }
+    },
+    {
+      "id": "matrice-des-attendus",
+      "name": "La matrice des attendus",
+      "type": "atelier",
+      "intent": [
+        "clarification",
+        "roles_responsibilities",
+        "prise_de_conscience"
+      ],
+      "description_short": "Clarifier les rôles, attentes et zones grises entre acteurs pour réduire les tensions et les malentendus.",
+      "when_to_use": "Quand la collaboration se dégrade, que chacun pense que “l’autre doit…”, ou qu’il y a des conflits de rôles.",
+      "duration_min": 60,
+      "group_size": "4–20",
+      "difficulty": "facile",
+      "tags": [
+        "collaboration",
+        "alignement",
+        "roles",
+        "responsabilites"
+      ],
+      "url": "https://coach-agile.com/2021/12/la-matrice-des-attendus/",
+      "source": {
+        "origin": "coach-agile.com",
+        "curated": true
+      }
+    },
+    {
+      "id": "story-mapping",
+      "name": "Story Mapping",
+      "type": "atelier",
+      "intent": [
+        "mvp",
+        "priorisation",
+        "produit",
+        "vision"
+      ],
+      "description_short": "Construire une vision partagée du parcours utilisateur et prioriser un MVP de manière concrète.",
+      "when_to_use": "Quand le backlog est illisible, que l’équipe manque de vision, ou pour cadrer un MVP.",
+      "duration_min": 120,
+      "group_size": "4–20",
+      "difficulty": "intermediaire",
+      "tags": [
+        "backlog",
+        "discovery",
+        "product"
+      ],
+      "url": "https://coach-agile.com/serious-game/story-mapping/",
+      "source": {
+        "origin": "coach-agile.com",
+        "curated": true
+      }
+    },
+    {
+      "id": "value-stream-mapping",
+      "name": "Value Stream Mapping",
+      "type": "atelier",
+      "intent": [
+        "flow",
+        "goulots",
+        "lead_time",
+        "amelioration_continue"
+      ],
+      "description_short": "Cartographier un flux de bout en bout pour rendre visibles les attentes, goulots et gaspillages, puis prioriser des améliorations.",
+      "when_to_use": "Quand le Cycle Time est long, que les tickets stagnent, qu’il y a beaucoup de dépendances/attentes.",
+      "duration_min": 180,
+      "group_size": "6–18",
+      "difficulty": "avance",
+      "tags": [
+        "lean",
+        "flow",
+        "process"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "recueil-serious-games-coach-agile",
+      "name": "Serious Games : le recueil (Coach Agile)",
+      "type": "ressource",
+      "intent": [
+        "catalogue",
+        "serious_game",
+        "formation"
+      ],
+      "description_short": "Recueil de serious games pour animer des formations, séminaires et rétros (inspiration + fiches).",
+      "when_to_use": "Quand tu veux piocher rapidement un jeu pour faire vivre un concept (flow, collaboration, changement…).",
+      "duration_min": null,
+      "group_size": null,
+      "difficulty": "facile",
+      "tags": [
+        "catalogue",
+        "serious_game"
+      ],
+      "url": "https://coach-agile.com/serious-game-le-recueil/",
+      "source": {
+        "origin": "coach-agile.com",
+        "curated": true
+      }
+    },
+    {
+      "id": "delegation-poker",
+      "name": "Delegation Poker",
+      "type": "serious_game",
+      "intent": [
+        "delegation",
+        "autonomie",
+        "clarification"
+      ],
+      "description_short": "Aligner l’équipe et le management sur les niveaux de délégation (qui décide quoi, et comment).",
+      "when_to_use": "Quand l’équipe n’a pas de clarté sur son périmètre, ou quand “l’autonomie” reste un mot.",
+      "duration_min": 60,
+      "group_size": "4–12",
+      "difficulty": "facile",
+      "tags": [
+        "management30",
+        "roles",
+        "decision",
+        "autonomie"
+      ],
+      "url": "https://management30.com/practice/delegation-poker/",
+      "source": {
+        "origin": "management30.com",
+        "curated": true
+      }
+    },
+    {
+      "id": "kanban-bootstrap",
+      "name": "Kanban Bootstrap",
+      "type": "serious_game",
+      "intent": [
+        "amelioration_continue",
+        "coaching",
+        "kanban"
+      ],
+      "description_short": "Jeu de coaching Kanban pour aider une équipe à trouver ses prochaines pistes d’amélioration du flux en autonomie.",
+      "when_to_use": "Quand une équipe a déjà un système (même informel) et veut identifier les meilleurs leviers d’amélioration.",
+      "duration_min": 90,
+      "group_size": "4–12",
+      "difficulty": "intermediaire",
+      "tags": [
+        "coaching",
+        "flow",
+        "kanban"
+      ],
+      "url": "https://coach-agile.com/serious-game/kanban-bootstrap/",
+      "source": {
+        "origin": "coach-agile.com",
+        "curated": true
+      }
+    },
+    {
+      "id": "kanbanzine",
+      "name": "Kanbanzine",
+      "type": "serious_game",
+      "intent": [
+        "flow",
+        "goulots",
+        "kanban",
+        "wip"
+      ],
+      "description_short": "Simulation Kanban (création d’un magazine) pour comprendre WIP limits, goulots, flux tiré et amélioration continue.",
+      "when_to_use": "Pour introduire Kanban / Flow, ou faire “percuter” les limites du multitâche et des files d’attente.",
+      "duration_min": 60,
+      "group_size": "6–20",
+      "difficulty": "facile",
+      "tags": [
+        "flow",
+        "kanban",
+        "training"
+      ],
+      "url": "https://coach-agile.com/serious-game/kanbanzine/",
+      "source": {
+        "origin": "coach-agile.com",
+        "curated": true
+      }
+    },
+    {
+      "id": "moving-motivators",
+      "name": "Moving Motivators",
+      "type": "serious_game",
+      "intent": [
+        "engagement",
+        "motivation",
+        "prise_de_conscience"
+      ],
+      "description_short": "Explorer la motivation intrinsèque (Management 3.0) et identifier des actions concrètes pour la soutenir.",
+      "when_to_use": "Quand tu sens une baisse d’énergie, des incompréhensions, ou lors d’un changement (organisation, produit, rôle).",
+      "duration_min": 60,
+      "group_size": "4–15",
+      "difficulty": "facile",
+      "tags": [
+        "coaching",
+        "engagement",
+        "management30"
+      ],
+      "url": "https://coach-agile.com/serious-game/moving-motivators/",
+      "source": {
+        "origin": "coach-agile.com",
+        "curated": true
+      }
+    },
+    {
+      "id": "pizzas-kanban-game",
+      "name": "Pizzas Kanban Game",
+      "type": "serious_game",
+      "intent": [
+        "flow",
+        "goulots",
+        "kanban",
+        "wip"
+      ],
+      "description_short": "Simulation Kanban avec une métaphore universelle (pizza) : WIP limit, goulot d’étranglement, flux poussé vs tiré.",
+      "when_to_use": "Quand tu veux un jeu très accessible pour faire comprendre le flow à des non-tech.",
+      "duration_min": 60,
+      "group_size": "6–20",
+      "difficulty": "facile",
+      "tags": [
+        "flow",
+        "icebreaker",
+        "kanban"
+      ],
+      "url": "https://coach-agile.com/serious-game/pizzas-kanban-game/",
+      "source": {
+        "origin": "coach-agile.com",
+        "curated": true
+      }
+    },
+    {
+      "id": "split-poker",
+      "name": "Split Poker",
+      "type": "serious_game",
+      "intent": [
+        "backlog",
+        "batch_size",
+        "decoupage",
+        "flow"
+      ],
+      "description_short": "Exercice participatif pour apprendre à découper des user stories trop grosses en items livrables.",
+      "when_to_use": "Quand le backlog est rempli d’items trop gros et que le Cycle Time explose.",
+      "duration_min": 45,
+      "group_size": "4–15",
+      "difficulty": "facile",
+      "tags": [
+        "backlog",
+        "flow",
+        "product"
+      ],
+      "url": "https://coach-agile.com/serious-game/split-poker/",
+      "source": {
+        "origin": "coach-agile.com",
+        "curated": true
+      }
+    },
+    {
+      "id": "kanban-frog-factory",
+      "name": "The Kanban Frog Factory",
+      "type": "serious_game",
+      "intent": [
+        "kanban",
+        "flow",
+        "cadence",
+        "wip"
+      ],
+      "description_short": "Simulation Kanban avec origami : itérations courtes, flux, limites, et amélioration progressive du système.",
+      "when_to_use": "Pour enseigner Kanban avec une simulation rythmée et mémorable.",
+      "duration_min": 60,
+      "group_size": "4–10",
+      "difficulty": "intermediaire",
+      "tags": [
+        "kanban",
+        "training",
+        "flow"
+      ],
+      "url": "https://coach-agile.com/serious-game/the-kanban-frog-factory/",
+      "source": {
+        "origin": "coach-agile.com",
+        "curated": true
+      }
+    },
+    {
+      "id": "sg_1-2-3-go",
+      "name": "1,2,3 Go !",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Tenez vos mains comme si vous alliez applaudir et expliquer : \"Je vais doucement compter jusqu'à 3, ensuite je dirais GO !. Lorsque je dirais GO, tout le monde tapera dans ses mains\" Comptez doucement jusqu'à 3, puis cla",
+      "when_to_use": "",
+      "duration_min": 5,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://chrisdeniaud.com/wikiAGFr/inx.php?title=1_2_3_GO_!",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 30
+      }
+    },
+    {
+      "id": "sg_2-verites-et-1-mensonge-fact-or-fiction",
+      "name": "2 Vérités Et 1 Mensonge / Fact Or Fiction",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Présentez-vous en 3 affirmations…. 2 seront vraies et une fausse Aux autres participants de les distinguer",
+      "when_to_use": "",
+      "duration_min": 10,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/contactez-coach-agile/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 22
+      }
+    },
+    {
+      "id": "sg_agile-burger-quiz",
+      "name": "Agile Burger Quiz",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le concept d’Agile Burger Quiz consiste à répondre à des questions plus ou moins loufoques afin d'atteindre les 25 miams, avant l'équipe adverse. L'équipe vainqueur voit son champion participer à l'épreuve du « Burger de",
+      "when_to_use": "",
+      "duration_min": 20,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/serious-game-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 56
+      }
+    },
+    {
+      "id": "sg_agile-smells",
+      "name": "Agile Smells !!",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Comme disent les Anglais… Agile Smells ! Extrêmement fun, à la limite de l’impertinence, vous allez rencontrer les plus mauvaises pratiques qui soient. Qu’est-ce qui est pire ? « Un sprint à durée variable » ou « livrer",
+      "when_to_use": "",
+      "duration_min": 18,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://coach-agile.com/2019/06/agile-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 98
+      }
+    },
+    {
+      "id": "sg_agile-taboo",
+      "name": "Agile Taboo !",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "L'agilité vous en avez entendu parler, et vous êtes venu voir. Vous avez entendu IC, TDD, BDD, Pair Programming… et vous avez compris que c'était très technique. Et puis on a vous a dit : product owner, backlog, scrum ma",
+      "when_to_use": "",
+      "duration_min": 50,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://coach-agile.com/serious-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 105
+      }
+    },
+    {
+      "id": "sg_agile-topics-cards",
+      "name": "Agile Topics Cards",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Que vous souhaitiez : 1. Trouver de l’inspiration pour écrire des blogs 2. Échanger en équipe lors d’une rétrospective 3. Accroître son développement personnel 4. Les utiliser lors d’un Lean Coffee 5. Évaluation organisa",
+      "when_to_use": "",
+      "duration_min": 45,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://lucyinthescrum.com/agile-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 70
+      }
+    },
+    {
+      "id": "sg_animagile",
+      "name": "Animagile",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Une idée d’animation 1. Prendre 10 cartes au hasard, les mélanger et en faire une pile sans les regarder et ranger les autres cartes dans le paquet. 2. Prendre la 1ère carte : Ce sera votre manager • on ne choisit pas so",
+      "when_to_use": "",
+      "duration_min": 50,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://www.supertilt.fr/boutique/an",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 106
+      }
+    },
+    {
+      "id": "sg_architectes-batisseurs-artists-specifiers-2",
+      "name": "Architectes & Batisseurs / Artists & Specifiers #2",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "En équipe, venez réaliser la copie conforme d’une construction ou seul l’architecte voit la photographie de la construction et peut oralement en discuter avec des bâtisseurs sans voir le résultat obtenu.",
+      "when_to_use": "",
+      "duration_min": 40,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://sjaillais.wordpress.com/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 26
+      }
+    },
+    {
+      "id": "sg_artists-specifiers",
+      "name": "Artists & Specifiers",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "En équipe de 4 à 6 : • Rôles : Les artistes dessinent, les specifieurs spécifient. • Un Specifieur est également messager. Il peut transmettre sa spec aux artistes. Les artistes doivent réaliser un dessin sans l’avoir vu",
+      "when_to_use": "",
+      "duration_min": 40,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/wp-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 24
+      }
+    },
+    {
+      "id": "sg_au-tableau",
+      "name": "Au Tableau !",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "« Au tableau » est un atelier ludique pour faire prendre conscience de la puissance du management visuel et de la nécessité d’avoir un tableau des tâches fonctionnel, utile … et joli. Sur 2 itérations, les équipes sont i",
+      "when_to_use": "",
+      "duration_min": 90,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://www.agilex.fr/jeu-au-tableau/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 35
+      }
+    },
+    {
+      "id": "sg_brisons-la-chaine",
+      "name": "Brisons La Chaine !",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le facilitateur dessine sur un post-it un dessin. Le premier participant formalise (spécifie ?) le dessin sous forme de texte. Le second re-dessine uniquement à partir des spécifications fournie. Le troisième re-spécifie",
+      "when_to_use": "",
+      "duration_min": 2,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://tastycupcakes.org/2013/02/co",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 32
+      }
+    },
+    {
+      "id": "sg_celebrity-priorization",
+      "name": "Celebrity Priorization",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Un paquebot où voyagent quelques célébrités commence à sombrer dans les eaux de l’Atlantique. Votre équipe aura pour mission de décider dans quel ordre vous allez évacuer vos célébrités sachant que vous n’avez qu’un seul",
+      "when_to_use": "",
+      "duration_min": 2,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/2014/02/jeu-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 28
+      }
+    },
+    {
+      "id": "sg_communication-race",
+      "name": "Communication Race",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "L'objectif des joueurs est de collaborer ensemble afin de parcourir un circuit tracé sur une table avec un carton où est planté un feutre et d’où sort une ficelle par équipier.",
+      "when_to_use": "",
+      "duration_min": 20,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://www.agilegamesfrance.fr/index.php?title=Communication_Race",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 11
+      }
+    },
+    {
+      "id": "sg_cover-story",
+      "name": "Cover Story",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "En équipe, les participants sont invités à se projeter dans le futur : le projet sur lequel ils travaillent est une véritable réussite, à tel point qu’il fait la « une » d’un magazine. Cette « une » doit mettre en avant",
+      "when_to_use": "",
+      "duration_min": 60,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://www.innovationgames.com/o",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 47
+      }
+    },
+    {
+      "id": "sg_craft-challenges",
+      "name": "Craft Challenges",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Les cartes « Challenges » consistent à faire du team building, en impliquant les individus sur des sujets particuliers, en apportant du fun : participer à un entretien d’embauche, faire une photo d’équipe ou faciliter un",
+      "when_to_use": "",
+      "duration_min": null,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://agilepartner.github.io/craft-entreprise/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 97
+      }
+    },
+    {
+      "id": "sg_crowdfunding-workshop",
+      "name": "Crowdfunding Workshop",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le principe de “Buy a Feature” demeure : pousser les participants à échanger, et à se convaincre mutuellement afin d’être en mesure d’investir à plusieurs sur les fonctionnalités apportant à leurs yeux les plus fortes va",
+      "when_to_use": "",
+      "duration_min": 90,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://chris.deniaud.eu/2016/10/cro",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 40
+      }
+    },
+    {
+      "id": "sg_daily-scrum-from-hell",
+      "name": "Daily Scrum From Hell",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "« DAILY SCRUM FROM HELL » est un atelier destiné à expérimenter/analyser le déroulement d’un… Daily Scrum ou Stand-Up ☺ Comment jouer : Prévoir 2 tiers de cartes \"équipier\" et 1 tiers de carte de \"mauvais comportement\".",
+      "when_to_use": "",
+      "duration_min": 15,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://coach-agile.com/serious-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 100
+      }
+    },
+    {
+      "id": "sg_demain-a-la-une",
+      "name": "Demain À La Une !",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "« Demain à la une ! » est un atelier tiré inspiré de l’innovation game « Product Box ». L’objectif est d’identifier les fonctionnalités d’un produit apportant le plus de valeur . On demande aux participants d’imaginer la",
+      "when_to_use": "",
+      "duration_min": 90,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/wp-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 90
+      }
+    },
+    {
+      "id": "sg_devops-game",
+      "name": "Devops Game",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Vous construisez des logiciels ? Vous avez des équipes de build (devs) qui réalisent en permanence de nombreuses fonctionnalités ? Vous avez des équipes d’exploitation (ops) qui cherchent en priorité à maintenir un systè",
+      "when_to_use": "",
+      "duration_min": 90,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://coach-agile.com/wp-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 91
+      }
+    },
+    {
+      "id": "sg_divergency-poker",
+      "name": "Divergency Poker",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le facilitateur lit une affirmation. Par exemple : « Cet atelier est super ! ». Comme pour un planning poker, chaque membre de l’équipe va choisir une carte entre 1 et 40 (8 cartes issues de la suite de Fibonacci ) qui c",
+      "when_to_use": "",
+      "duration_min": 60,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/contactez-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 80
+      }
+    },
+    {
+      "id": "sg_dod-kards",
+      "name": "Dod Kards",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le Jeu est composé de cartes « critères » qui peuvent potentiellement faire partie de la Définition de Fini d’une équipe et de cartes « choix » : “Oui”, pour les critères que à inclure dans la Définition de Fini de l’équ",
+      "when_to_use": "",
+      "duration_min": 25,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 39
+      }
+    },
+    {
+      "id": "sg_dor-kards",
+      "name": "Dor Kards",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "C’est un atelier, souvent utilisé au lancement d’un projet ou d’une équipe pour construire rapidement et collaborativement la DEFINITION OF READY. D.OR KARDS (dérivé de DOD KARDS) est un jeu de cartes dont le but est de",
+      "when_to_use": "",
+      "duration_min": 20,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 42
+      }
+    },
+    {
+      "id": "sg_debriefing-kards",
+      "name": "Débriefing Kards",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Les Debriefing Kards sont des cartes à distribuer pour debriefer en intelligence collective, suivant des modèles de debriefing (Kirkpatrick, CIPP, HAD, …) de votre choix. Elles aident les participants à s’impliquer dans",
+      "when_to_use": "",
+      "duration_min": 10,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 103
+      }
+    },
+    {
+      "id": "sg_egg-drop-challenge",
+      "name": "Egg Drop Challenge",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "En équipe, créer une structure pour permettre a un oeuf de faire une chute d’environ 2 mètres de haut sans se casser.",
+      "when_to_use": "",
+      "duration_min": 50,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/contactez-coach-agile/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 14
+      }
+    },
+    {
+      "id": "sg_empathy-map",
+      "name": "Empathy Map",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le principe est d’amener les participants à entrer en « empathie » avec une cible spécifique : • Voir ce qu’elle voit, • Entendre ce qu’elle entend • Dire ce qu’elle dit • Ressentir ce qu’elle ressent Attention, l’idée n",
+      "when_to_use": "",
+      "duration_min": 45,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://agilelucero.com/lean/the-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 77
+      }
+    },
+    {
+      "id": "sg_en-avant-lagile",
+      "name": "En Avant L’Agile",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Les participants forment une ligne au fond de la salle au début de ce jeu. Le facilitateur va poser des questions au fur et à mesure du jeu. Chaque personne qui pense connaitre la réponse à une question va avancer d’un p",
+      "when_to_use": "",
+      "duration_min": 5,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/contactez-coach-agile/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 37
+      }
+    },
+    {
+      "id": "sg_face-wall",
+      "name": "Face Wall",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "En début de séminaire, chaque participant ajoute sa carte de visite, sa photo ou personnalise son avatar. Puis Il utilise les pastilles de la couleur de sa zone géographique (ou de son service, de sa BU...) pour identifi",
+      "when_to_use": "",
+      "duration_min": 10,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://www.erudia-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 68
+      }
+    },
+    {
+      "id": "sg_fast-codev",
+      "name": "Fast Codev",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Les participants se réunissent et choisissent une problématique apportée par l’un des membres du groupe, appelé « le porteur de sujet ». Les autres participants, appelés « les contributeurs », vont proposer des solutions",
+      "when_to_use": "",
+      "duration_min": 60,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/wp-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 48
+      }
+    },
+    {
+      "id": "sg_guess-what-i-am",
+      "name": "Guess What I Am",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le facilitateur colle un post-it dans le dos de chacun des participants. Sur chaque post-it est écrit un mot qui représente des choses plus ou moins faciles à déterminer en taille, par exemple : • Livre • Roman • Planète",
+      "when_to_use": "",
+      "duration_min": 5,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://blog.myagilepartner.fr/index.",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 81
+      }
+    },
+    {
+      "id": "sg_hack-the-code",
+      "name": "Hack The Code",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "1. Inviter les participant à former des binômes. 2. Distribuez leur les enveloppes. Chaque enveloppe contient: • Un message caché à déchiffrer (le même pour tout le monde). • Un indice (propre à chaque groupe). 3. Enumér",
+      "when_to_use": "",
+      "duration_min": 10,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://coach-agile.com/wp-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 102
+      }
+    },
+    {
+      "id": "sg_jeopardy",
+      "name": "Jeopardy",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "À l’origine, Jeopardy est un jeu télévisé américain disposant d’un système de questions/réponses inversées. À partir de réponses également appelées des indices, les candidats doivent trouver la question correspondante. P",
+      "when_to_use": "",
+      "duration_min": 45,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 76
+      }
+    },
+    {
+      "id": "sg_kaizen-game",
+      "name": "Kaizen Game",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le jeu doit démontrer les concepts suivants : • Si on ne fait rien pour s’améliorer, on ne",
+      "when_to_use": "",
+      "duration_min": 60,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://www.soat.fr/publications/kaiz",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 49
+      }
+    },
+    {
+      "id": "sg_la-crevasse",
+      "name": "La Crevasse",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Répartissez-vous en binôme • 1ère itération : avancez le long de la crevasse en ayant vos mains en contact sans avoir les doigts lies…. et sans tomber dans la crevasse",
+      "when_to_use": "",
+      "duration_min": 20,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/coach-agile-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 13
+      }
+    },
+    {
+      "id": "sg_la-prairie-agile",
+      "name": "La Prairie Agile",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Deux équipes, deux dessins à produire, deux instructions différentes pour le même objectif. Le jeu se déroule en 3 étapes distinctes : le dessin de l’équipe 1, le dessin de l’équipe 2, et le debrief. Avant de démarrer le",
+      "when_to_use": "",
+      "duration_min": 10,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://blog.soat.fr/2015/10/serious-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 17
+      }
+    },
+    {
+      "id": "sg_le-jeu-de-la-constellation",
+      "name": "Le Jeu De La Constellation",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Vous allez former un cercle autour de nous. Pour chaque question posée, plus vous vous sentez proches de la réponse, plus vous vous rapprocherez du centre du cercle",
+      "when_to_use": "",
+      "duration_min": 5,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://www.agilegamesfrance.fr/index.php?title=Constellation",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 18
+      }
+    },
+    {
+      "id": "sg_le-labyrinthe-agile",
+      "name": "Le Labyrinthe Agile",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le labyrinthe sera créé et représenté par une grille, faite en scotch de peintre, au sol. Le chemin de sortie est représenté par une série de carrés connectés allant d’une extrémité à l’autre de la grille. Lorsqu’un memb",
+      "when_to_use": "",
+      "duration_min": 40,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 96
+      }
+    },
+    {
+      "id": "sg_le-meilleur-par-le-pire",
+      "name": "Le Meilleur Par Le Pire",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Si l’équipe ou une personne à un problème à résoudre : 1. Elle l’exprime clairement 2. Les participants font la liste des pires idées possibles (pour échouer, empirer encore plus le problème, …) 3. En groupe les particip",
+      "when_to_use": "",
+      "duration_min": 45,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-approche-paradoxale/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 57
+      }
+    },
+    {
+      "id": "sg_le-mur-dhumeur",
+      "name": "Le Mur D’Humeur",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le mur d'humeur est à disposition des participants tout au long d'un séminaire. Si vous souhaitez observer l'évolution de l'humeur en cours de séminaire, vous pouvez distribuer des pastilles d'une couleur en début de jou",
+      "when_to_use": "",
+      "duration_min": 10,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://www.erudia-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 67
+      }
+    },
+    {
+      "id": "sg_le-musee-agile",
+      "name": "Le Musée Agile",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "4 participants, chacun représente les phases d’un projet classique (c’est à dire à l’ancienne…) : disons par exemple : définition, spécification, réalisation, recette. Une personne chronomètre : le temps de la première p",
+      "when_to_use": "",
+      "duration_min": 10,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://blog.crisp.se/2008/09/08/mat",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 44
+      }
+    },
+    {
+      "id": "sg_le-nombre-secret",
+      "name": "Le Nombre Secret",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Chaque participant écrit un nombre sur un post- it. Les post-it sont pliés et rangés (dans la poche de son rédacteur par exemple)… Il est SECRET. Les participants ont 4 minutes pour se classer par ordre croissant SANS PA",
+      "when_to_use": "",
+      "duration_min": 5,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 19
+      }
+    },
+    {
+      "id": "sg_le-nud-humain",
+      "name": "Le Nœud Humain",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Distinguez deux groupes (6 personnes au minimum par groupe, nombre pair de participants dans chaque groupe) et un « chef ». Appelez-le comme vous voulez : Manager, chef de projet, chef d’équipe… Faîtes sortir le Chef pen",
+      "when_to_use": "",
+      "duration_min": 10,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://www.guillaumeroucou.com/de",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 51
+      }
+    },
+    {
+      "id": "sg_le-pas-japonais",
+      "name": "Le Pas Japonais",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Un nombre équivalent de personnes de part et d’autres d’une case vide. Objectif : que les personnes de gauche passent à droite et celle de droite à gauche 2 règles : 1. Je peux avancer d’une case si elle est vide 2. Je p",
+      "when_to_use": "",
+      "duration_min": 50,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://www.kokan.fr/post/le-pas-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 93
+      }
+    },
+    {
+      "id": "sg_le-prenom-agile",
+      "name": "Le Prénom Agile",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le jeu de la multitâche se déroule en 2 itérations (plus bien entendu le débrief) : • Itération 1 : Écrire 5 prénoms, tous en même temps et mesurer le temps pour écrire un prénom et au total. • Itération 2 : Écrire 5 pré",
+      "when_to_use": "",
+      "duration_min": 30,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://coach-multitasking-game/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 87
+      }
+    },
+    {
+      "id": "sg_le-stratege-chinois",
+      "name": "Le Stratège Chinois",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Si l’équipe ou une personne à un problème à résoudre : 1. Elle l’exprime clairement 2. Chaque participant tire au hasard un des 36 stratagème chinois 3. Chaque participant formule une question inspirée par le stratagème",
+      "when_to_use": "",
+      "duration_min": 45,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-approche-paradoxale/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 66
+      }
+    },
+    {
+      "id": "sg_lego4devops",
+      "name": "Lego4Devops",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Lego4DevOps un est atelier de sensibilisation au DevOps. Il met en évidence de manière ludique les enjeux de cette approche. Il s'adresse à un public très large et ne nécessite aucunes connaissances techniques. Comprendr",
+      "when_to_use": "",
+      "duration_min": 50,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://lego4devops.github.io",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 92
+      }
+    },
+    {
+      "id": "sg_lego4scrum",
+      "name": "Lego4Scrum",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Quand utiliser cet atelier ? • En découverte : l’idée est de supprimer tous les termes agiles de l’atelier, cela provoque le vécu, et vous pouvez y faire référence lors d’une formation par exemple, cela crée le “Tilt”. C",
+      "when_to_use": "",
+      "duration_min": 120,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-decouvrez-lego4scrum/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 45
+      }
+    },
+    {
+      "id": "sg_les-6-chapeaux-de-la-reflexion",
+      "name": "Les 6 Chapeaux De La Réflexion",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "C’est au milieu des années 80 que de Bono a développé « les six chapeaux » suite à constat plutôt simple : nous tentons toujours d’en faire trop à la fois, et lorsque nous réfléchissons, nous avons tendance à laisser ven",
+      "when_to_use": "",
+      "duration_min": 30,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/contactez-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 73
+      }
+    },
+    {
+      "id": "sg_les-chaises-agile",
+      "name": "Les Chaises Agile",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Former 3 ou 4 groupes. Le Jeu se déroule",
+      "when_to_use": "",
+      "duration_min": 10,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://chrisdeniaud.com/wikiAGFr/inx.php?title=Le_Jeu_des_Chaises",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 59
+      }
+    },
+    {
+      "id": "sg_les-chaises-non-musicales",
+      "name": "Les Chaises Non Musicales",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "On dispose dans un espace vide un nombre de chaises correspondant au nombre de participants + une chaise. Chaque participant s’assoit sur une chaise, il en reste donc une de vide. L’objectif de l’équipe est d’empêcher l’",
+      "when_to_use": "",
+      "duration_min": 4,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://tastycupcakes.org/fr/2011/04/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 60
+      }
+    },
+    {
+      "id": "sg_les-derdians",
+      "name": "Les Derdians",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le groupe est scindé en deux : d'un côté les Derdians et de l'autre les ingénieurs. Les Derdians habitent Derdia, pays très vallonné n'ayant aucun pont. Aucun Derdian ne sait construire un pont. Actuellement, certains me",
+      "when_to_use": "",
+      "duration_min": 60,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 53
+      }
+    },
+    {
+      "id": "sg_les-personas",
+      "name": "Les Personas",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "L’animateur propose aux participants d’identifier quelques personas. Chaque groupe va travailler sur un persona puis restituer sa production, en se mettant au mieux à la place de ses usagers/clients. Le groupe va cherche",
+      "when_to_use": "",
+      "duration_min": 6,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/2014/06/les-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 62
+      }
+    },
+    {
+      "id": "sg_lost-in-transformation",
+      "name": "Lost In Transformation",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Réfléchissons sur le sens et les moyens d’une transformation sur 3 thèmes : • Pourquoi : donner du sens à une transformation, Comment : construire une transformation, • Quoi : identifier des actions pour ne plus se perdr",
+      "when_to_use": "",
+      "duration_min": null,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://openseriousgames.org/liste-des-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 99
+      }
+    },
+    {
+      "id": "sg_lavocat-de-lange",
+      "name": "L’Avocat De L’Ange",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Si l’équipe à un choix difficile à faire… Diviser l’équipe en 2 groupes : 1. Chaque groupe doit démontrer en quoi l’option qu’il préfère le moins est la meilleure 2. Pitcher son argumentaire 3. Reconsidérer en équipe le",
+      "when_to_use": "",
+      "duration_min": 45,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-approche-paradoxale/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 65
+      }
+    },
+    {
+      "id": "sg_marshmallow-challenge",
+      "name": "Marshmallow Challenge",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le Marshmallow challenge est une métaphore pour les hypothèses cachées d’un projet: l’hypothèse dans le marshmallow challenge est que les marshmallows sont légers et pelucheux et facilement soutenus par les spaghettis. L",
+      "when_to_use": "",
+      "duration_min": 60,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 78
+      }
+    },
+    {
+      "id": "sg_matrice-now-how-wow",
+      "name": "Matrice Now How Wow",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "L’axe des abscisses représente l’originalité d’une idée. Celui des ordonnées sa complexité de mise en œuvre. • Now (bleu) – Idées faciles normales et faciles à déployer. Il s’agit en général d’idées connues, déjà éprouvé",
+      "when_to_use": "",
+      "duration_min": 30,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://gamestorming.com/how-now-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 58
+      }
+    },
+    {
+      "id": "sg_merge",
+      "name": "Merge !",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "« MERGE ! » est un atelier de type chauffe méninges pour démarrer vos sessions de créativité. Formez deux piles de cartes de quantité égales. L’animateur pioche deux cartes en même temps et demande aux participants d’ima",
+      "when_to_use": "",
+      "duration_min": 4,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://blog.goood.com/2020/04/06/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 104
+      }
+    },
+    {
+      "id": "sg_perdus-dans-le-desert",
+      "name": "Perdus Dans Le Désert",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Ce jeu peut permettre de mettre en évidence qu’il faut prendre le temps de partager une vision en début de projet. Une fois que tout le monde (développeur, product owner, scrum master, clients, sponsor, …) partage la mêm",
+      "when_to_use": "",
+      "duration_min": 40,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 43
+      }
+    },
+    {
+      "id": "sg_picture-novel",
+      "name": "Picture Novel",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "En petits groupes, après avoir brainstormé autour de leur idée, les participants en réalisent un storyboard et la mettent en scène via le roman- photo. Ils racontent « une histoire » avec des photos prises directement de",
+      "when_to_use": "",
+      "duration_min": 50,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/contactez-coach-agile/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 64
+      }
+    },
+    {
+      "id": "sg_pitch-lean-sauvez-notre-conf-call",
+      "name": "Pitch Lean / Sauvez Notre Conf Call",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Par équipe de 5, il faut créer et concevoir un produit innovant permettant de répondre aux différents « soucis » que nous rencontrons lors d ’une conf call.",
+      "when_to_use": "",
+      "duration_min": 40,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://www.linkedin.com/in/raphael",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 23
+      }
+    },
+    {
+      "id": "sg_product-box",
+      "name": "Product Box",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "L’idée est de choisir un objet, une notion, un artefact, un rôle, une société,… Un fois le sujet choisi, il faut chercher à le représenter comme une boite que l’on trouve dans un magasin. Sur la face principale, on mettr",
+      "when_to_use": "",
+      "duration_min": 60,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/product-box/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 36
+      }
+    },
+    {
+      "id": "sg_scrum-manger-retro",
+      "name": "Scrum Manger Rétro",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le facilitateur (le scrum master sur ce premier tour) va piocher et lire une carte question à voix haute. Il s’agit d’une phrase à trou. Les cartes « question » et cartes « réponse » sont généralement neutres. C’est l’as",
+      "when_to_use": "",
+      "duration_min": 40,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/retrospective-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 29
+      }
+    },
+    {
+      "id": "sg_secret-story",
+      "name": "Secret Story",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Les participants ont tous envoyé leur secret, connu de personne d’autre, en amont. Puis l’animateur a affiché au mur tous les secrets sur des feuilles A4 (une feuille par secret). Les participants vont proposer à tour de",
+      "when_to_use": "",
+      "duration_min": 15,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://icebreakerideas.com/icebreak",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 63
+      }
+    },
+    {
+      "id": "sg_sos-titanic-en-detresse",
+      "name": "Sos Titanic En Détresse",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Le Titanic a coule, Ouf ! Vous avez réussi a embarquer sur un canot de sauvetage, mais ce canot est a l’envers et les vivres sont immergés côte oppose. Votre mission : le retourner pour survivre !",
+      "when_to_use": "",
+      "duration_min": 15,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/contactez-coach-agile/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 27
+      }
+    },
+    {
+      "id": "sg_speed-boat",
+      "name": "Speed Boat",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "L’intérêt du Speed Boat est que le jeu peut s’avérer très utile dans pas mal de contexte, notre bateau représentant selon les cas le projet de développement, notre produit, soumis aux critiques et commentaires de ses uti",
+      "when_to_use": "",
+      "duration_min": 40,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/speed-boat/",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 12
+      }
+    },
+    {
+      "id": "sg_stack-race",
+      "name": "Stack Race",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "L’idée globale de chaque étape est de créer des piles de cubes. Il faut donc empiler les cubes les uns sur les autres. Chaque pile de cubes ne doit pas être contiguë à une autre. Il est beaucoup plus facile d’ériger de h",
+      "when_to_use": "",
+      "duration_min": 3,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://blog.soat.fr/2016/03/stack-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 50
+      }
+    },
+    {
+      "id": "sg_the-daily-scrum",
+      "name": "The Daily Scrum",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "« The daily Scrum » est un atelier destiné à expérimenter/analyser le déroulement d’un… Daily Scrum ou Stand-Up ☺ Nous nous situons au milieu du premier sprint du projet. Le support présente : • La situation actuelle (ét",
+      "when_to_use": "",
+      "duration_min": 3,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://chris.deniaud.eu/2019/03/the-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 89
+      }
+    },
+    {
+      "id": "sg_the-frog-factory",
+      "name": "The Frog Factory",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "The Frog Factory est une simulation de kanban. Ce jeu utilise le pliage d’une grenouille en origami pour enseigner les bases de Kanban. The Frog Factory se déroule en 5 itérations de six minutes chacune. Quatre participa",
+      "when_to_use": "",
+      "duration_min": 120,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 69
+      }
+    },
+    {
+      "id": "sg_the-helium-stick",
+      "name": "The Helium Stick",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Faites des équipes et répartissez-vous face à face Soutenez le « bâton », bras tendus. Faîtes descendre le bâton tous ensemble pour le poser au sol.",
+      "when_to_use": "",
+      "duration_min": 25,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://www.wilderdom.com/games/d",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 15
+      }
+    },
+    {
+      "id": "sg_the-mood-lane",
+      "name": "The Mood Lane",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Cette rétrospective se passe en deux temps : Dans la partie haute de la Timeline, demandez à chaque participant d’écrire sur post-it les évènements majeurs qui se sont passés durant la période de temps indiquée au tablea",
+      "when_to_use": "",
+      "duration_min": 45,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 75
+      }
+    },
+    {
+      "id": "sg_the-ultra-speed-ball",
+      "name": "The Ultra Speed Ball",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Faire transiter une balle dans un système le plus rapidement possible. Le système c’est votre équipe. Il y a 5 itérations…et bien sûr, il y a des contraintes ☺. A la fin de chaque tentative on s’octroie un petit moment (",
+      "when_to_use": "",
+      "duration_min": 15,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/scrum-ball-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 31
+      }
+    },
+    {
+      "id": "sg_turn-the-tables",
+      "name": "Turn The Tables",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Faites assoir tout le monde et distribuez deux post-it verts et deux post-it roses par personne : • Les post-it verts représentent les choses positives • Les post-it roses représentent les choses améliorables Attention à",
+      "when_to_use": "",
+      "duration_min": 30,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 74
+      }
+    },
+    {
+      "id": "sg_tweetospective",
+      "name": "Tweetospective",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Expliquez le principe de Twitter à l’assemblée. Ils vont devoir Tweeter sur le sprint, les #, @ et emoticon sont vivement encouragés. Une fois les Tweets écrits, chaque participant vient les coller sur le flux d’actualit",
+      "when_to_use": "",
+      "duration_min": 11,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://blog.xebia.fr/2017/11/16/agile",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 52
+      }
+    },
+    {
+      "id": "sg_values-advocacy",
+      "name": "Values Advocacy",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Il s’agit de faire 4 groupes. Deux groupes vont alternativement devoir défendre (et annoncer les limites) des deux parties de chaque Valeur du Manifeste Agile. Les deux autres groupes faisant office de jury. Par exemple,",
+      "when_to_use": "",
+      "duration_min": 45,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 20
+      }
+    },
+    {
+      "id": "sg_walk-stop",
+      "name": "Walk & Stop",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Walk & Stop se déroule en 3 tours pendant lesquels les participants vont devoir physiquement effectuer un mouvement selon ce que dira l’animateur : Tour 1 : Walk & Stop… et l’inverse ;) Tour 2 : Name & Clap…et l’inverse",
+      "when_to_use": "",
+      "duration_min": 15,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 33
+      }
+    },
+    {
+      "id": "sg_whats-that-comic",
+      "name": "What’S That Comic ?",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Chaque participant se voit attribuer une « case » de bande dessinée. Les participants peuvent parler mais n’ont pas le droit, quelque soit le moyen, de montrer leur image, leur « case ». Il faut s’ordonner dans la suite",
+      "when_to_use": "",
+      "duration_min": 25,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 21
+      }
+    },
+    {
+      "id": "sg_wildlife-sizing-poker",
+      "name": "Wildlife Sizing Poker",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "L’animateur endosse le rôle du Product Owner. Son Backlog est priorisé et il souhaite l’estimer. L’animateur aide l’équipe à « étalonner» en positionnant un élément « Léger » à 2 points, « moyen » à 8 points et « lourd »",
+      "when_to_use": "",
+      "duration_min": 30,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "http://coach-agile.com/wp-",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 61
+      }
+    },
+    {
+      "id": "sg_a-la-decouverte-des-biais-cognitifs",
+      "name": "À La Découverte Des Biais Cognitifs",
+      "type": "serious_game",
+      "intent": [],
+      "description_short": "Les biais cognitifs sont des mécanismes de pensée qui poussent le cerveau humain à tirer des conclusions incorrectes. Nous avons créé un jeu de 52 cartes UX de biais en français pour vous aider. Nous avons classé les bia",
+      "when_to_use": "",
+      "duration_min": 45,
+      "group_size": null,
+      "difficulty": null,
+      "tags": [],
+      "url": "https://stephaniewalter.design/fr/blo",
+      "source": {
+        "origin": "SERIOUS-GAME-RECUEIL-AGILE.pdf",
+        "collection": "Recueil de Serious Games by coach-agile.com",
+        "version": "5.1 (juillet 2020)",
+        "page": 101
+      }
+    },
+    {
+      "id": "retro-4ls",
+      "name": "4Ls – Liked, Learned, Lacked, Longed For",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "amelioration_continue",
+        "feedback"
+      ],
+      "description_short": "Rétrospective structurée en 4 quadrants : ce qu'on a aimé, appris, trouvé manquant, et ce dont on avait envie.",
+      "when_to_use": "Rétrospective de sprint classique. Format structuré, accessible même aux équipes peu habituées.",
+      "duration_min": 60,
+      "group_size": "3–12",
+      "difficulty": "facile",
+      "tags": [
+        "retrospective",
+        "feedback",
+        "equipe"
+      ],
+      "url": "https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-start-stop-continue",
+      "name": "Start / Stop / Continue",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "amelioration_continue",
+        "feedback"
+      ],
+      "description_short": "Identifier ce que l'équipe doit commencer à faire, arrêter de faire, et continuer. Format direct et actionnable.",
+      "when_to_use": "Quand l'équipe a besoin d'actions concrètes rapidement, ou pour débuter avec les rétrospectives.",
+      "duration_min": 45,
+      "group_size": "3–15",
+      "difficulty": "facile",
+      "tags": [
+        "retrospective",
+        "actions",
+        "equipe"
+      ],
+      "url": "https://www.mountaingoatsoftware.com/blog/a-simple-way-to-run-a-sprint-retrospective",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-mad-sad-glad",
+      "name": "Mad / Sad / Glad",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "emotions",
+        "engagement"
+      ],
+      "description_short": "Rétrospective axée sur les émotions : ce qui a mis en colère, attristé ou réjoui l'équipe pendant le sprint.",
+      "when_to_use": "Quand l'ambiance est tendue ou que les émotions ne sont pas exprimées. Utile pour créer de la sécurité psychologique.",
+      "duration_min": 45,
+      "group_size": "3–12",
+      "difficulty": "facile",
+      "tags": [
+        "retrospective",
+        "emotions",
+        "bien-etre"
+      ],
+      "url": "https://www.funretrospectives.com/mad-sad-glad/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-kalm",
+      "name": "KALM – Keep, Add, Less, More",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "amelioration_continue"
+      ],
+      "description_short": "Variante du Start/Stop/Continue avec gradation : garder, ajouter, faire moins, faire plus.",
+      "when_to_use": "Pour des rétrospectives plus nuancées où l'on ne veut pas tout arrêter/commencer mais ajuster l'intensité.",
+      "duration_min": 60,
+      "group_size": "3–12",
+      "difficulty": "facile",
+      "tags": [
+        "retrospective",
+        "amelioration",
+        "nuance"
+      ],
+      "url": "https://www.funretrospectives.com/kalm-keep-add-more-less/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-hot-air-balloon",
+      "name": "Hot Air Balloon (Rétrospective)",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "amelioration_continue",
+        "obstacles"
+      ],
+      "description_short": "Métaphore de la montgolfière : les vents favorables (ce qui nous aide), les sacs de sable (ce qui nous freine), et la destination (objectif).",
+      "when_to_use": "Quand l'équipe a du mal à identifier les vrais obstacles vs les forces positives. Bonne alternative au Speed Boat.",
+      "duration_min": 60,
+      "group_size": "4–15",
+      "difficulty": "facile",
+      "tags": [
+        "retrospective",
+        "metaphore",
+        "obstacles",
+        "objectifs"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-starfish",
+      "name": "Starfish Retrospective",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "amelioration_continue"
+      ],
+      "description_short": "5 branches : Stop / Less / Keep / More / Start. Format en étoile de mer pour graduer les changements.",
+      "when_to_use": "Quand Start/Stop/Continue est trop binaire. Permet d'exprimer les nuances (faire moins plutôt qu'arrêter).",
+      "duration_min": 60,
+      "group_size": "3–12",
+      "difficulty": "facile",
+      "tags": [
+        "retrospective",
+        "amelioration",
+        "gradation"
+      ],
+      "url": "https://www.funretrospectives.com/starfish/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-timeline",
+      "name": "Timeline Rétrospective",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "historique",
+        "emotions",
+        "apprentissage"
+      ],
+      "description_short": "Reconstituer la ligne du temps du sprint ou de la période avec les événements clés et les humeurs associées.",
+      "when_to_use": "Après un sprint long, difficile ou une release importante. Pour redonner du sens et identifier les patterns.",
+      "duration_min": 75,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "retrospective",
+        "timeline",
+        "apprentissage"
+      ],
+      "url": "https://www.funretrospectives.com/timeline-retrospective/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-futurospective",
+      "name": "Futurospective",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "vision",
+        "motivation"
+      ],
+      "description_short": "Se projeter dans le futur : imaginer le sprint idéal dans 3 mois, puis remonter au présent pour identifier les actions.",
+      "when_to_use": "Quand l'équipe est bloquée dans un mode \"listing de problèmes\". Pour insuffler de l'énergie positive et un cap.",
+      "duration_min": 75,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "retrospective",
+        "vision",
+        "prospective"
+      ],
+      "url": "https://www.funretrospectives.com/futurospective/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-team-radar",
+      "name": "Team Radar / Toile d'Araignée",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "evaluation",
+        "amelioration_continue"
+      ],
+      "description_short": "Évaluer collectivement l'équipe sur 6–8 dimensions (collaboration, qualité, livraison...) via une toile d'araignée.",
+      "when_to_use": "Pour objectiver la perception de l'équipe sur ses propres pratiques et suivre l'évolution d'un sprint à l'autre.",
+      "duration_min": 60,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "retrospective",
+        "evaluation",
+        "radar",
+        "equipe"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-kudo-wall",
+      "name": "Kudo Wall / Mur de Reconnaissance",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "reconnaissance",
+        "bien-etre",
+        "motivation"
+      ],
+      "description_short": "Chaque membre exprime sa gratitude envers ses collègues via des cartes Kudo. Crée de la reconnaissance et renforce les liens.",
+      "when_to_use": "En clôture de sprint ou de PI, quand l'équipe a besoin de célébrer et de reconnaitre les contributions.",
+      "duration_min": 20,
+      "group_size": "3–20",
+      "difficulty": "facile",
+      "tags": [
+        "reconnaissance",
+        "bien-etre",
+        "management30",
+        "feedback"
+      ],
+      "url": "https://management30.com/practice/kudo-cards/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-force-field",
+      "name": "Force Field Analysis (Rétrospective)",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "changement",
+        "obstacles",
+        "amelioration_continue"
+      ],
+      "description_short": "Kurt Lewin : identifier les forces qui soutiennent un changement et celles qui s'y opposent. Visualiser l'équilibre.",
+      "when_to_use": "Pour analyser pourquoi un changement n'avance pas, ou pour planifier l'adoption d'une nouvelle pratique.",
+      "duration_min": 60,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "changement",
+        "analyse",
+        "obstacles",
+        "lean"
+      ],
+      "url": "https://www.mindtools.com/pages/article/newTED_06.htm",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-circles-soup",
+      "name": "Circles & Soup",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "responsabilisation",
+        "obstacles"
+      ],
+      "description_short": "Classer les problèmes en 3 cercles : contrôle direct, influence indirecte, hors de portée (la \"soupe\"). Focus sur l'actionnable.",
+      "when_to_use": "Quand l'équipe se plaint de problèmes extérieurs sans agir sur ce qu'elle contrôle. Recadrer vers l'action possible.",
+      "duration_min": 60,
+      "group_size": "4–12",
+      "difficulty": "intermediaire",
+      "tags": [
+        "retrospective",
+        "responsabilisation",
+        "agency"
+      ],
+      "url": "https://www.funretrospectives.com/circles-and-soup/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-rose-bud-thorn",
+      "name": "Rose / Bud / Thorn",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "feedback",
+        "apprentissage"
+      ],
+      "description_short": "La rose (ce qui s'est bien passé), le bourgeon (opportunité à cultiver), l'épine (ce qui a posé problème). Court et visuel.",
+      "when_to_use": "Format rapide et visuel pour des rétrospectives courtes ou pour varier les formats. Accessible à tous.",
+      "duration_min": 30,
+      "group_size": "3–15",
+      "difficulty": "facile",
+      "tags": [
+        "retrospective",
+        "feedback",
+        "rapide"
+      ],
+      "url": "https://www.designthinking.fr/rose-bud-thorn/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-5-whys",
+      "name": "5 Pourquoi (Rétrospective Rootcause)",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "rootcause",
+        "amelioration_continue"
+      ],
+      "description_short": "Remonter à la cause racine d'un problème en demandant \"Pourquoi ?\" 5 fois de suite. Technique Toyota / Lean.",
+      "when_to_use": "Quand un problème récurrent revient sprint après sprint malgré des actions. Pour trouver la vraie cause.",
+      "duration_min": 45,
+      "group_size": "3–8",
+      "difficulty": "intermediaire",
+      "tags": [
+        "rootcause",
+        "lean",
+        "analyse",
+        "toyota"
+      ],
+      "url": "https://www.lean.org/LeanPost/Posting.cfm?LeanPostId=524",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-prime-directive",
+      "name": "Prime Directive – Norm Kerth",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "securite_psychologique",
+        "ouverture"
+      ],
+      "description_short": "Lire et s'accorder collectivement sur la Prime Directive avant toute rétrospective : chacun a fait de son mieux.",
+      "when_to_use": "En ouverture de rétrospective, surtout après un incident ou un sprint difficile. Créer un espace safe pour l'expression.",
+      "duration_min": 10,
+      "group_size": "3–20",
+      "difficulty": "facile",
+      "tags": [
+        "retrospective",
+        "securite",
+        "facilitation"
+      ],
+      "url": "https://retrospectivewiki.org/index.php?title=The_Prime_Directive",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-energie",
+      "name": "Niko-Niko / Baromètre d'Énergie",
+      "type": "atelier",
+      "intent": [
+        "bien-etre",
+        "engagement",
+        "mesure"
+      ],
+      "description_short": "Mesurer l'humeur quotidienne ou hebdomadaire de chaque membre par un simple emoji ou couleur sur un calendrier.",
+      "when_to_use": "En continu pour détecter tôt les baisses d'énergie collectives et individuelle. Indicateur leading du bien-être.",
+      "duration_min": 5,
+      "group_size": "3–20",
+      "difficulty": "facile",
+      "tags": [
+        "bien-etre",
+        "tracking",
+        "humeur",
+        "equipe"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-lean-coffee",
+      "name": "Lean Coffee (Rétrospective)",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "facilitation",
+        "democratie"
+      ],
+      "description_short": "Format de rétrospective sans agenda prédéfini : les sujets sont proposés par les participants, votés, puis timeboxés.",
+      "when_to_use": "Quand les sujets sont imprévisibles ou qu'il faut redonner la main aux équipes sur les sujets de rétro.",
+      "duration_min": 60,
+      "group_size": "4–15",
+      "difficulty": "facile",
+      "tags": [
+        "retrospective",
+        "auto-organisation",
+        "lean"
+      ],
+      "url": "http://leancoffee.org/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "retro-sailboat",
+      "name": "Sailboat / Bateau Agile",
+      "type": "atelier",
+      "intent": [
+        "retrospective",
+        "vision",
+        "obstacles",
+        "risques"
+      ],
+      "description_short": "Métaphore du voilier : le vent (ce qui nous pousse), les ancres (ce qui freine), le récif (risques), l'île (objectif).",
+      "when_to_use": "Pour une rétro à 4 dimensions combinant obstacles, forces, risques et vision. Plus riche que le Speed Boat.",
+      "duration_min": 75,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "retrospective",
+        "metaphore",
+        "vision",
+        "obstacles"
+      ],
+      "url": "https://www.funretrospectives.com/sailboat/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "user-journey-mapping",
+      "name": "User Journey Mapping",
+      "type": "atelier",
+      "intent": [
+        "discovery",
+        "ux",
+        "empathie",
+        "produit"
+      ],
+      "description_short": "Cartographier le parcours complet d'un utilisateur avec ses actions, émotions, points de friction et opportunités à chaque étape.",
+      "when_to_use": "En phase discovery, ou quand l'équipe ne comprend pas pourquoi les utilisateurs abandonnent ou se plaignent.",
+      "duration_min": 120,
+      "group_size": "4–12",
+      "difficulty": "intermediaire",
+      "tags": [
+        "ux",
+        "discovery",
+        "parcours",
+        "empathie"
+      ],
+      "url": "https://www.nngroup.com/articles/customer-journey-mapping/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "jobs-to-be-done",
+      "name": "Jobs To Be Done (JTBD) Workshop",
+      "type": "atelier",
+      "intent": [
+        "discovery",
+        "produit",
+        "valeur",
+        "hypotheses"
+      ],
+      "description_short": "Identifier les \"jobs\" que les utilisateurs cherchent à accomplir avec le produit (au-delà des features). Cadre de Clayton Christensen.",
+      "when_to_use": "Quand l'équipe est trop centrée sur les features et perd de vue les besoins profonds des utilisateurs.",
+      "duration_min": 90,
+      "group_size": "4–12",
+      "difficulty": "intermediaire",
+      "tags": [
+        "discovery",
+        "ux",
+        "besoins",
+        "produit"
+      ],
+      "url": "https://jtbd.info/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "how-might-we",
+      "name": "How Might We (HMW) – Comment Pourrions-Nous",
+      "type": "atelier",
+      "intent": [
+        "discovery",
+        "ideation",
+        "innovation",
+        "creativity"
+      ],
+      "description_short": "Reformuler les problèmes et opportunités en questions \"Comment pourrions-nous…\" pour générer des idées de solutions.",
+      "when_to_use": "Après une phase d'exploration pour passer de l'analyse à la génération d'idées. Transition discovery → solution.",
+      "duration_min": 60,
+      "group_size": "4–15",
+      "difficulty": "facile",
+      "tags": [
+        "ideation",
+        "design-thinking",
+        "creativity",
+        "discovery"
+      ],
+      "url": "https://www.designthinking.fr/how-might-we/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "crazy-8s",
+      "name": "Crazy 8s (Design Sprint)",
+      "type": "atelier",
+      "intent": [
+        "ideation",
+        "creativity",
+        "prototypage",
+        "design"
+      ],
+      "description_short": "Dessiner 8 idées de solutions en 8 minutes (1 min par case). Forcer la divergence créative par la contrainte temporelle.",
+      "when_to_use": "Pour générer rapidement beaucoup d'idées visuelles avant de sélectionner et prototyper. Idéal en Design Sprint.",
+      "duration_min": 20,
+      "group_size": "3–10",
+      "difficulty": "facile",
+      "tags": [
+        "ideation",
+        "design-sprint",
+        "creativity",
+        "rapide"
+      ],
+      "url": "https://designsprintkit.withgoogle.com/methodology/phase3-sketch/crazy-8s",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "assumption-mapping",
+      "name": "Assumption Mapping",
+      "type": "atelier",
+      "intent": [
+        "discovery",
+        "hypotheses",
+        "risques",
+        "validation"
+      ],
+      "description_short": "Lister toutes les hypothèses d'un projet et les placer sur une matrice Importance × Certitude pour prioriser les tests.",
+      "when_to_use": "Au démarrage d'un projet ou feature pour identifier les risques et ne pas construire sur du sable.",
+      "duration_min": 90,
+      "group_size": "4–10",
+      "difficulty": "intermediaire",
+      "tags": [
+        "hypotheses",
+        "risques",
+        "validation",
+        "lean-startup"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "lean-ux-canvas",
+      "name": "Lean UX Canvas",
+      "type": "atelier",
+      "intent": [
+        "discovery",
+        "ux",
+        "hypotheses",
+        "produit"
+      ],
+      "description_short": "Canvas de Jeff Gothelf pour formuler les hypothèses business, utilisateurs, fonctionnalités et résultats attendus d'un produit.",
+      "when_to_use": "En démarrage de projet ou feature pour aligner l'équipe sur les hypothèses à valider avant de construire.",
+      "duration_min": 120,
+      "group_size": "4–10",
+      "difficulty": "intermediaire",
+      "tags": [
+        "lean-ux",
+        "canvas",
+        "hypotheses",
+        "produit"
+      ],
+      "url": "https://jeffgothelf.com/blog/the-lean-ux-canvas/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "fishbone-ishikawa",
+      "name": "Diagramme d'Ishikawa (Arête de Poisson)",
+      "type": "atelier",
+      "intent": [
+        "rootcause",
+        "analyse",
+        "amelioration_continue",
+        "qualite"
+      ],
+      "description_short": "Visualiser les causes d'un problème par catégories (Méthode, Matière, Main d'œuvre, Machine...) en forme d'arête de poisson.",
+      "when_to_use": "Quand un problème complexe a des causes multiples imbriquées. Plus structuré que les 5 Pourquoi.",
+      "duration_min": 60,
+      "group_size": "4–12",
+      "difficulty": "intermediaire",
+      "tags": [
+        "rootcause",
+        "analyse",
+        "qualite",
+        "lean"
+      ],
+      "url": "https://www.mindtools.com/pages/article/newTMC_03.htm",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "event-storming",
+      "name": "Event Storming",
+      "type": "atelier",
+      "intent": [
+        "discovery",
+        "domain-driven-design",
+        "alignement",
+        "architecture"
+      ],
+      "description_short": "Modéliser un domaine métier en collaboratif via des post-its : domain events, commands, aggregates et bounded contexts.",
+      "when_to_use": "Pour aligner dev, PO et métier sur la compréhension d'un domaine complexe. Particulièrement utile en DDD.",
+      "duration_min": 180,
+      "group_size": "6–20",
+      "difficulty": "avance",
+      "tags": [
+        "ddd",
+        "discovery",
+        "domain",
+        "architecture"
+      ],
+      "url": "https://www.eventstorming.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "example-mapping",
+      "name": "Example Mapping (BDD)",
+      "type": "atelier",
+      "intent": [
+        "backlog",
+        "bdd",
+        "clarification",
+        "trois-amigos"
+      ],
+      "description_short": "Clarifier une user story via des règles, des exemples concrets et des questions. Couleurs : histoire (jaune), règle (bleu), exemple (vert), question (rouge).",
+      "when_to_use": "En refinement, avant d'estimer. Parfait pour les Three Amigos. Évite les surprises en développement.",
+      "duration_min": 30,
+      "group_size": "3–6",
+      "difficulty": "intermediaire",
+      "tags": [
+        "bdd",
+        "backlog",
+        "refinement",
+        "acceptance-criteria"
+      ],
+      "url": "https://cucumber.io/blog/bdd/example-mapping-introduction/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "customer-interview",
+      "name": "Customer Interview Workshop",
+      "type": "atelier",
+      "intent": [
+        "discovery",
+        "ux",
+        "feedback",
+        "validation"
+      ],
+      "description_short": "Préparer et conduire des interviews utilisateurs structurées pour valider des hypothèses et découvrir des besoins réels.",
+      "when_to_use": "Avant de construire une nouvelle feature ou produit, ou quand le NPS/CSAT baisse sans comprendre pourquoi.",
+      "duration_min": 60,
+      "group_size": "2–6 (facilitateur + équipe)",
+      "difficulty": "intermediaire",
+      "tags": [
+        "discovery",
+        "ux",
+        "utilisateurs",
+        "feedback"
+      ],
+      "url": "https://www.nngroup.com/articles/user-interviews/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "proto-persona",
+      "name": "Proto-Persona",
+      "type": "atelier",
+      "intent": [
+        "discovery",
+        "ux",
+        "empathie",
+        "alignement"
+      ],
+      "description_short": "Créer rapidement des personas utilisateurs à partir de la connaissance interne de l'équipe, sans recherche approfondie.",
+      "when_to_use": "En début de projet pour aligner l'équipe sur les utilisateurs cibles sans attendre des recherches longues.",
+      "duration_min": 60,
+      "group_size": "4–12",
+      "difficulty": "facile",
+      "tags": [
+        "ux",
+        "persona",
+        "discovery",
+        "alignement"
+      ],
+      "url": "https://uxmag.com/articles/using-proto-personas-for-executive-alignment",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "moscow-prioritization",
+      "name": "MoSCoW Prioritization",
+      "type": "atelier",
+      "intent": [
+        "priorisation",
+        "backlog",
+        "mvp",
+        "alignement"
+      ],
+      "description_short": "Classer les items en Must Have, Should Have, Could Have, Won't Have pour cadrer un scope et aligner les stakeholders.",
+      "when_to_use": "En début de projet, pour cadrer un MVP, ou quand le backlog déborde et que tout est \"urgent\".",
+      "duration_min": 60,
+      "group_size": "4–15",
+      "difficulty": "facile",
+      "tags": [
+        "priorisation",
+        "backlog",
+        "mvp",
+        "scope"
+      ],
+      "url": "https://www.agilealliance.org/glossary/moscow/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "impact-effort-matrix",
+      "name": "Matrice Impact / Effort",
+      "type": "atelier",
+      "intent": [
+        "priorisation",
+        "backlog",
+        "amelioration_continue"
+      ],
+      "description_short": "Placer chaque item sur une matrice 2×2 selon son impact attendu et l'effort nécessaire. Focus sur les Quick Wins.",
+      "when_to_use": "Pour prioriser un backlog de features ou d'améliorations avec des ressources limitées.",
+      "duration_min": 45,
+      "group_size": "3–12",
+      "difficulty": "facile",
+      "tags": [
+        "priorisation",
+        "quick-wins",
+        "backlog",
+        "efficacite"
+      ],
+      "url": "https://www.mindtools.com/pages/article/newHTE_95.htm",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "kano-model",
+      "name": "Modèle de Kano",
+      "type": "atelier",
+      "intent": [
+        "priorisation",
+        "backlog",
+        "satisfaction_client",
+        "produit"
+      ],
+      "description_short": "Classer les features en 5 catégories (Must-Be, Performance, Attractive, Indifferent, Reverse) selon leur impact sur la satisfaction.",
+      "when_to_use": "Pour prendre des décisions de roadmap basées sur la valeur perçue par l'utilisateur, pas sur la complexité.",
+      "duration_min": 90,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "priorisation",
+        "satisfaction",
+        "kano",
+        "produit"
+      ],
+      "url": "https://www.agilealliance.org/glossary/kano/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "dot-voting",
+      "name": "Dot Voting (Vote par Points)",
+      "type": "atelier",
+      "intent": [
+        "priorisation",
+        "democratie",
+        "alignement"
+      ],
+      "description_short": "Chaque participant dispose d'un nombre limité de gommettes/dots à placer sur ses items préférés. Résultat visible et rapide.",
+      "when_to_use": "Pour prioriser rapidement une liste d'idées, problèmes ou sujets avec un groupe. Idéal en fin de brainstorm.",
+      "duration_min": 15,
+      "group_size": "3–30",
+      "difficulty": "facile",
+      "tags": [
+        "vote",
+        "priorisation",
+        "rapide",
+        "democratie"
+      ],
+      "url": "https://www.nngroup.com/articles/dot-voting/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "affinity-mapping",
+      "name": "Affinity Mapping (Tri par Affinité)",
+      "type": "atelier",
+      "intent": [
+        "ideation",
+        "organisation",
+        "discovery",
+        "priorisation"
+      ],
+      "description_short": "Regrouper silencieusement des idées/post-its par thèmes émergents. Révèle la structure naturelle d'un ensemble de données.",
+      "when_to_use": "Après un brainstorm ou une collecte de feedback pour organiser et faire émerger des patterns.",
+      "duration_min": 45,
+      "group_size": "3–15",
+      "difficulty": "facile",
+      "tags": [
+        "organisation",
+        "grouping",
+        "ideation",
+        "ux"
+      ],
+      "url": "https://www.nngroup.com/articles/affinity-diagram/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "three-amigos",
+      "name": "Three Amigos (Refinement)",
+      "type": "atelier",
+      "intent": [
+        "backlog",
+        "refinement",
+        "alignement",
+        "qualite"
+      ],
+      "description_short": "Session entre PO, Dev et QA pour clarifier une story : la définition, les règles de gestion et les critères d'acceptation.",
+      "when_to_use": "En refinement avant estimation. Évite les mauvaises interprétations et les bugs d'incompréhension.",
+      "duration_min": 30,
+      "group_size": "3–6",
+      "difficulty": "facile",
+      "tags": [
+        "refinement",
+        "bdd",
+        "backlog",
+        "alignement"
+      ],
+      "url": "https://www.agilealliance.org/glossary/three-amigos/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "story-slicing",
+      "name": "Story Slicing – Découpage de User Stories",
+      "type": "atelier",
+      "intent": [
+        "backlog",
+        "decoupage",
+        "flow",
+        "estimation"
+      ],
+      "description_short": "Techniques pour découper des user stories trop grosses en tranches verticales livrables (SPIDR, INVEST, Workflow...).",
+      "when_to_use": "Quand le backlog est rempli d'items trop gros qui ne rentrent pas dans un sprint et font exploser le Cycle Time.",
+      "duration_min": 60,
+      "group_size": "3–8",
+      "difficulty": "intermediaire",
+      "tags": [
+        "backlog",
+        "decoupage",
+        "spidr",
+        "invest"
+      ],
+      "url": "https://www.agilealliance.org/glossary/split/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "product-vision-board",
+      "name": "Product Vision Board",
+      "type": "atelier",
+      "intent": [
+        "vision",
+        "produit",
+        "strategie",
+        "alignement"
+      ],
+      "description_short": "Canvas de Roman Pichler : vision, groupe cible, besoins, features clés et objectifs business sur une seule page.",
+      "when_to_use": "Au démarrage d'un produit ou quand l'équipe a perdu le cap. Aligner tout le monde sur le \"pourquoi\" du produit.",
+      "duration_min": 90,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "vision",
+        "produit",
+        "canvas",
+        "alignement"
+      ],
+      "url": "https://www.romanpichler.com/tools/product-vision-board/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "okr-workshop",
+      "name": "OKR Workshop",
+      "type": "atelier",
+      "intent": [
+        "strategie",
+        "alignement",
+        "objectifs",
+        "vision"
+      ],
+      "description_short": "Co-construire des Objectives & Key Results : un objectif inspirant et 3–5 résultats clés mesurables. Format trimestriel.",
+      "when_to_use": "En début de trimestre ou PI pour aligner l'équipe sur des objectifs ambitieux et mesurables, au-delà des livrables.",
+      "duration_min": 120,
+      "group_size": "4–20",
+      "difficulty": "intermediaire",
+      "tags": [
+        "okr",
+        "objectifs",
+        "strategie",
+        "alignement"
+      ],
+      "url": "https://www.whatmatters.com/faqs/okr-meaning-definition-example",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "rice-scoring",
+      "name": "RICE Scoring",
+      "type": "atelier",
+      "intent": [
+        "priorisation",
+        "backlog",
+        "produit"
+      ],
+      "description_short": "Prioriser des features avec une formule : Reach × Impact × Confidence / Effort. Score objectif et comparable.",
+      "when_to_use": "Quand il y a trop d'options de features et que les débats sont infinis. Donner une base chiffrée aux décisions.",
+      "duration_min": 60,
+      "group_size": "3–8",
+      "difficulty": "intermediaire",
+      "tags": [
+        "priorisation",
+        "scoring",
+        "produit",
+        "data-driven"
+      ],
+      "url": "https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "planning-poker",
+      "name": "Planning Poker",
+      "type": "atelier",
+      "intent": [
+        "estimation",
+        "backlog",
+        "alignement",
+        "collaboration"
+      ],
+      "description_short": "Estimer collectivement les user stories via des cartes Fibonacci ou T-shirt. Révèle les incompréhensions par le débat.",
+      "when_to_use": "En refinement pour estimer les stories. La discussion générée est souvent plus précieuse que l'estimation elle-même.",
+      "duration_min": 60,
+      "group_size": "3–10",
+      "difficulty": "facile",
+      "tags": [
+        "estimation",
+        "backlog",
+        "scrum",
+        "fibonacci"
+      ],
+      "url": "https://www.mountaingoatsoftware.com/agile/planning-poker",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "t-shirt-sizing",
+      "name": "T-Shirt Sizing",
+      "type": "atelier",
+      "intent": [
+        "estimation",
+        "backlog",
+        "epics"
+      ],
+      "description_short": "Estimer des epics ou fonctionnalités en tailles XS/S/M/L/XL. Rapide et adapté aux estimations grossières.",
+      "when_to_use": "Pour estimer des epics en early planning, des roadmaps à long terme, ou avec des non-techniciens.",
+      "duration_min": 45,
+      "group_size": "3–12",
+      "difficulty": "facile",
+      "tags": [
+        "estimation",
+        "roadmap",
+        "epics",
+        "rapide"
+      ],
+      "url": "https://www.agilealliance.org/glossary/t-shirt/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "sprint-goal-canvas",
+      "name": "Sprint Goal Canvas",
+      "type": "atelier",
+      "intent": [
+        "planification",
+        "alignement",
+        "sprint",
+        "objectifs"
+      ],
+      "description_short": "Co-construire un Sprint Goal clair, mesurable et motivant en Sprint Planning via un canvas structuré.",
+      "when_to_use": "En Sprint Planning pour éviter un Sprint Goal vague (\"finir les stories\"). Relier le sprint à la valeur business.",
+      "duration_min": 30,
+      "group_size": "3–10",
+      "difficulty": "facile",
+      "tags": [
+        "sprint",
+        "planification",
+        "objectifs",
+        "scrum"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "risk-storming",
+      "name": "Risk Storming",
+      "type": "atelier",
+      "intent": [
+        "risques",
+        "planification",
+        "amelioration_continue"
+      ],
+      "description_short": "Identifier et visualiser les risques d'une architecture ou d'un plan sur un diagramme partagé, puis les prioriser.",
+      "when_to_use": "Avant un lancement technique, une migration, une release majeure. Anticiper plutôt que subir.",
+      "duration_min": 90,
+      "group_size": "4–12",
+      "difficulty": "intermediaire",
+      "tags": [
+        "risques",
+        "architecture",
+        "technique",
+        "planification"
+      ],
+      "url": "https://riskstorming.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "pre-mortem",
+      "name": "Pre-Mortem (Anticipation d'Échec)",
+      "type": "atelier",
+      "intent": [
+        "risques",
+        "planification",
+        "retrospective",
+        "hypotheses"
+      ],
+      "description_short": "Imaginer que le projet a échoué dans 6 mois et remonter les causes. Technique de Gary Klein pour anticiper les risques.",
+      "when_to_use": "Avant le lancement d'un projet ou release importante pour identifier les risques que l'optimisme collectif cache.",
+      "duration_min": 60,
+      "group_size": "4–15",
+      "difficulty": "facile",
+      "tags": [
+        "risques",
+        "planification",
+        "anticipation"
+      ],
+      "url": "https://www.mindtools.com/pages/article/newPPM_07.htm",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "team-estimation-game",
+      "name": "Team Estimation Game",
+      "type": "serious_game",
+      "intent": [
+        "estimation",
+        "backlog",
+        "collaboration"
+      ],
+      "description_short": "Jeu d'estimation collaboratif : les stories sont triées par taille relative sans discussion, puis calibrées en points.",
+      "when_to_use": "Pour estimer un gros backlog rapidement (30+ stories). Plus rapide que le Planning Poker pour un volume élevé.",
+      "duration_min": 60,
+      "group_size": "3–10",
+      "difficulty": "facile",
+      "tags": [
+        "estimation",
+        "backlog",
+        "rapide",
+        "collaboratif"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "pi-planning-intro",
+      "name": "PI Planning (Introduction SAFe)",
+      "type": "atelier",
+      "intent": [
+        "planification",
+        "alignement",
+        "safe",
+        "strategie"
+      ],
+      "description_short": "Introduction au Programme Increment Planning : synchroniser plusieurs équipes agile sur un objectif commun sur 8–12 semaines.",
+      "when_to_use": "Dans les organisations multi-équipes qui passent à SAFe ou cherchent à aligner leurs trains agile.",
+      "duration_min": 480,
+      "group_size": "20–150",
+      "difficulty": "avance",
+      "tags": [
+        "safe",
+        "planification",
+        "scale",
+        "alignement"
+      ],
+      "url": "https://scaledagileframework.com/pi-planning/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "walking-skeleton",
+      "name": "Walking Skeleton Workshop",
+      "type": "atelier",
+      "intent": [
+        "architecture",
+        "mvp",
+        "delivery",
+        "planification"
+      ],
+      "description_short": "Définir le squelette minimal de l'architecture qui peut être déployé et testé de bout en bout, avant d'ajouter de la chair.",
+      "when_to_use": "En démarrage d'un nouveau produit ou composant pour valider l'intégration technique le plus tôt possible.",
+      "duration_min": 120,
+      "group_size": "4–10",
+      "difficulty": "avance",
+      "tags": [
+        "architecture",
+        "mvp",
+        "technique",
+        "delivery"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "release-planning-canvas",
+      "name": "Release Planning Canvas",
+      "type": "atelier",
+      "intent": [
+        "planification",
+        "release",
+        "strategie",
+        "alignement"
+      ],
+      "description_short": "Planifier une release en alignant objectifs, scope, risques, dépendances et jalons sur un canvas commun.",
+      "when_to_use": "Avant une release majeure ou en début de trimestre pour créer une vue partagée entre équipe et stakeholders.",
+      "duration_min": 120,
+      "group_size": "5–20",
+      "difficulty": "intermediaire",
+      "tags": [
+        "release",
+        "planification",
+        "roadmap",
+        "alignement"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "mob-programming-intro",
+      "name": "Mob Programming (Introduction)",
+      "type": "atelier",
+      "intent": [
+        "collaboration",
+        "qualite",
+        "partage_connaissance",
+        "technique"
+      ],
+      "description_short": "Toute l'équipe travaille sur le même code, sur le même écran, en rotation : Driver + Navigators. Partage de connaissance maximum.",
+      "when_to_use": "Pour résoudre un problème complexe, former rapidement plusieurs personnes sur un sujet, ou créer de la cohésion technique.",
+      "duration_min": 120,
+      "group_size": "3–8",
+      "difficulty": "intermediaire",
+      "tags": [
+        "mob-programming",
+        "collaboration",
+        "technique",
+        "formation"
+      ],
+      "url": "https://www.agilealliance.org/glossary/mob-programming/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "team-charter",
+      "name": "Team Charter",
+      "type": "atelier",
+      "intent": [
+        "equipe",
+        "alignement",
+        "valeurs",
+        "collaboration"
+      ],
+      "description_short": "Co-créer la charte d'équipe : mission, valeurs, façons de travailler, règles de collaboration et engagements mutuels.",
+      "when_to_use": "Au démarrage d'une nouvelle équipe ou après une réorganisation. Base de toutes les Working Agreements.",
+      "duration_min": 120,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "equipe",
+        "valeurs",
+        "fondation",
+        "collaboration"
+      ],
+      "url": "https://www.agilealliance.org/glossary/team-charter/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "working-agreements",
+      "name": "Working Agreements (Accords de Travail)",
+      "type": "atelier",
+      "intent": [
+        "equipe",
+        "collaboration",
+        "communication",
+        "regles"
+      ],
+      "description_short": "Définir collectivement les règles de travail de l'équipe : disponibilités, modes de communication, définition de \"fini\", etc.",
+      "when_to_use": "Au démarrage d'une équipe ou quand des frictions récurrentes révèlent un manque de règles communes.",
+      "duration_min": 60,
+      "group_size": "3–12",
+      "difficulty": "facile",
+      "tags": [
+        "equipe",
+        "regles",
+        "communication",
+        "fondation"
+      ],
+      "url": "https://www.agilealliance.org/glossary/working-agreements/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "team-canvas",
+      "name": "Team Canvas",
+      "type": "atelier",
+      "intent": [
+        "equipe",
+        "alignement",
+        "valeurs",
+        "roles"
+      ],
+      "description_short": "Canvas visuel pour aligner une équipe sur ses objectifs, valeurs, rôles, forces et règles de collaboration.",
+      "when_to_use": "Pour lancer une équipe ou la relancer après une crise. Plus structuré que le Team Charter.",
+      "duration_min": 90,
+      "group_size": "4–15",
+      "difficulty": "facile",
+      "tags": [
+        "equipe",
+        "canvas",
+        "alignement",
+        "fondation"
+      ],
+      "url": "https://theteamcanvas.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "feedforward",
+      "name": "FeedForward (Marshall Goldsmith)",
+      "type": "atelier",
+      "intent": [
+        "feedback",
+        "developpement",
+        "reconnaissance",
+        "coaching"
+      ],
+      "description_short": "Variante du feedback orientée vers le futur : donner des suggestions d'amélioration sans juger le passé. Plus actionnable.",
+      "when_to_use": "Quand les sessions de feedback classique créent des tensions. Le feedforward est moins chargé émotionnellement.",
+      "duration_min": 45,
+      "group_size": "4–20",
+      "difficulty": "facile",
+      "tags": [
+        "feedback",
+        "developpement",
+        "coaching",
+        "communication"
+      ],
+      "url": "https://www.marshallgoldsmith.com/articles/try-feedforward-instead-feedback/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "cnv-workshop",
+      "name": "Communication Non-Violente (CNV)",
+      "type": "atelier",
+      "intent": [
+        "communication",
+        "conflit",
+        "feedback",
+        "collaboration"
+      ],
+      "description_short": "Cadre de Marshall Rosenberg : Observation → Sentiment → Besoin → Demande. Exprimer sans juger, demander sans exiger.",
+      "when_to_use": "Quand les conflits dans l'équipe sont récurrents, ou pour améliorer la qualité des feedbacks et des réunions.",
+      "duration_min": 90,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "communication",
+        "conflit",
+        "feedback",
+        "rosenberg"
+      ],
+      "url": "https://www.cnvc.org/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "psychological-safety-workshop",
+      "name": "Atelier Sécurité Psychologique",
+      "type": "atelier",
+      "intent": [
+        "securite_psychologique",
+        "equipe",
+        "bien-etre",
+        "confiance"
+      ],
+      "description_short": "Comprendre et mesurer la sécurité psychologique (Amy Edmondson), identifier les comportements qui la renforcent ou la détruisent.",
+      "when_to_use": "Quand l'équipe n'ose pas s'exprimer, signaler des erreurs ou remettre en question les décisions. Prérequis à l'amélioration.",
+      "duration_min": 90,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "securite",
+        "confiance",
+        "equipe",
+        "leadership"
+      ],
+      "url": "https://www.ccl.org/articles/leading-effectively-articles/what-is-psychological-safety-at-work/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "team-health-check-spotify",
+      "name": "Squad Health Check (Spotify)",
+      "type": "atelier",
+      "intent": [
+        "evaluation",
+        "equipe",
+        "amelioration_continue",
+        "bien-etre"
+      ],
+      "description_short": "Évaluer collectivement l'état de l'équipe sur 11 dimensions (livraison, fun, valeur, apprentissage...) via des cartes Awesome/OK/Sucks.",
+      "when_to_use": "Tous les trimestres pour prendre le pouls de l'équipe et identifier les axes d'amélioration prioritaires.",
+      "duration_min": 60,
+      "group_size": "4–12",
+      "difficulty": "facile",
+      "tags": [
+        "evaluation",
+        "spotify",
+        "equipe",
+        "sante"
+      ],
+      "url": "https://engineering.atspotify.com/2014/09/squad-health-check-model/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "world-cafe",
+      "name": "World Café",
+      "type": "atelier",
+      "intent": [
+        "ideation",
+        "collaboration",
+        "intelligence_collective",
+        "strategique"
+      ],
+      "description_short": "Conversations en tables tournantes autour de questions stratégiques. Chaque table accumule les idées des vagues successives.",
+      "when_to_use": "Pour explorer des questions complexes avec de grands groupes (>20). Séminaires, hackathons, ateliers de transformation.",
+      "duration_min": 120,
+      "group_size": "12–100",
+      "difficulty": "intermediaire",
+      "tags": [
+        "intelligence-collective",
+        "conversations",
+        "grand-groupe"
+      ],
+      "url": "https://www.theworldcafe.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "open-space",
+      "name": "Open Space Technology (OST)",
+      "type": "atelier",
+      "intent": [
+        "ideation",
+        "collaboration",
+        "auto-organisation",
+        "intelligence_collective"
+      ],
+      "description_short": "Format de conférence auto-organisée : les participants créent et gèrent leur propre agenda. Loi des deux pieds.",
+      "when_to_use": "Pour des sujets complexes où l'agenda ne peut être prédéfini. Séminaires d'entreprise, hackathons, forums agiles.",
+      "duration_min": 240,
+      "group_size": "20–500",
+      "difficulty": "avance",
+      "tags": [
+        "auto-organisation",
+        "conference",
+        "grand-groupe",
+        "intelligence-collective"
+      ],
+      "url": "https://www.openspaceworld.org/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "appreciative-inquiry",
+      "name": "Appreciative Inquiry (Enquête Appréciative)",
+      "type": "atelier",
+      "intent": [
+        "changement",
+        "motivation",
+        "vision",
+        "engagement"
+      ],
+      "description_short": "Focus sur ce qui fonctionne déjà pour amplifier les forces : Discover → Dream → Design → Deliver. Approche positive du changement.",
+      "when_to_use": "Quand l'équipe ou l'organisation est focalisée sur les problèmes. Recadrer vers les forces et le possible.",
+      "duration_min": 120,
+      "group_size": "6–50",
+      "difficulty": "intermediaire",
+      "tags": [
+        "changement",
+        "positif",
+        "forces",
+        "transformation"
+      ],
+      "url": "https://appreciativeinquiry.champlain.edu/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "feedback-360",
+      "name": "Feedback 360°",
+      "type": "atelier",
+      "intent": [
+        "feedback",
+        "developpement",
+        "coaching",
+        "equipe"
+      ],
+      "description_short": "Chaque membre reçoit un feedback structuré de tous ses pairs : points forts, axes de développement et suggestions.",
+      "when_to_use": "En fin de PI ou de trimestre pour aider chaque membre à se développer grâce au regard collectif.",
+      "duration_min": 90,
+      "group_size": "4–12",
+      "difficulty": "intermediaire",
+      "tags": [
+        "feedback",
+        "developpement",
+        "coaching",
+        "equipe"
+      ],
+      "url": "https://www.mindtools.com/pages/article/newTMM_360.htm",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "orid-facilitation",
+      "name": "ORID (Facilitation Structurée)",
+      "type": "atelier",
+      "intent": [
+        "facilitation",
+        "reflexion",
+        "apprentissage",
+        "debriefing"
+      ],
+      "description_short": "Structure de debriefing en 4 niveaux : Objectif (faits), Réflexif (émotions), Interprétatif (sens), Décisionnel (actions).",
+      "when_to_use": "Pour débriefer un serious game, une expérience ou un événement de manière structurée et approfondie.",
+      "duration_min": 30,
+      "group_size": "3–20",
+      "difficulty": "intermediaire",
+      "tags": [
+        "facilitation",
+        "debriefing",
+        "reflexion",
+        "coaching"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "agile-fluency-assessment",
+      "name": "Agile Fluency Diagnostic",
+      "type": "atelier",
+      "intent": [
+        "evaluation",
+        "maturite",
+        "coaching",
+        "transformation"
+      ],
+      "description_short": "Évaluer la fluidité agile d'une équipe sur 4 zones (Focusing, Delivering, Optimizing, Strengthening) selon le modèle d'Agile Fluency.",
+      "when_to_use": "Pour positionner une équipe sur sa trajectoire agile et choisir le bon investissement de coaching.",
+      "duration_min": 120,
+      "group_size": "4–12",
+      "difficulty": "avance",
+      "tags": [
+        "maturite",
+        "evaluation",
+        "coaching",
+        "transformation"
+      ],
+      "url": "https://www.agilefluency.org/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "scrum-health-check",
+      "name": "Scrum Health Check",
+      "type": "atelier",
+      "intent": [
+        "evaluation",
+        "scrum",
+        "amelioration_continue",
+        "coaching"
+      ],
+      "description_short": "Évaluer la santé des pratiques Scrum de l'équipe : cérémonies, artefacts, rôles, valeurs. Identifier les dérives.",
+      "when_to_use": "Quand une équipe Scrum a des difficultés de livraison ou que les cérémonies semblent creuses.",
+      "duration_min": 90,
+      "group_size": "4–12",
+      "difficulty": "intermediaire",
+      "tags": [
+        "scrum",
+        "evaluation",
+        "coaching",
+        "ceremonies"
+      ],
+      "url": "https://www.scrum.org/resources/blog/scrum-team-health-check",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "impediment-removal",
+      "name": "Atelier Suppression d'Impediments",
+      "type": "atelier",
+      "intent": [
+        "obstacles",
+        "amelioration_continue",
+        "systemic",
+        "coaching"
+      ],
+      "description_short": "Identifier, classer et planifier la résolution des impediments récurrents de l'équipe, au-delà du simple backlog d'obstacles.",
+      "when_to_use": "Quand les mêmes impediments reviennent sprint après sprint sans être résolus de façon systémique.",
+      "duration_min": 90,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "impediments",
+        "obstacles",
+        "systemic",
+        "coaching"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "visual-management",
+      "name": "Atelier Management Visuel",
+      "type": "atelier",
+      "intent": [
+        "transparence",
+        "flux",
+        "collaboration",
+        "kanban"
+      ],
+      "description_short": "Concevoir ou améliorer le board visuel de l'équipe (Kanban, Scrum board) pour maximiser la transparence et la fluidité.",
+      "when_to_use": "Quand le board n'est pas utilisé spontanément, que les informations sont éparpillées ou que le flux n'est pas visible.",
+      "duration_min": 90,
+      "group_size": "3–10",
+      "difficulty": "intermediaire",
+      "tags": [
+        "kanban",
+        "board",
+        "transparence",
+        "flux"
+      ],
+      "url": "https://www.lean.org/LeanPost/Posting.cfm?LeanPostId=655",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "system-thinking-intro",
+      "name": "Introduction à la Pensée Systémique",
+      "type": "atelier",
+      "intent": [
+        "systemic",
+        "coaching",
+        "analyse",
+        "transformation"
+      ],
+      "description_short": "Découvrir les boucles de rétroaction, les archétypes systémiques et les points de levier pour agir sur des problèmes complexes.",
+      "when_to_use": "Quand les solutions locales créent de nouveaux problèmes. Pour comprendre les dynamiques d'une organisation complexe.",
+      "duration_min": 120,
+      "group_size": "4–20",
+      "difficulty": "avance",
+      "tags": [
+        "systemic",
+        "complexite",
+        "boucles",
+        "transformation"
+      ],
+      "url": "https://thesystemsthinker.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "gemba-walk",
+      "name": "Gemba Walk",
+      "type": "atelier",
+      "intent": [
+        "lean",
+        "observation",
+        "amelioration_continue",
+        "management"
+      ],
+      "description_short": "Aller \"là où la valeur est créée\" pour observer, comprendre et identifier les gaspillages. Principe Lean fondamental.",
+      "when_to_use": "Pour les managers et coaches qui veulent comprendre la réalité de l'équipe plutôt que de gérer par indicateurs.",
+      "duration_min": 60,
+      "group_size": "2–6",
+      "difficulty": "intermediaire",
+      "tags": [
+        "lean",
+        "observation",
+        "management",
+        "gemba"
+      ],
+      "url": "https://www.lean.org/LeanPost/Posting.cfm?LeanPostId=592",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "improvement-kata",
+      "name": "Improvement Kata (Toyota)",
+      "type": "atelier",
+      "intent": [
+        "amelioration_continue",
+        "lean",
+        "coaching",
+        "scientific-thinking"
+      ],
+      "description_short": "Cadre Toyota en 4 étapes : Direction → Situation actuelle → Prochain obstacle → Expérience. Pensée scientifique appliquée.",
+      "when_to_use": "Pour structurer une démarche d'amélioration continue scientifique au sein d'une équipe ou d'un département.",
+      "duration_min": 90,
+      "group_size": "2–8",
+      "difficulty": "avance",
+      "tags": [
+        "lean",
+        "toyota",
+        "amelioration",
+        "scientific-thinking"
+      ],
+      "url": "https://www.lean.org/LeanPost/Posting.cfm?LeanPostId=516",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "obeya-setup",
+      "name": "Obeya Room Setup",
+      "type": "atelier",
+      "intent": [
+        "management_visuel",
+        "planification",
+        "alignement",
+        "flux"
+      ],
+      "description_short": "Concevoir et alimenter une \"grande salle\" (physique ou virtuelle) avec tous les indicateurs de performance et d'avancement d'un programme.",
+      "when_to_use": "Pour piloter un programme complexe multi-équipes avec une visibilité commune en temps réel.",
+      "duration_min": 180,
+      "group_size": "5–20",
+      "difficulty": "avance",
+      "tags": [
+        "management-visuel",
+        "programme",
+        "indicateurs",
+        "lean"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "lean-inception",
+      "name": "Lean Inception",
+      "type": "atelier",
+      "intent": [
+        "mvp",
+        "alignement",
+        "vision",
+        "discovery"
+      ],
+      "description_short": "Format de Paulo Caroli : 5 jours d'ateliers intensifs pour aligner une équipe sur la vision, les personas, la journée, les features et le MVP.",
+      "when_to_use": "Au lancement d'un nouveau produit ou feature complexe pour aligner développeurs, PO et stakeholders.",
+      "duration_min": 2400,
+      "group_size": "6–15",
+      "difficulty": "avance",
+      "tags": [
+        "mvp",
+        "inception",
+        "alignement",
+        "vision",
+        "discovery"
+      ],
+      "url": "https://caroli.org/lean-inception/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "cynefin-sense-making",
+      "name": "Cynefin Framework (Sense-Making)",
+      "type": "atelier",
+      "intent": [
+        "complexite",
+        "decision",
+        "coaching",
+        "systemic"
+      ],
+      "description_short": "Placer des problèmes dans les 5 domaines Cynefin (Simple, Compliqué, Complexe, Chaotique, Désordre) pour choisir la bonne approche.",
+      "when_to_use": "Quand l'équipe applique des solutions standard à des problèmes complexes, ou vice-versa. Améliore la prise de décision.",
+      "duration_min": 90,
+      "group_size": "4–20",
+      "difficulty": "avance",
+      "tags": [
+        "complexite",
+        "decision",
+        "cynefin",
+        "systemic"
+      ],
+      "url": "https://cynefin.io/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "flow-metrics-workshop",
+      "name": "Flow Metrics Workshop",
+      "type": "atelier",
+      "intent": [
+        "metriques",
+        "flux",
+        "amelioration_continue",
+        "kanban"
+      ],
+      "description_short": "Analyser le Cycle Time, Throughput, WIP et Flow Efficiency d'une équipe à partir de données réelles pour identifier les goulots.",
+      "when_to_use": "Quand l'équipe a des problèmes de livraison récurrents et veut comprendre le flux avec des données, pas des opinions.",
+      "duration_min": 120,
+      "group_size": "3–10",
+      "difficulty": "intermediaire",
+      "tags": [
+        "metriques",
+        "kanban",
+        "flux",
+        "data-driven"
+      ],
+      "url": "https://actionableagile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "dora-metrics-intro",
+      "name": "DORA Metrics Introduction",
+      "type": "atelier",
+      "intent": [
+        "metriques",
+        "devops",
+        "performance",
+        "delivery"
+      ],
+      "description_short": "Comprendre et mesurer les 4 métriques DORA : Deployment Frequency, Lead Time, Change Failure Rate, MTTR. Benchmark DevOps.",
+      "when_to_use": "Pour initier une démarche DevOps ou évaluer la maturité de livraison continue d'une équipe.",
+      "duration_min": 90,
+      "group_size": "4–15",
+      "difficulty": "intermediaire",
+      "tags": [
+        "dora",
+        "devops",
+        "delivery",
+        "metriques"
+      ],
+      "url": "https://dora.dev/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "ebm-workshop",
+      "name": "EBM Workshop (Evidence-Based Management)",
+      "type": "atelier",
+      "intent": [
+        "metriques",
+        "valeur",
+        "ebm",
+        "strategie"
+      ],
+      "description_short": "Découvrir le cadre EBM de Scrum.org : mesurer la valeur à travers les 4 KVAs (CV, UV, T2M, A2I) et définir des OKRs associés.",
+      "when_to_use": "Pour aider une organisation à mesurer la valeur au-delà de la vélocité et à prendre de meilleures décisions produit.",
+      "duration_min": 180,
+      "group_size": "5–20",
+      "difficulty": "avance",
+      "tags": [
+        "ebm",
+        "valeur",
+        "metriques",
+        "scrum.org"
+      ],
+      "url": "https://www.scrum.org/resources/evidence-based-management",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "team-metrics-dashboard",
+      "name": "Atelier Dashboard Métriques Équipe",
+      "type": "atelier",
+      "intent": [
+        "metriques",
+        "transparence",
+        "amelioration_continue",
+        "autonomie"
+      ],
+      "description_short": "Co-construire avec l'équipe son tableau de bord de métriques : choisir les bons indicateurs, définir les seuils et les rituels de review.",
+      "when_to_use": "Quand une équipe a besoin de prendre ses propres décisions basées sur des données, sans dépendre du management.",
+      "duration_min": 90,
+      "group_size": "4–10",
+      "difficulty": "intermediaire",
+      "tags": [
+        "metriques",
+        "dashboard",
+        "autonomie",
+        "data-driven"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "sprint-review-canvas",
+      "name": "Sprint Review Canvas",
+      "type": "atelier",
+      "intent": [
+        "sprint",
+        "feedback",
+        "stakeholders",
+        "valeur"
+      ],
+      "description_short": "Structurer la Sprint Review pour qu'elle soit orientée valeur et feedback, pas simple démonstration technique.",
+      "when_to_use": "Quand la Sprint Review est une \"démo one-way\" sans vrai feedback des stakeholders ni décision produit.",
+      "duration_min": 60,
+      "group_size": "4–20",
+      "difficulty": "facile",
+      "tags": [
+        "sprint",
+        "review",
+        "stakeholders",
+        "feedback"
+      ],
+      "url": "https://coach-agile.com/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "value-stream-analysis",
+      "name": "Value Stream Analysis Workshop",
+      "type": "atelier",
+      "intent": [
+        "flux",
+        "lean",
+        "gaspillages",
+        "amelioration_continue"
+      ],
+      "description_short": "Analyser un value stream existant pour identifier les gaspillages (muda), calculer le ratio valeur ajoutée vs temps total.",
+      "when_to_use": "Après un Value Stream Mapping pour prioriser les améliorations à fort impact sur le Lead Time global.",
+      "duration_min": 120,
+      "group_size": "4–12",
+      "difficulty": "avance",
+      "tags": [
+        "lean",
+        "flux",
+        "gaspillages",
+        "lead-time"
+      ],
+      "url": "https://www.lean.org/LeanPost/Posting.cfm?LeanPostId=555",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "hypothesis-driven-development",
+      "name": "Hypothesis-Driven Development",
+      "type": "atelier",
+      "intent": [
+        "hypotheses",
+        "lean-startup",
+        "experimentation",
+        "produit"
+      ],
+      "description_short": "Reformuler des user stories en hypothèses testables : \"Nous croyons que… Nous saurons que c'est vrai si…\". Build-Measure-Learn.",
+      "when_to_use": "Pour éviter de construire des features sans valider les hypothèses business sous-jacentes.",
+      "duration_min": 90,
+      "group_size": "4–10",
+      "difficulty": "intermediaire",
+      "tags": [
+        "lean-startup",
+        "hypotheses",
+        "experimentation",
+        "mvp"
+      ],
+      "url": "https://barryoreilly.com/explore/blog/how-to-implement-hypothesis-driven-development/",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    },
+    {
+      "id": "definition-of-done-workshop",
+      "name": "Definition of Done Workshop",
+      "type": "atelier",
+      "intent": [
+        "qualite",
+        "alignement",
+        "scrum",
+        "standards"
+      ],
+      "description_short": "Co-construire la Définition de Fini (DoD) de l'équipe : tous les critères à respecter pour qu'un incrément soit vraiment \"done\".",
+      "when_to_use": "Au démarrage d'une équipe Scrum ou quand la qualité des livrables est inconsistante sprint après sprint.",
+      "duration_min": 60,
+      "group_size": "3–12",
+      "difficulty": "facile",
+      "tags": [
+        "qualite",
+        "dod",
+        "scrum",
+        "standards"
+      ],
+      "url": "https://www.scrum.org/resources/blog/done-understanding-definition-done",
+      "source": {
+        "origin": "curated",
+        "curated": true
+      }
+    }
+  ]
+}

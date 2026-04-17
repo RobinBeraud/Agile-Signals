@@ -1,0 +1,3674 @@
+[
+  {
+    "id": 1,
+    "dimension": {
+      "id": "Delivery",
+      "label_fr": "Delivery",
+      "label_en": "Delivery"
+    },
+    "problem": {
+      "fr": "On ne termine pas les sprints",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Sprint backlog trop optimiste : items trop gros, trop de WIP, et/ou trop d’imprévus.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "throughput",
+        "label": "Throughput",
+        "role": null
+      },
+      {
+        "ref": "cycle_time",
+        "label": "Cycle Time",
+        "role": null
+      },
+      {
+        "ref": "wip",
+        "label": "Work In Progress (WIP)",
+        "role": null
+      },
+      {
+        "ref": "delivery_predictability",
+        "label": "Delivery Predictability",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "sg_dor-kards",
+      "split-poker",
+      "value-stream-mapping"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 2,
+    "dimension": {
+      "id": "Amélioration continue",
+      "label_fr": "Amélioration continue",
+      "label_en": "Amélioration continue"
+    },
+    "problem": {
+      "fr": "Les rétros ne débouchent sur rien",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "La rétro n’est pas vécue comme utile (sécurité psy faible, pas de suivi, trop de bla).",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "learning_culture_score",
+        "label": "Learning Culture Score",
+        "role": null
+      },
+      {
+        "ref": "participation_rate_in_meetings",
+        "label": "Participation Rate in Meetings",
+        "role": null
+      },
+      {
+        "ref": "psychological_safety_score",
+        "label": "Psychological Safety Score",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "sg_speed-boat",
+      "moving-motivators",
+      "sg_le-musee-agile"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 3,
+    "dimension": {
+      "id": "Flow",
+      "label_fr": "Flow",
+      "label_en": "Flow"
+    },
+    "problem": {
+      "fr": "Les tickets restent bloqués trop longtemps",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Goulets d’étranglement + multitâche + dépendances + absence de politique explicite de gestion des blocages.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "queue_length",
+        "label": "Queue Length",
+        "role": null
+      },
+      {
+        "ref": "flow_debt",
+        "label": "Flow Debt",
+        "role": null
+      },
+      {
+        "ref": "flow_efficiency",
+        "label": "Flow Efficiency",
+        "role": null
+      },
+      {
+        "ref": "interruptions_context_switching_rate",
+        "label": "Interruptions & Context Switching Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "value-stream-mapping",
+      "kanbanzine",
+      "kanban-bootstrap"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 4,
+    "dimension": {
+      "id": "Qualité",
+      "label_fr": "Qualité",
+      "label_en": "Qualité"
+    },
+    "problem": {
+      "fr": "Trop de bugs en production",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Qualité pas intégrée au flux : dette, tests trop tardifs, livraisons trop grosses, et correction lente.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "lead_time_for_bug_fixes",
+        "label": "Lead Time for Bug Fixes",
+        "role": null
+      },
+      {
+        "ref": "availability_uptime",
+        "label": "Availability & Uptime",
+        "role": null
+      },
+      {
+        "ref": "sla_violations",
+        "label": "SLA Violations",
+        "role": null
+      },
+      {
+        "ref": "technical_debt_ratio",
+        "label": "Technical Debt Ratio",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "sg_dod-kards",
+      "sg_dor-kards",
+      "sg_speed-boat"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 5,
+    "dimension": {
+      "id": "Produit",
+      "label_fr": "Produit",
+      "label_en": "Produit"
+    },
+    "problem": {
+      "fr": "Le Product Owner change souvent les priorités",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Objectifs flous, pression stakeholders, manque de critères de décision → rework et gaspillage.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "time_to_market",
+        "label": "Time-to-Market",
+        "role": null
+      },
+      {
+        "ref": "cost_of_delay",
+        "label": "Cost of Delay",
+        "role": null
+      },
+      {
+        "ref": "abandoned_work_rate",
+        "label": "Abandoned Work Rate",
+        "role": null
+      },
+      {
+        "ref": "feature_waste_ratio",
+        "label": "Feature Waste Ratio",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "story-mapping",
+      "impact-mapping",
+      "split-poker"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 6,
+    "dimension": {
+      "id": "Collaboration",
+      "label_fr": "Collaboration",
+      "label_en": "Collaboration"
+    },
+    "problem": {
+      "fr": "L’équipe ne s’engage pas vraiment",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Manque de sécurité psy et/ou d’autonomie : “on subit”, donc on se désengage.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "participation_rate_in_meetings",
+        "label": "Participation Rate in Meetings",
+        "role": null
+      },
+      {
+        "ref": "psychological_safety_score",
+        "label": "Psychological Safety Score",
+        "role": null
+      },
+      {
+        "ref": "meeting_efficiency_score",
+        "label": "Meeting Efficiency Score",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "matrice-des-attendus",
+      "moving-motivators",
+      "delegation-poker"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 7,
+    "dimension": {
+      "id": "Delivery",
+      "label_fr": "Delivery",
+      "label_en": "Delivery"
+    },
+    "problem": {
+      "fr": "Les estimations sont toujours fausses",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les estimations servent à se rassurer plutôt qu’à apprendre : trop peu de feedback réel sur la capacité de l’équipe.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "delivery_predictability",
+        "label": "Delivery Predictability",
+        "role": null
+      },
+      {
+        "ref": "throughput_variability",
+        "label": "Throughput Variability",
+        "role": null
+      },
+      {
+        "ref": "cycle_time",
+        "label": "Cycle Time",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "sg_dor-kards",
+      "split-poker",
+      "value-stream-mapping"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 8,
+    "dimension": {
+      "id": "Collaboration",
+      "label_fr": "Collaboration",
+      "label_en": "Collaboration"
+    },
+    "problem": {
+      "fr": "Les réunions prennent trop de temps",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les réunions servent à compenser un manque de clarté et de décisions explicites.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "meeting_efficiency_score",
+        "label": "Meeting Efficiency Score",
+        "role": null
+      },
+      {
+        "ref": "participation_rate_in_meetings",
+        "label": "Participation Rate in Meetings",
+        "role": null
+      },
+      {
+        "ref": "interruptions_context_switching_rate",
+        "label": "Interruptions & Context Switching Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "matrice-des-attendus",
+      "moving-motivators",
+      "delegation-poker"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 9,
+    "dimension": {
+      "id": "Flow",
+      "label_fr": "Flow",
+      "label_en": "Flow"
+    },
+    "problem": {
+      "fr": "L’équipe fait trop de multitâche",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "La pression à tout démarrer empêche de terminer : trop d’items ouverts en parallèle.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "wip",
+        "label": "Work In Progress (WIP)",
+        "role": null
+      },
+      {
+        "ref": "flow_load",
+        "label": "Flow Load",
+        "role": null
+      },
+      {
+        "ref": "flow_efficiency",
+        "label": "Flow Efficiency",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "value-stream-mapping",
+      "kanbanzine",
+      "kanban-bootstrap"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 10,
+    "dimension": {
+      "id": "Flow",
+      "label_fr": "Flow",
+      "label_en": "Flow"
+    },
+    "problem": {
+      "fr": "Les dépendances externes bloquent souvent l’équipe",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Le flux traverse trop d’équipes sans règles claires de priorisation et de synchronisation.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "queue_length",
+        "label": "Queue Length",
+        "role": null
+      },
+      {
+        "ref": "lead_time_for_features",
+        "label": "Lead Time for Features",
+        "role": null
+      },
+      {
+        "ref": "work_handoffs",
+        "label": "Number of Work Handoffs",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "value-stream-mapping",
+      "kanbanzine",
+      "kanban-bootstrap"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 11,
+    "dimension": {
+      "id": "Produit",
+      "label_fr": "Produit",
+      "label_en": "Produit"
+    },
+    "problem": {
+      "fr": "Le backlog est trop gros et peu lisible",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Tout est gardé “au cas où”, ce qui dilue la vision et ralentit les décisions.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "abandoned_work_rate",
+        "label": "Abandoned Work Rate",
+        "role": null
+      },
+      {
+        "ref": "feature_waste_ratio",
+        "label": "Feature Waste Ratio",
+        "role": null
+      },
+      {
+        "ref": "time_to_market",
+        "label": "Time-to-Market",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "story-mapping",
+      "impact-mapping",
+      "split-poker"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 12,
+    "dimension": {
+      "id": "Produit",
+      "label_fr": "Produit",
+      "label_en": "Produit"
+    },
+    "problem": {
+      "fr": "Les décisions sont lentes à être prises",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Le coût de l’attente n’est pas visible, donc personne ne tranche.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "time_to_market",
+        "label": "Time-to-Market",
+        "role": null
+      },
+      {
+        "ref": "cost_of_delay",
+        "label": "Cost of Delay",
+        "role": null
+      },
+      {
+        "ref": "delivery_predictability",
+        "label": "Delivery Predictability",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "story-mapping",
+      "impact-mapping",
+      "split-poker"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 13,
+    "dimension": {
+      "id": "Qualité",
+      "label_fr": "Qualité",
+      "label_en": "Qualité"
+    },
+    "problem": {
+      "fr": "La qualité se dégrade au fil du temps",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "La pression court terme repousse la qualité : dette + rework + zones legacy fragiles + incidents post-déploiement.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "technical_debt_ratio",
+        "label": "Technical Debt Ratio",
+        "role": null
+      },
+      {
+        "ref": "rework_rate",
+        "label": "Rework Rate",
+        "role": null
+      },
+      {
+        "ref": "defect_density",
+        "label": "Defect Density (Legacy Code)",
+        "role": null
+      },
+      {
+        "ref": "change_failure_rate",
+        "label": "Change Failure Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "sg_dod-kards",
+      "sg_dor-kards",
+      "sg_speed-boat"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 14,
+    "dimension": {
+      "id": "Qualité",
+      "label_fr": "Qualité",
+      "label_en": "Qualité"
+    },
+    "problem": {
+      "fr": "Les releases sont stressantes et risquées",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Lots trop gros et cadence irrégulière : on découvre les problèmes tard et la récupération est lente.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "batch_size",
+        "label": "Batch Size",
+        "role": null
+      },
+      {
+        "ref": "release_cadence_consistency",
+        "label": "Release Cadence Consistency",
+        "role": null
+      },
+      {
+        "ref": "change_failure_rate",
+        "label": "Change Failure Rate",
+        "role": null
+      },
+      {
+        "ref": "mttr",
+        "label": "Mean Time to Repair (MTTR)",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "sg_dod-kards",
+      "sg_dor-kards",
+      "sg_speed-boat"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 15,
+    "dimension": {
+      "id": "Management",
+      "label_fr": "Management",
+      "label_en": "Management"
+    },
+    "problem": {
+      "fr": "Le management manque de visibilité",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les indicateurs sont trop techniques ou trop nombreux : pas de lecture commune, pas d’action.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "flow_predictability",
+        "label": "Flow Predictability",
+        "role": null
+      },
+      {
+        "ref": "delivery_predictability",
+        "label": "Delivery Predictability",
+        "role": null
+      },
+      {
+        "ref": "customer_value_delivery_rate",
+        "label": "Customer Value Delivery Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "impact-mapping",
+      "delegation-poker",
+      "moving-motivators"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 16,
+    "dimension": {
+      "id": "Organisation",
+      "label_fr": "Organisation",
+      "label_en": "Organisation"
+    },
+    "problem": {
+      "fr": "Les équipes sont fatiguées / sous pression",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Trop d’urgence + interruptions : plus de marge, fatigue cognitive, baisse d’engagement.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "wellbeing_engagement",
+        "label": "Happiness Index / Employee NPS / Employee Engagement Score",
+        "role": null
+      },
+      {
+        "ref": "interruptions_context_switching_rate",
+        "label": "Interruptions & Context Switching Rate",
+        "role": null
+      },
+      {
+        "ref": "planned_vs_unplanned_work_ratio",
+        "label": "Planned vs. Unplanned Work Ratio",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "moving-motivators",
+      "sg_lost-in-transformation",
+      "sg_speed-boat"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 17,
+    "dimension": {
+      "id": "Produit",
+      "label_fr": "Produit",
+      "label_en": "Produit"
+    },
+    "problem": {
+      "fr": "On livre des features, mais personne ne les utilise",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "On confond “livrer” et “créer de la valeur” : discovery faible, feedback tardif, ciblage flou.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "feature_adoption_rate",
+        "label": "Feature Adoption Rate",
+        "role": null
+      },
+      {
+        "ref": "customer_value_delivery_rate",
+        "label": "Customer Value Delivery Rate",
+        "role": null
+      },
+      {
+        "ref": "feature_waste_ratio",
+        "label": "Feature Waste Ratio",
+        "role": null
+      },
+      {
+        "ref": "conversion_rate",
+        "label": "Conversion Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "story-mapping",
+      "impact-mapping",
+      "split-poker"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 18,
+    "dimension": {
+      "id": "Delivery",
+      "label_fr": "Delivery",
+      "label_en": "Delivery"
+    },
+    "problem": {
+      "fr": "On déploie trop rarement",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Pipeline fragile + releases trop grosses + peur de casser → on repousse et on accumule.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "deployment_frequency",
+        "label": "Deployment Frequency",
+        "role": null
+      },
+      {
+        "ref": "lead_time_for_changes",
+        "label": "Lead Time for Changes",
+        "role": null
+      },
+      {
+        "ref": "batch_size",
+        "label": "Batch Size",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "sg_dor-kards",
+      "split-poker",
+      "value-stream-mapping"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 19,
+    "dimension": {
+      "id": "Organisation",
+      "label_fr": "Organisation",
+      "label_en": "Organisation"
+    },
+    "problem": {
+      "fr": "On subit trop d’urgences (support, incidents, demandes)",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Le système n’a pas de politique explicite pour absorber l’imprévu : tout devient “urgent”.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "planned_vs_unplanned_work_ratio",
+        "label": "Planned vs. Unplanned Work Ratio",
+        "role": null
+      },
+      {
+        "ref": "queue_length",
+        "label": "Queue Length",
+        "role": null
+      },
+      {
+        "ref": "interruptions_context_switching_rate",
+        "label": "Interruptions & Context Switching Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "moving-motivators",
+      "sg_lost-in-transformation",
+      "sg_speed-boat"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 20,
+    "dimension": {
+      "id": "Flow",
+      "label_fr": "Flow",
+      "label_en": "Flow"
+    },
+    "problem": {
+      "fr": "On refait souvent le travail (rework)",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Spécs floues + validations tardives + handoffs : on corrige après coup, donc ça coûte cher.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "rework_rate",
+        "label": "Rework Rate",
+        "role": null
+      },
+      {
+        "ref": "cycle_time",
+        "label": "Cycle Time",
+        "role": null
+      },
+      {
+        "ref": "delivery_predictability",
+        "label": "Delivery Predictability",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "value-stream-mapping",
+      "kanbanzine",
+      "kanban-bootstrap"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 21,
+    "dimension": {
+      "id": "Qualité",
+      "label_fr": "Qualité",
+      "label_en": "Qualité"
+    },
+    "problem": {
+      "fr": "Nos mises en prod génèrent trop d’incidents",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Feedback loop trop tardif : lots trop gros, checks insuffisants, rollbacks difficiles.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "change_failure_rate",
+        "label": "Change Failure Rate",
+        "role": null
+      },
+      {
+        "ref": "batch_size",
+        "label": "Batch Size",
+        "role": null
+      },
+      {
+        "ref": "lead_time_for_changes",
+        "label": "Lead Time for Changes",
+        "role": null
+      },
+      {
+        "ref": "mttr",
+        "label": "Mean Time to Repair (MTTR)",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "sg_dod-kards",
+      "sg_dor-kards",
+      "sg_speed-boat"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 22,
+    "dimension": {
+      "id": "Flow",
+      "label_fr": "Flow",
+      "label_en": "Flow"
+    },
+    "problem": {
+      "fr": "La dette de flux s’accumule (trop de “presque fini”)",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Trop de démarrages, pas assez de finitions : files d’attente invisibles et priorités fluctuantes.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "flow_debt",
+        "label": "Flow Debt",
+        "role": null
+      },
+      {
+        "ref": "wip",
+        "label": "Work In Progress (WIP)",
+        "role": null
+      },
+      {
+        "ref": "flow_load",
+        "label": "Flow Load",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "value-stream-mapping",
+      "kanbanzine",
+      "kanban-bootstrap"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 23,
+    "dimension": {
+      "id": "Flow",
+      "label_fr": "Flow",
+      "label_en": "Flow"
+    },
+    "problem": {
+      "fr": "Trop de transferts entre équipes (handoffs)",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Le travail traverse trop d’équipes : perte d’info, attente, dépendances et rework.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "work_handoffs",
+        "label": "Number of Work Handoffs",
+        "role": null
+      },
+      {
+        "ref": "lead_time_for_features",
+        "label": "Lead Time for Features",
+        "role": null
+      },
+      {
+        "ref": "flow_efficiency",
+        "label": "Flow Efficiency",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "value-stream-mapping",
+      "kanbanzine",
+      "kanban-bootstrap"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 24,
+    "dimension": {
+      "id": "Collaboration",
+      "label_fr": "Collaboration",
+      "label_en": "Collaboration"
+    },
+    "problem": {
+      "fr": "On évite les sujets difficiles (conflits latents)",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Faible sécurité psy : on se censure, donc les vrais problèmes restent cachés.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "psychological_safety_score",
+        "label": "Psychological Safety Score",
+        "role": null
+      },
+      {
+        "ref": "participation_rate_in_meetings",
+        "label": "Participation Rate in Meetings",
+        "role": null
+      },
+      {
+        "ref": "meeting_efficiency_score",
+        "label": "Meeting Efficiency Score",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "matrice-des-attendus",
+      "moving-motivators",
+      "delegation-poker"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 25,
+    "dimension": {
+      "id": "Amélioration continue",
+      "label_fr": "Amélioration continue",
+      "label_en": "Amélioration continue"
+    },
+    "problem": {
+      "fr": "On manque de culture d’apprentissage",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Tout passe en mode rush : pas de temps pour apprendre, donc mêmes erreurs → rework.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "learning_culture_score",
+        "label": "Learning Culture Score",
+        "role": null
+      },
+      {
+        "ref": "rework_rate",
+        "label": "Rework Rate",
+        "role": null
+      },
+      {
+        "ref": "planned_vs_unplanned_work_ratio",
+        "label": "Planned vs. Unplanned Work Ratio",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "sg_speed-boat",
+      "moving-motivators",
+      "sg_le-musee-agile"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 26,
+    "dimension": {
+      "id": "Management",
+      "label_fr": "Management",
+      "label_en": "Management"
+    },
+    "problem": {
+      "fr": "On n’arrive pas à arbitrer (tout est prioritaire)",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les arbitrages sont émotionnels : coût de l’attente invisible, vision floue.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "cost_of_delay",
+        "label": "Cost of Delay",
+        "role": null
+      },
+      {
+        "ref": "time_to_market",
+        "label": "Time-to-Market",
+        "role": null
+      },
+      {
+        "ref": "feature_waste_ratio",
+        "label": "Feature Waste Ratio",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "impact-mapping",
+      "delegation-poker",
+      "moving-motivators"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 27,
+    "dimension": {
+      "id": "Qualité",
+      "label_fr": "Qualité",
+      "label_en": "Qualité"
+    },
+    "problem": {
+      "fr": "La sécurité est traitée trop tard",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "La sécurité arrive en fin de chaîne : corrections tardives, risques d’incident et stress.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "patch_deployment_time",
+        "label": "Patch Deployment Time",
+        "role": null
+      },
+      {
+        "ref": "data_loss_leakage_rate",
+        "label": "Data Loss & Leakage Rate",
+        "role": null
+      },
+      {
+        "ref": "delivery_predictability",
+        "label": "Delivery Predictability",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "sg_dod-kards",
+      "sg_dor-kards",
+      "sg_speed-boat"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 28,
+    "dimension": {
+      "id": "Management",
+      "label_fr": "Management",
+      "label_en": "Management"
+    },
+    "problem": {
+      "fr": "On ne sait pas si on crée vraiment de la valeur",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "On pilote au delivery, pas à l’impact : signaux business absents ou trop tardifs.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "customer_value_delivery_rate",
+        "label": "Customer Value Delivery Rate",
+        "role": null
+      },
+      {
+        "ref": "feature_adoption_rate",
+        "label": "Feature Adoption Rate",
+        "role": null
+      },
+      {
+        "ref": "conversion_rate",
+        "label": "Conversion Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "impact-mapping",
+      "delegation-poker",
+      "moving-motivators"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 29,
+    "dimension": {
+      "id": "Organisation",
+      "label_fr": "Organisation",
+      "label_en": "Organisation"
+    },
+    "problem": {
+      "fr": "On veut réduire notre impact environnemental (Green IT)",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "L’impact n’est pas mesuré, donc il n’existe pas dans les décisions techniques et produit.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "co2_footprint_per_feature",
+        "label": "CO₂ Footprint per Feature",
+        "role": null
+      },
+      {
+        "ref": "green_coding_index",
+        "label": "Green Coding Index",
+        "role": null
+      },
+      {
+        "ref": "sustainability_impact_score",
+        "label": "Sustainability Impact Score",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "moving-motivators",
+      "sg_lost-in-transformation",
+      "sg_speed-boat"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 30,
+    "dimension": {
+      "id": "Organisation",
+      "label_fr": "Organisation",
+      "label_en": "Organisation"
+    },
+    "problem": {
+      "fr": "On veut améliorer l’impact social (accessibilité, inclusion)",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les besoins d’inclusion sont traités en “nice to have”, donc repoussés et oubliés.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "social_impact_score",
+        "label": "Social Impact Score",
+        "role": null
+      },
+      {
+        "ref": "sustainability_impact_score",
+        "label": "Sustainability Impact Score",
+        "role": null
+      },
+      {
+        "ref": "customer_value_delivery_rate",
+        "label": "Customer Value Delivery Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "observer",
+            "label": "Observer l’évolution des métriques sur plusieurs itérations"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "experimenter",
+            "label": "Tester une action simple et mesurable"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "apprendre",
+            "label": "Analyser l’impact avant d’étendre ou corriger"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "moving-motivators",
+      "sg_lost-in-transformation",
+      "sg_speed-boat"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 31,
+    "dimension": {
+      "id": "Produit",
+      "label_fr": "Produit",
+      "label_en": "Produit"
+    },
+    "problem": {
+      "fr": "On ne sait pas pourquoi les utilisateurs churn",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les utilisateurs quittent le produit avant d’avoir perçu la valeur attendue ou rencontrent des irritants non adressés.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "customer_churn_rate",
+        "label": "Customer Churn Rate",
+        "role": null
+      },
+      {
+        "ref": "feature_adoption_rate",
+        "label": "Feature Adoption Rate",
+        "role": null
+      },
+      {
+        "ref": "time_to_first_value",
+        "label": "Time to First Value",
+        "role": null
+      },
+      {
+        "ref": "customer_value_delivery_rate",
+        "label": "Customer Value Delivery Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "comprendre",
+            "label": "Identifier le moment précis où les utilisateurs quittent le produit"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "comprendre",
+            "label": "Interviewer 5 utilisateurs ayant churné récemment"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "analyser",
+            "label": "Comparer l’usage des churners vs non‑churners sur les fonctionnalités clés"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "impact-mapping",
+      "story-mapping",
+      "sg_speed-boat"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 32,
+    "dimension": {
+      "id": "Produit",
+      "label_fr": "Produit",
+      "label_en": "Produit"
+    },
+    "problem": {
+      "fr": "On reçoit du feedback, mais on ne le transforme pas en décisions",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Le feedback n’est pas relié à des objectifs ou hypothèses explicites, donc il n’entraîne pas de décisions.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "time_to_market",
+        "label": "Time to Market",
+        "role": null
+      },
+      {
+        "ref": "learning_culture_score",
+        "label": "Learning Culture Score",
+        "role": null
+      },
+      {
+        "ref": "experiment_throughput",
+        "label": "Experiment Throughput",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "structurer",
+            "label": "Relier chaque feedback à une hypothèse explicite"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "decider",
+            "label": "Limiter à 3 feedbacks actifs maximum"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "mesurer",
+            "label": "Suivre le temps entre feedback reçu et décision prise"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "impact-mapping",
+      "matrice-des-attendus",
+      "moving-motivators"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 33,
+    "dimension": {
+      "id": "Qualité perçue",
+      "label_fr": "Qualité perçue",
+      "label_en": "Qualité perçue"
+    },
+    "problem": {
+      "fr": "Le support reçoit toujours les mêmes plaintes",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les plaintes récurrentes sont traitées comme des incidents isolés et non comme des problèmes produit systémiques.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "support_ticket_volume",
+        "label": "Customer Support Ticket Volume",
+        "role": null
+      },
+      {
+        "ref": "recurring_incident_rate",
+        "label": "Recurring Incident Rate",
+        "role": null
+      },
+      {
+        "ref": "customer_satisfaction_score",
+        "label": "Customer Satisfaction Score",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "analyser",
+            "label": "Lister les 5 plaintes les plus fréquentes sur les 30 derniers jours"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "comprendre",
+            "label": "Relier chaque plainte à une étape du parcours utilisateur"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "corriger",
+            "label": "Traiter une plainte récurrente comme un problème produit"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "value-stream-mapping",
+      "sg_speed-boat",
+      "story-mapping"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 34,
+    "dimension": {
+      "id": "Qualité perçue",
+      "label_fr": "Qualité perçue",
+      "label_en": "Qualité perçue"
+    },
+    "problem": {
+      "fr": "Les temps de réponse ou performances dégradent l’expérience",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les utilisateurs abandonnent ou sont frustrés avant d’atteindre la valeur à cause de lenteurs ou d’erreurs.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "response_time",
+        "label": "Response Time",
+        "role": null
+      },
+      {
+        "ref": "error_rate",
+        "label": "Error Rate",
+        "role": null
+      },
+      {
+        "ref": "abandonment_rate",
+        "label": "Abandonment Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "cibler",
+            "label": "Identifier un parcours utilisateur critique sensible à la performance"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "mesurer",
+            "label": "Mesurer la performance perçue par l’utilisateur"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "tester",
+            "label": "Tester l’impact d’une amélioration ciblée sur l’abandon ou l’usage"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "value-stream-mapping",
+      "kanbanzine",
+      "impact-mapping"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 35,
+    "dimension": {
+      "id": "Qualité perçue",
+      "label_fr": "Qualité perçue",
+      "label_en": "Qualité perçue"
+    },
+    "problem": {
+      "fr": "On ne sait pas mesurer la satisfaction autrement que le NPS",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Le NPS seul masque des expériences utilisateur très différentes selon les parcours et contextes.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "nps",
+        "label": "Net Promoter Score (NPS)",
+        "role": null
+      },
+      {
+        "ref": "customer_satisfaction_score",
+        "label": "Customer Satisfaction Score",
+        "role": null
+      },
+      {
+        "ref": "task_success_rate",
+        "label": "Task Success Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "contextualiser",
+            "label": "Ajouter une question de satisfaction après une action clé"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "mesurer",
+            "label": "Mesurer la satisfaction au moment de l’usage"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "croiser",
+            "label": "Croiser satisfaction déclarée et comportement réel"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "impact-mapping",
+      "story-mapping",
+      "matrice-des-attendus"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 36,
+    "dimension": {
+      "id": "Produit",
+      "label_fr": "Produit",
+      "label_en": "Produit"
+    },
+    "problem": {
+      "fr": "On sort des améliorations, mais les notes ou avis ne bougent pas",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les améliorations livrées ne ciblent pas les irritants ou leviers de valeur réellement perçus par les utilisateurs.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "customer_rating_score",
+        "label": "Customer Rating Score",
+        "role": null
+      },
+      {
+        "ref": "feature_adoption_rate",
+        "label": "Feature Adoption Rate",
+        "role": null
+      },
+      {
+        "ref": "customer_value_delivery_rate",
+        "label": "Customer Value Delivery Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "clarifier",
+            "label": "Relier chaque amélioration à un irritant utilisateur explicite"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "tester",
+            "label": "Demander un avis uniquement aux utilisateurs concernés"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "mesurer",
+            "label": "Comparer les indicateurs avant/après la release"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "impact-mapping",
+      "story-mapping",
+      "split-poker"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 37,
+    "dimension": {
+      "id": "Management",
+      "label_fr": "Management",
+      "label_en": "Management"
+    },
+    "problem": {
+      "fr": "Les parties prenantes ne partagent pas la même définition de la valeur",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Chaque partie prenante optimise sa propre vision de la valeur, sans cadre commun ni métriques partagées.",
+      "en": ""
+    },
+    "intentions": [],
+    "metrics": [
+      {
+        "ref": "customer_value_delivery_rate",
+        "label": "Customer Value Delivery Rate",
+        "role": null
+      },
+      {
+        "ref": "cost_of_delay",
+        "label": "Cost of Delay",
+        "role": null
+      },
+      {
+        "ref": "objective_alignment_score",
+        "label": "Objective Alignment Score",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": {
+            "intent": "aligner",
+            "label": "Faire expliciter la définition de la valeur par chaque partie prenante"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "clarifier",
+            "label": "Identifier les conflits de valeur existants"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": {
+            "intent": "decider",
+            "label": "Aligner sur 1 ou 2 outcomes mesurables communs"
+          },
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "impact-mapping",
+      "delegation-poker",
+      "matrice-des-attendus"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 38,
+    "dimension": {
+      "id": "product",
+      "label_fr": "product",
+      "label_en": "product"
+    },
+    "problem": {
+      "fr": "Les décisions produit sont prises sans données fiables",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Sans données d'usage fiables, les décisions sont guidées par des hypothèses non validées et l'avis du plus gradé.",
+      "en": ""
+    },
+    "intentions": [
+      "better_decisions",
+      "outcome_focus"
+    ],
+    "metrics": [
+      {
+        "ref": "feature_adoption_rate",
+        "label": "Feature Adoption Rate",
+        "role": null
+      },
+      {
+        "ref": "experiment_throughput",
+        "label": "Experiment Throughput",
+        "role": null
+      },
+      {
+        "ref": "conversion_rate",
+        "label": "Conversion Rate",
+        "role": null
+      },
+      {
+        "ref": "customer_value_delivery_rate",
+        "label": "Customer Value Delivery Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Définir une métrique d’impact par initiative",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Revoir les décisions produit à partir des données",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "hypothesis-driven-development",
+      "customer-interview",
+      "lean-ux-canvas",
+      "jobs-to-be-done"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 39,
+    "dimension": {
+      "id": "product",
+      "label_fr": "product",
+      "label_en": "product"
+    },
+    "problem": {
+      "fr": "Les équipes livrent vite mais livrent souvent à côté",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "La vélocité est optimisée mais pas l'impact : on livre des features qui ne résolvent pas les vrais problèmes utilisateurs.",
+      "en": ""
+    },
+    "intentions": [
+      "value_delivery"
+    ],
+    "metrics": [
+      {
+        "ref": "feature_adoption_rate",
+        "label": "Feature Adoption Rate",
+        "role": null
+      },
+      {
+        "ref": "feature_waste_ratio",
+        "label": "Feature Waste Ratio",
+        "role": null
+      },
+      {
+        "ref": "customer_value_delivery_rate",
+        "label": "Customer Value Delivery Rate",
+        "role": null
+      },
+      {
+        "ref": "conversion_rate",
+        "label": "Conversion Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Clarifier l’outcome attendu avant de livrer",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Réduire le scope par hypothèse testable",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "user-journey-mapping",
+      "jobs-to-be-done",
+      "impact-mapping",
+      "hypothesis-driven-development"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 40,
+    "dimension": {
+      "id": "quality",
+      "label_fr": "quality",
+      "label_en": "quality"
+    },
+    "problem": {
+      "fr": "Les incidents de production se répètent",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "",
+      "en": ""
+    },
+    "intentions": [
+      "stability"
+    ],
+    "metrics": [
+      {
+        "ref": "change_failure_rate",
+        "label": "Change Failure Rate",
+        "role": "primary"
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Organiser des post-mortems sans blâme",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Limiter les déploiements à risque",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 41,
+    "dimension": {
+      "id": "flow",
+      "label_fr": "flow",
+      "label_en": "flow"
+    },
+    "problem": {
+      "fr": "Les équipes subissent trop de dépendances externes",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les dépendances non gérées créent des goulots silencieux et du temps d'attente invisible dans le flux.",
+      "en": ""
+    },
+    "intentions": [
+      "predictability"
+    ],
+    "metrics": [
+      {
+        "ref": "lead_time_for_features",
+        "label": "Lead Time for Features",
+        "role": null
+      },
+      {
+        "ref": "work_handoffs",
+        "label": "Number of Work Handoffs",
+        "role": null
+      },
+      {
+        "ref": "queue_length",
+        "label": "Queue Length",
+        "role": null
+      },
+      {
+        "ref": "flow_efficiency",
+        "label": "Flow Efficiency",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Cartographier les dépendances",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Définir des accords de service",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "value-stream-mapping",
+      "pi-planning-intro",
+      "matrice-des-attendus",
+      "event-storming"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 42,
+    "dimension": {
+      "id": "flow",
+      "label_fr": "flow",
+      "label_en": "flow"
+    },
+    "problem": {
+      "fr": "Le backlog grossit plus vite qu’il ne se vide",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Le flux d'entrée dépasse le flux de sortie : la dette de flux s'accumule et masque la capacité réelle de l'équipe.",
+      "en": ""
+    },
+    "intentions": [
+      "focus"
+    ],
+    "metrics": [
+      {
+        "ref": "queue_length",
+        "label": "Queue Length",
+        "role": null
+      },
+      {
+        "ref": "abandoned_work_rate",
+        "label": "Abandoned Work Rate",
+        "role": null
+      },
+      {
+        "ref": "flow_debt",
+        "label": "Flow Debt",
+        "role": null
+      },
+      {
+        "ref": "wip",
+        "label": "Work In Progress (WIP)",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Limiter l’entrée dans le backlog",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Nettoyer les items obsolètes",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "kanban-bootstrap",
+      "story-slicing",
+      "moscow-prioritization",
+      "value-stream-mapping"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 43,
+    "dimension": {
+      "id": "management",
+      "label_fr": "management",
+      "label_en": "management"
+    },
+    "problem": {
+      "fr": "Les priorités changent trop souvent en cours de sprint",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "L'absence de buffer d'urgences et de critères de priorisation stables génère des changements de cap constants en cours de sprint.",
+      "en": ""
+    },
+    "intentions": [
+      "predictability",
+      "reduce_stress"
+    ],
+    "metrics": [
+      {
+        "ref": "planned_vs_unplanned_work_ratio",
+        "label": "Planned vs. Unplanned Work Ratio",
+        "role": null
+      },
+      {
+        "ref": "abandoned_work_rate",
+        "label": "Abandoned Work Rate",
+        "role": null
+      },
+      {
+        "ref": "cost_of_delay",
+        "label": "Cost of Delay",
+        "role": null
+      },
+      {
+        "ref": "throughput",
+        "label": "Throughput",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Protéger le sprint goal",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Définir une policy de changement",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "working-agreements",
+      "okr-workshop",
+      "sprint-goal-canvas",
+      "impact-mapping"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 44,
+    "dimension": {
+      "id": "improvement",
+      "label_fr": "improvement",
+      "label_en": "improvement"
+    },
+    "problem": {
+      "fr": "Les équipes manquent de temps pour améliorer leur façon de travailler",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "La dette d'amélioration s'accumule : toujours en mode livraison, jamais en mode amélioration continue.",
+      "en": ""
+    },
+    "intentions": [
+      "continuous_improvement"
+    ],
+    "metrics": [
+      {
+        "ref": "planned_vs_unplanned_work_ratio",
+        "label": "Planned vs. Unplanned Work Ratio",
+        "role": null
+      },
+      {
+        "ref": "learning_culture_score",
+        "label": "Learning Culture Score",
+        "role": null
+      },
+      {
+        "ref": "rework_rate",
+        "label": "Rework Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Réserver une capacité d’amélioration",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Rendre visibles les actions d’amélioration",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "improvement-kata",
+      "retro-4ls",
+      "retro-lean-coffee",
+      "agile-fluency-assessment"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 45,
+    "dimension": {
+      "id": "quality",
+      "label_fr": "quality",
+      "label_en": "quality"
+    },
+    "problem": {
+      "fr": "La qualité se dégrade sous la pression des délais",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les compromis de qualité sous pression ne sont pas visibles dans les métriques de livraison : la dette technique explose en silence.",
+      "en": ""
+    },
+    "intentions": [
+      "quality_first"
+    ],
+    "metrics": [
+      {
+        "ref": "technical_debt_ratio",
+        "label": "Technical Debt Ratio",
+        "role": null
+      },
+      {
+        "ref": "defect_density",
+        "label": "Defect Density (Legacy Code)",
+        "role": null
+      },
+      {
+        "ref": "change_failure_rate",
+        "label": "Change Failure Rate",
+        "role": null
+      },
+      {
+        "ref": "rework_rate",
+        "label": "Rework Rate",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Définir des critères de qualité non négociables",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Ralentir volontairement si nécessaire",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "definition-of-done-workshop",
+      "risk-storming",
+      "pre-mortem",
+      "retro-4ls"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 46,
+    "dimension": {
+      "id": "collaboration",
+      "label_fr": "collaboration",
+      "label_en": "collaboration"
+    },
+    "problem": {
+      "fr": "Les équipes ne comprennent pas pourquoi certaines décisions sont prises",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "L'opacité décisionnelle érode la confiance et l'engagement : les équipes exécutent sans adhérer.",
+      "en": ""
+    },
+    "intentions": [
+      "transparency"
+    ],
+    "metrics": [
+      {
+        "ref": "psychological_safety_score",
+        "label": "Psychological Safety Score",
+        "role": null
+      },
+      {
+        "ref": "participation_rate_in_meetings",
+        "label": "Participation Rate in Meetings",
+        "role": null
+      },
+      {
+        "ref": "learning_culture_score",
+        "label": "Learning Culture Score",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Expliquer le pourquoi des décisions",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Partager les contraintes",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "matrice-des-attendus",
+      "delegation-poker",
+      "orid-facilitation",
+      "world-cafe"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 47,
+    "dimension": {
+      "id": "culture",
+      "label_fr": "culture",
+      "label_en": "culture"
+    },
+    "problem": {
+      "fr": "Les métriques sont utilisées pour contrôler plutôt que pour apprendre",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Quand les métriques servent à évaluer les individus plutôt qu'à améliorer le système, elles perdent leur utilité et génèrent de la peur.",
+      "en": ""
+    },
+    "intentions": [
+      "learning",
+      "psychological_safety"
+    ],
+    "metrics": [
+      {
+        "ref": "learning_culture_score",
+        "label": "Learning Culture Score",
+        "role": null
+      },
+      {
+        "ref": "psychological_safety_score",
+        "label": "Psychological Safety Score",
+        "role": null
+      },
+      {
+        "ref": "happiness_index",
+        "label": "Happiness Index (Squad Health)",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Séparer pilotage et évaluation",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Former au bon usage des métriques",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "improvement-kata",
+      "retro-prime-directive",
+      "agile-fluency-assessment",
+      "team-health-check-spotify"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 48,
+    "dimension": {
+      "id": "product",
+      "label_fr": "product",
+      "label_en": "product"
+    },
+    "problem": {
+      "fr": "Les équipes livrent sans feedback client régulier",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Sans boucle de feedback client régulière, l'équipe optimise pour des hypothèses internes qui divergent progressivement des besoins réels.",
+      "en": ""
+    },
+    "intentions": [
+      "customer_focus"
+    ],
+    "metrics": [
+      {
+        "ref": "customer_satisfaction_score_csat",
+        "label": "Customer Satisfaction Score (CSAT)",
+        "role": null
+      },
+      {
+        "ref": "feature_adoption_rate",
+        "label": "Feature Adoption Rate",
+        "role": null
+      },
+      {
+        "ref": "experiment_throughput",
+        "label": "Experiment Throughput",
+        "role": null
+      },
+      {
+        "ref": "net_promoter_score",
+        "label": "Net Promoter Score (NPS)",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Mettre en place des feedback loops courts",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Exposer les incréments plus souvent",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "customer-interview",
+      "user-journey-mapping",
+      "hypothesis-driven-development",
+      "sprint-review-canvas"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 49,
+    "dimension": {
+      "id": "team",
+      "label_fr": "team",
+      "label_en": "team"
+    },
+    "problem": {
+      "fr": "Les équipes sont constamment en surcharge cognitive",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "",
+      "en": ""
+    },
+    "intentions": [
+      "reduce_stress",
+      "focus"
+    ],
+    "metrics": [
+      {
+        "ref": "wip",
+        "label": "Work In Progress (WIP)",
+        "role": "primary"
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Réduire le travail en parallèle",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Limiter les interruptions",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  },
+  {
+    "id": 50,
+    "dimension": {
+      "id": "learning",
+      "label_fr": "learning",
+      "label_en": "learning"
+    },
+    "problem": {
+      "fr": "Les apprentissages ne sont pas capitalisés dans le temps",
+      "en": ""
+    },
+    "hypothesis": {
+      "fr": "Les mêmes erreurs sont commises à nouveau faute de mécanismes de capitalisation des apprentissages d'équipe.",
+      "en": ""
+    },
+    "intentions": [
+      "learning"
+    ],
+    "metrics": [
+      {
+        "ref": "learning_culture_score",
+        "label": "Learning Culture Score",
+        "role": null
+      },
+      {
+        "ref": "rework_rate",
+        "label": "Rework Rate",
+        "role": null
+      },
+      {
+        "ref": "experiment_throughput",
+        "label": "Experiment Throughput",
+        "role": null
+      }
+    ],
+    "actions": [
+      {
+        "title": {
+          "fr": "Documenter les apprentissages",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      },
+      {
+        "title": {
+          "fr": "Ritualiser leur revue",
+          "en": ""
+        },
+        "timebox": "1 sprint",
+        "effort": "medium"
+      }
+    ],
+    "workshop_refs": [
+      "improvement-kata",
+      "retro-futurospective",
+      "retro-lean-coffee",
+      "agile-fluency-assessment"
+    ],
+    "status": "published",
+    "updated_at": "2026-02-08"
+  }
+]

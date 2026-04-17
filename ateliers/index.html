@@ -1,0 +1,2831 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Ateliers &amp; Serious Games Agile — Agile Signals</title>
+  <meta name="description" content="Bibliothèque de 168 ateliers et serious games agiles : rétrospectives, discovery, priorisation, coaching, team building et plus."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://coach-agile.com/agile-signals/ateliers/index.html"/>
+  <link rel="stylesheet" href="../style.css"/>
+  <style>
+    .wi-wrap   { max-width: 960px; margin: 0 auto; padding: 16px 16px 40px; }
+    .wi-header { margin-bottom: 20px; }
+    .wi-title  { margin: 0 0 6px; font-size: clamp(20px,4vw,28px); }
+    .wi-sub    { color: var(--muted); font-size:14px; margin:0; }
+
+    /* Filters */
+    .wi-filters { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px; align-items:center; }
+    .wi-filter-label { font-size:12px; font-weight:800; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
+    .wi-filter-btn { background:rgba(100,100,100,.06); border:1px solid rgba(100,100,100,.15); color:var(--text); padding:5px 12px; border-radius:999px; font-size:12px; cursor:pointer; font-weight:600; transition:all .15s; }
+    .wi-filter-btn:hover, .wi-filter-btn.active { background:rgba(88,86,214,.1); border-color:rgba(88,86,214,.35); color:rgba(70,65,200,.9); }
+    .wi-search { flex:1; min-width:180px; max-width:300px; padding:7px 12px; border:1px solid var(--line); border-radius:12px; font-size:13px; background:var(--bg); color:var(--text); }
+    .wi-count  { font-size:13px; color:var(--muted); margin-left:auto; }
+
+    /* Grid */
+    .wi-grid { display:grid; gap:12px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+
+    .wi-card { padding:14px 16px; transition:transform .15s; }
+    .wi-card:hover { transform:translateY(-2px); }
+    .wi-card.hidden { display:none; }
+
+    .wi-card-top { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin-bottom:6px; }
+    .wi-card-title { display:flex; align-items:center; gap:8px; }
+    .wi-emoji { font-size:16px; flex-shrink:0; }
+    .wi-link { font-weight:700; font-size:14px; color:var(--text); text-decoration:none; }
+    .wi-link:hover { color:rgba(88,86,214,.9); text-decoration:underline; }
+
+    .wi-badges { display:flex; flex-wrap:wrap; gap:4px; flex-shrink:0; }
+    .wi-badge-diff { padding:3px 8px; border-radius:999px; font-size:11px; font-weight:700; }
+    .wi-badge-meta { background:rgba(100,100,100,.06); color:var(--muted); border:1px solid rgba(100,100,100,.12); padding:3px 8px; border-radius:999px; font-size:11px; }
+
+    .wi-desc   { font-size:13px; color:var(--muted); margin:0 0 8px; line-height:1.5; }
+    .wi-intents { display:flex; flex-wrap:wrap; gap:4px; }
+    .wi-intent { background:rgba(88,86,214,.07); color:rgba(70,65,200,.85); border:1px solid rgba(88,86,214,.15); padding:3px 8px; border-radius:999px; font-size:11px; }
+
+    .muted-text { color:var(--muted); font-size:13px; margin:0; }
+    .back-link  { text-decoration:none; font-weight:700; color:var(--accent); font-size:14px; }
+    .back-link:hover { text-decoration:underline; }
+    .header .header-top { max-width: 960px; margin: 0 auto; }
+    .header-nav { display:flex; align-items:center; gap:14px; margin-left:auto; }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-top">
+    <div class="brand">
+      <img class="logo" src="../logo.png" alt="Agile Signals"/>
+      <div>
+        <h1>Agile Signals</h1>
+        <p class="subtitle">Ateliers &amp; Serious Games</p>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <a class="back-link" href="../index.html">← Retour à l'app</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wi-wrap">
+  <div class="wi-header">
+    <h2 class="wi-title">🎯 Bibliothèque d'ateliers</h2>
+    <p class="wi-sub">168 ateliers, serious games et ressources agiles</p>
+  </div>
+
+  <!-- Filtres -->
+  <div class="wi-filters">
+    <span class="wi-filter-label">Type :</span>
+    <button class="wi-filter-btn active" data-filter-type="">Tous</button>
+    <button class="wi-filter-btn" data-filter-type="atelier">🎯 Atelier</button>
+    <button class="wi-filter-btn" data-filter-type="serious_game">🎲 Serious Game</button>
+    <button class="wi-filter-btn" data-filter-type="ressource">📖 Ressource</button>
+
+    <span class="wi-filter-label" style="margin-left:8px;">Niveau :</span>
+    <button class="wi-filter-btn active" data-filter-diff="">Tous</button>
+    <button class="wi-filter-btn" data-filter-diff="facile">Facile</button>
+    <button class="wi-filter-btn" data-filter-diff="intermediaire">Intermédiaire</button>
+    <button class="wi-filter-btn" data-filter-diff="avance">Avancé</button>
+
+    <input class="wi-search" id="wi-search" type="search" placeholder="Rechercher un atelier…" aria-label="Rechercher"/>
+    <span class="wi-count" id="wi-count">168 résultats</span>
+  </div>
+
+  <!-- Grille -->
+  <div class="wi-grid" id="wi-grid">
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_1-2-3-go.html">1,2,3 Go !</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 5 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Tenez vos mains comme si vous alliez applaudir et expliquer : &quot;Je vais doucement compter jusqu&#039;à 3, ensuite je dirais GO !. Lorsque je dirais GO, tout le monde tapera dans ses mains&quot; Comptez doucement jusqu&#039;à 3, puis cla</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_2-verites-et-1-mensonge-fact-or-fiction.html">2 Vérités Et 1 Mensonge / Fact Or Fiction</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 10 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Présentez-vous en 3 affirmations…. 2 seront vraies et une fausse Aux autres participants de les distinguer</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="retrospective amelioration_continue feedback">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-4ls.html">4Ls – Liked, Learned, Lacked, Longed For</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 3–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Rétrospective structurée en 4 quadrants : ce qu&#039;on a aimé, appris, trouvé manquant, et ce dont on avait envie.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">amelioration continue</span><span class="wi-intent">feedback</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="retrospective rootcause amelioration_continue">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-5-whys.html">5 Pourquoi (Rétrospective Rootcause)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          <span class="wi-badge-meta">👥 3–8</span>
+        </div>
+      </div>
+      <p class="wi-desc">Remonter à la cause racine d&#039;un problème en demandant &quot;Pourquoi ?&quot; 5 fois de suite. Technique Toyota / Lean.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">rootcause</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_a-la-decouverte-des-biais-cognitifs.html">À La Découverte Des Biais Cognitifs</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Les biais cognitifs sont des mécanismes de pensée qui poussent le cerveau humain à tirer des conclusions incorrectes. Nous avons créé un jeu de 52 cartes UX de biais en français pour vous aider. Nous avons classé les bia</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="ideation organisation discovery priorisation">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./affinity-mapping.html">Affinity Mapping (Tri par Affinité)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          <span class="wi-badge-meta">👥 3–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Regrouper silencieusement des idées/post-its par thèmes émergents. Révèle la structure naturelle d&#039;un ensemble de données.</p>
+      <div class="wi-intents"><span class="wi-intent">ideation</span><span class="wi-intent">organisation</span><span class="wi-intent">discovery</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_agile-burger-quiz.html">Agile Burger Quiz</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 20 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le concept d’Agile Burger Quiz consiste à répondre à des questions plus ou moins loufoques afin d&#039;atteindre les 25 miams, avant l&#039;équipe adverse. L&#039;équipe vainqueur voit son champion participer à l&#039;épreuve du « Burger de</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="evaluation maturite coaching transformation">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./agile-fluency-assessment.html">Agile Fluency Diagnostic</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Évaluer la fluidité agile d&#039;une équipe sur 4 zones (Focusing, Delivering, Optimizing, Strengthening) selon le modèle d&#039;Agile Fluency.</p>
+      <div class="wi-intents"><span class="wi-intent">evaluation</span><span class="wi-intent">maturite</span><span class="wi-intent">coaching</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_agile-smells.html">Agile Smells !!</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 18 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Comme disent les Anglais… Agile Smells ! Extrêmement fun, à la limite de l’impertinence, vous allez rencontrer les plus mauvaises pratiques qui soient. Qu’est-ce qui est pire ? « Un sprint à durée variable » ou « livrer</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_agile-taboo.html">Agile Taboo !</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 50 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">L&#039;agilité vous en avez entendu parler, et vous êtes venu voir. Vous avez entendu IC, TDD, BDD, Pair Programming… et vous avez compris que c&#039;était très technique. Et puis on a vous a dit : product owner, backlog, scrum ma</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_agile-topics-cards.html">Agile Topics Cards</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Que vous souhaitiez : 1. Trouver de l’inspiration pour écrire des blogs 2. Échanger en équipe lors d’une rétrospective 3. Accroître son développement personnel 4. Les utiliser lors d’un Lean Coffee 5. Évaluation organisa</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_animagile.html">Animagile</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 50 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Une idée d’animation 1. Prendre 10 cartes au hasard, les mélanger et en faire une pile sans les regarder et ranger les autres cartes dans le paquet. 2. Prendre la 1ère carte : Ce sera votre manager • on ne choisit pas so</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="changement motivation vision engagement">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./appreciative-inquiry.html">Appreciative Inquiry (Enquête Appréciative)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 6–50</span>
+        </div>
+      </div>
+      <p class="wi-desc">Focus sur ce qui fonctionne déjà pour amplifier les forces : Discover → Dream → Design → Deliver. Approche positive du changement.</p>
+      <div class="wi-intents"><span class="wi-intent">changement</span><span class="wi-intent">motivation</span><span class="wi-intent">vision</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_architectes-batisseurs-artists-specifiers-2.html">Architectes &amp; Batisseurs / Artists &amp; Specifiers #2</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 40 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">En équipe, venez réaliser la copie conforme d’une construction ou seul l’architecte voit la photographie de la construction et peut oralement en discuter avec des bâtisseurs sans voir le résultat obtenu.</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_artists-specifiers.html">Artists &amp; Specifiers</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 40 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">En équipe de 4 à 6 : • Rôles : Les artistes dessinent, les specifieurs spécifient. • Un Specifieur est également messager. Il peut transmettre sa spec aux artistes. Les artistes doivent réaliser un dessin sans l’avoir vu</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="discovery hypotheses risques validation">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./assumption-mapping.html">Assumption Mapping</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Lister toutes les hypothèses d&#039;un projet et les placer sur une matrice Importance × Certitude pour prioriser les tests.</p>
+      <div class="wi-intents"><span class="wi-intent">discovery</span><span class="wi-intent">hypotheses</span><span class="wi-intent">risques</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="metriques transparence amelioration_continue autonomie">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./team-metrics-dashboard.html">Atelier Dashboard Métriques Équipe</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Co-construire avec l&#039;équipe son tableau de bord de métriques : choisir les bons indicateurs, définir les seuils et les rituels de review.</p>
+      <div class="wi-intents"><span class="wi-intent">metriques</span><span class="wi-intent">transparence</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="transparence flux collaboration kanban">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./visual-management.html">Atelier Management Visuel</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 3–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Concevoir ou améliorer le board visuel de l&#039;équipe (Kanban, Scrum board) pour maximiser la transparence et la fluidité.</p>
+      <div class="wi-intents"><span class="wi-intent">transparence</span><span class="wi-intent">flux</span><span class="wi-intent">collaboration</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="securite_psychologique equipe bien-etre confiance">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./psychological-safety-workshop.html">Atelier Sécurité Psychologique</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Comprendre et mesurer la sécurité psychologique (Amy Edmondson), identifier les comportements qui la renforcent ou la détruisent.</p>
+      <div class="wi-intents"><span class="wi-intent">securite psychologique</span><span class="wi-intent">equipe</span><span class="wi-intent">bien-etre</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="obstacles amelioration_continue systemic coaching">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./impediment-removal.html">Atelier Suppression d&#039;Impediments</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Identifier, classer et planifier la résolution des impediments récurrents de l&#039;équipe, au-delà du simple backlog d&#039;obstacles.</p>
+      <div class="wi-intents"><span class="wi-intent">obstacles</span><span class="wi-intent">amelioration continue</span><span class="wi-intent">systemic</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_au-tableau.html">Au Tableau !</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">« Au tableau » est un atelier ludique pour faire prendre conscience de la puissance du management visuel et de la nécessité d’avoir un tableau des tâches fonctionnel, utile … et joli. Sur 2 itérations, les équipes sont i</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_brisons-la-chaine.html">Brisons La Chaine !</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 2 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le facilitateur dessine sur un post-it un dessin. Le premier participant formalise (spécifie ?) le dessin sous forme de texte. Le second re-dessine uniquement à partir des spécifications fournie. Le troisième re-spécifie</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_celebrity-priorization.html">Celebrity Priorization</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 2 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Un paquebot où voyagent quelques célébrités commence à sombrer dans les eaux de l’Atlantique. Votre équipe aura pour mission de décider dans quel ordre vous allez évacuer vos célébrités sachant que vous n’avez qu’un seul</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="retrospective responsabilisation obstacles">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-circles-soup.html">Circles &amp; Soup</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Classer les problèmes en 3 cercles : contrôle direct, influence indirecte, hors de portée (la &quot;soupe&quot;). Focus sur l&#039;actionnable.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">responsabilisation</span><span class="wi-intent">obstacles</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="communication conflit feedback collaboration">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./cnv-workshop.html">Communication Non-Violente (CNV)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Cadre de Marshall Rosenberg : Observation → Sentiment → Besoin → Demande. Exprimer sans juger, demander sans exiger.</p>
+      <div class="wi-intents"><span class="wi-intent">communication</span><span class="wi-intent">conflit</span><span class="wi-intent">feedback</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_communication-race.html">Communication Race</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 20 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">L&#039;objectif des joueurs est de collaborer ensemble afin de parcourir un circuit tracé sur une table avec un carton où est planté un feutre et d’où sort une ficelle par équipier.</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_cover-story.html">Cover Story</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">En équipe, les participants sont invités à se projeter dans le futur : le projet sur lequel ils travaillent est une véritable réussite, à tel point qu’il fait la « une » d’un magazine. Cette « une » doit mettre en avant</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_craft-challenges.html">Craft Challenges</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          
+          
+        </div>
+      </div>
+      <p class="wi-desc">Les cartes « Challenges » consistent à faire du team building, en impliquant les individus sur des sujets particuliers, en apportant du fun : participer à un entretien d’embauche, faire une photo d’équipe ou faciliter un</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="ideation creativity prototypage design">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./crazy-8s.html">Crazy 8s (Design Sprint)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 20 min</span>
+          <span class="wi-badge-meta">👥 3–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Dessiner 8 idées de solutions en 8 minutes (1 min par case). Forcer la divergence créative par la contrainte temporelle.</p>
+      <div class="wi-intents"><span class="wi-intent">ideation</span><span class="wi-intent">creativity</span><span class="wi-intent">prototypage</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_crowdfunding-workshop.html">Crowdfunding Workshop</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le principe de “Buy a Feature” demeure : pousser les participants à échanger, et à se convaincre mutuellement afin d’être en mesure d’investir à plusieurs sur les fonctionnalités apportant à leurs yeux les plus fortes va</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="discovery ux feedback validation">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./customer-interview.html">Customer Interview Workshop</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 2–6 (facilitateur + équipe)</span>
+        </div>
+      </div>
+      <p class="wi-desc">Préparer et conduire des interviews utilisateurs structurées pour valider des hypothèses et découvrir des besoins réels.</p>
+      <div class="wi-intents"><span class="wi-intent">discovery</span><span class="wi-intent">ux</span><span class="wi-intent">feedback</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="complexite decision coaching systemic">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./cynefin-sense-making.html">Cynefin Framework (Sense-Making)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Placer des problèmes dans les 5 domaines Cynefin (Simple, Compliqué, Complexe, Chaotique, Désordre) pour choisir la bonne approche.</p>
+      <div class="wi-intents"><span class="wi-intent">complexite</span><span class="wi-intent">decision</span><span class="wi-intent">coaching</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_daily-scrum-from-hell.html">Daily Scrum From Hell</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 15 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">« DAILY SCRUM FROM HELL » est un atelier destiné à expérimenter/analyser le déroulement d’un… Daily Scrum ou Stand-Up ☺ Comment jouer : Prévoir 2 tiers de cartes &quot;équipier&quot; et 1 tiers de carte de &quot;mauvais comportement&quot;.</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_debriefing-kards.html">Débriefing Kards</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 10 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Les Debriefing Kards sont des cartes à distribuer pour debriefer en intelligence collective, suivant des modèles de debriefing (Kirkpatrick, CIPP, HAD, …) de votre choix. Elles aident les participants à s’impliquer dans</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="qualite alignement scrum standards">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./definition-of-done-workshop.html">Definition of Done Workshop</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 3–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Co-construire la Définition de Fini (DoD) de l&#039;équipe : tous les critères à respecter pour qu&#039;un incrément soit vraiment &quot;done&quot;.</p>
+      <div class="wi-intents"><span class="wi-intent">qualite</span><span class="wi-intent">alignement</span><span class="wi-intent">scrum</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="serious_game" data-intent="delegation autonomie clarification">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./delegation-poker.html">Delegation Poker</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Aligner l’équipe et le management sur les niveaux de délégation (qui décide quoi, et comment).</p>
+      <div class="wi-intents"><span class="wi-intent">delegation</span><span class="wi-intent">autonomie</span><span class="wi-intent">clarification</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_demain-a-la-une.html">Demain À La Une !</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">« Demain à la une ! » est un atelier tiré inspiré de l’innovation game « Product Box ». L’objectif est d’identifier les fonctionnalités d’un produit apportant le plus de valeur . On demande aux participants d’imaginer la</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_devops-game.html">Devops Game</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Vous construisez des logiciels ? Vous avez des équipes de build (devs) qui réalisent en permanence de nombreuses fonctionnalités ? Vous avez des équipes d’exploitation (ops) qui cherchent en priorité à maintenir un systè</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="rootcause analyse amelioration_continue qualite">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./fishbone-ishikawa.html">Diagramme d&#039;Ishikawa (Arête de Poisson)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Visualiser les causes d&#039;un problème par catégories (Méthode, Matière, Main d&#039;œuvre, Machine...) en forme d&#039;arête de poisson.</p>
+      <div class="wi-intents"><span class="wi-intent">rootcause</span><span class="wi-intent">analyse</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_divergency-poker.html">Divergency Poker</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le facilitateur lit une affirmation. Par exemple : « Cet atelier est super ! ». Comme pour un planning poker, chaque membre de l’équipe va choisir une carte entre 1 et 40 (8 cartes issues de la suite de Fibonacci ) qui c</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_dod-kards.html">Dod Kards</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 25 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le Jeu est composé de cartes « critères » qui peuvent potentiellement faire partie de la Définition de Fini d’une équipe et de cartes « choix » : “Oui”, pour les critères que à inclure dans la Définition de Fini de l’équ</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_dor-kards.html">Dor Kards</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 20 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">C’est un atelier, souvent utilisé au lancement d’un projet ou d’une équipe pour construire rapidement et collaborativement la DEFINITION OF READY. D.OR KARDS (dérivé de DOD KARDS) est un jeu de cartes dont le but est de</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="metriques devops performance delivery">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./dora-metrics-intro.html">DORA Metrics Introduction</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Comprendre et mesurer les 4 métriques DORA : Deployment Frequency, Lead Time, Change Failure Rate, MTTR. Benchmark DevOps.</p>
+      <div class="wi-intents"><span class="wi-intent">metriques</span><span class="wi-intent">devops</span><span class="wi-intent">performance</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="priorisation democratie alignement">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./dot-voting.html">Dot Voting (Vote par Points)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 15 min</span>
+          <span class="wi-badge-meta">👥 3–30</span>
+        </div>
+      </div>
+      <p class="wi-desc">Chaque participant dispose d&#039;un nombre limité de gommettes/dots à placer sur ses items préférés. Résultat visible et rapide.</p>
+      <div class="wi-intents"><span class="wi-intent">priorisation</span><span class="wi-intent">democratie</span><span class="wi-intent">alignement</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="metriques valeur ebm strategie">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./ebm-workshop.html">EBM Workshop (Evidence-Based Management)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 3h</span>
+          <span class="wi-badge-meta">👥 5–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Découvrir le cadre EBM de Scrum.org : mesurer la valeur à travers les 4 KVAs (CV, UV, T2M, A2I) et définir des OKRs associés.</p>
+      <div class="wi-intents"><span class="wi-intent">metriques</span><span class="wi-intent">valeur</span><span class="wi-intent">ebm</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_egg-drop-challenge.html">Egg Drop Challenge</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 50 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">En équipe, créer une structure pour permettre a un oeuf de faire une chute d’environ 2 mètres de haut sans se casser.</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_empathy-map.html">Empathy Map</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le principe est d’amener les participants à entrer en « empathie » avec une cible spécifique : • Voir ce qu’elle voit, • Entendre ce qu’elle entend • Dire ce qu’elle dit • Ressentir ce qu’elle ressent Attention, l’idée n</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_en-avant-lagile.html">En Avant L’Agile</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 5 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Les participants forment une ligne au fond de la salle au début de ce jeu. Le facilitateur va poser des questions au fur et à mesure du jeu. Chaque personne qui pense connaitre la réponse à une question va avancer d’un p</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="discovery domain-driven-design alignement architecture">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./event-storming.html">Event Storming</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 3h</span>
+          <span class="wi-badge-meta">👥 6–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Modéliser un domaine métier en collaboratif via des post-its : domain events, commands, aggregates et bounded contexts.</p>
+      <div class="wi-intents"><span class="wi-intent">discovery</span><span class="wi-intent">domain-driven-design</span><span class="wi-intent">alignement</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="backlog bdd clarification trois-amigos">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./example-mapping.html">Example Mapping (BDD)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 30 min</span>
+          <span class="wi-badge-meta">👥 3–6</span>
+        </div>
+      </div>
+      <p class="wi-desc">Clarifier une user story via des règles, des exemples concrets et des questions. Couleurs : histoire (jaune), règle (bleu), exemple (vert), question (rouge).</p>
+      <div class="wi-intents"><span class="wi-intent">backlog</span><span class="wi-intent">bdd</span><span class="wi-intent">clarification</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_face-wall.html">Face Wall</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 10 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">En début de séminaire, chaque participant ajoute sa carte de visite, sa photo ou personnalise son avatar. Puis Il utilise les pastilles de la couleur de sa zone géographique (ou de son service, de sa BU...) pour identifi</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_fast-codev.html">Fast Codev</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Les participants se réunissent et choisissent une problématique apportée par l’un des membres du groupe, appelé « le porteur de sujet ». Les autres participants, appelés « les contributeurs », vont proposer des solutions</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="feedback developpement coaching equipe">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./feedback-360.html">Feedback 360°</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Chaque membre reçoit un feedback structuré de tous ses pairs : points forts, axes de développement et suggestions.</p>
+      <div class="wi-intents"><span class="wi-intent">feedback</span><span class="wi-intent">developpement</span><span class="wi-intent">coaching</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="feedback developpement reconnaissance coaching">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./feedforward.html">FeedForward (Marshall Goldsmith)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          <span class="wi-badge-meta">👥 4–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Variante du feedback orientée vers le futur : donner des suggestions d&#039;amélioration sans juger le passé. Plus actionnable.</p>
+      <div class="wi-intents"><span class="wi-intent">feedback</span><span class="wi-intent">developpement</span><span class="wi-intent">reconnaissance</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="metriques flux amelioration_continue kanban">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./flow-metrics-workshop.html">Flow Metrics Workshop</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 3–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Analyser le Cycle Time, Throughput, WIP et Flow Efficiency d&#039;une équipe à partir de données réelles pour identifier les goulots.</p>
+      <div class="wi-intents"><span class="wi-intent">metriques</span><span class="wi-intent">flux</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="retrospective changement obstacles amelioration_continue">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-force-field.html">Force Field Analysis (Rétrospective)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Kurt Lewin : identifier les forces qui soutiennent un changement et celles qui s&#039;y opposent. Visualiser l&#039;équilibre.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">changement</span><span class="wi-intent">obstacles</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="retrospective vision motivation">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-futurospective.html">Futurospective</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h15</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Se projeter dans le futur : imaginer le sprint idéal dans 3 mois, puis remonter au présent pour identifier les actions.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">vision</span><span class="wi-intent">motivation</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="lean observation amelioration_continue management">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./gemba-walk.html">Gemba Walk</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 2–6</span>
+        </div>
+      </div>
+      <p class="wi-desc">Aller &quot;là où la valeur est créée&quot; pour observer, comprendre et identifier les gaspillages. Principe Lean fondamental.</p>
+      <div class="wi-intents"><span class="wi-intent">lean</span><span class="wi-intent">observation</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_guess-what-i-am.html">Guess What I Am</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 5 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le facilitateur colle un post-it dans le dos de chacun des participants. Sur chaque post-it est écrit un mot qui représente des choses plus ou moins faciles à déterminer en taille, par exemple : • Livre • Roman • Planète</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_hack-the-code.html">Hack The Code</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 10 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">1. Inviter les participant à former des binômes. 2. Distribuez leur les enveloppes. Chaque enveloppe contient: • Un message caché à déchiffrer (le même pour tout le monde). • Un indice (propre à chaque groupe). 3. Enumér</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="retrospective amelioration_continue obstacles">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-hot-air-balloon.html">Hot Air Balloon (Rétrospective)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Métaphore de la montgolfière : les vents favorables (ce qui nous aide), les sacs de sable (ce qui nous freine), et la destination (objectif).</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">amelioration continue</span><span class="wi-intent">obstacles</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="discovery ideation innovation creativity">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./how-might-we.html">How Might We (HMW) – Comment Pourrions-Nous</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Reformuler les problèmes et opportunités en questions &quot;Comment pourrions-nous…&quot; pour générer des idées de solutions.</p>
+      <div class="wi-intents"><span class="wi-intent">discovery</span><span class="wi-intent">ideation</span><span class="wi-intent">innovation</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="hypotheses lean-startup experimentation produit">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./hypothesis-driven-development.html">Hypothesis-Driven Development</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Reformuler des user stories en hypothèses testables : &quot;Nous croyons que… Nous saurons que c&#039;est vrai si…&quot;. Build-Measure-Learn.</p>
+      <div class="wi-intents"><span class="wi-intent">hypotheses</span><span class="wi-intent">lean-startup</span><span class="wi-intent">experimentation</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="hypotheses produit strategie valeur">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./impact-mapping.html">Impact Mapping</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Relier un objectif business à des acteurs, des impacts attendus et des livrables (hypothèses testables).</p>
+      <div class="wi-intents"><span class="wi-intent">hypotheses</span><span class="wi-intent">produit</span><span class="wi-intent">strategie</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="amelioration_continue lean coaching scientific-thinking">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./improvement-kata.html">Improvement Kata (Toyota)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 2–8</span>
+        </div>
+      </div>
+      <p class="wi-desc">Cadre Toyota en 4 étapes : Direction → Situation actuelle → Prochain obstacle → Expérience. Pensée scientifique appliquée.</p>
+      <div class="wi-intents"><span class="wi-intent">amelioration continue</span><span class="wi-intent">lean</span><span class="wi-intent">coaching</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="systemic coaching analyse transformation">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./system-thinking-intro.html">Introduction à la Pensée Systémique</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 4–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Découvrir les boucles de rétroaction, les archétypes systémiques et les points de levier pour agir sur des problèmes complexes.</p>
+      <div class="wi-intents"><span class="wi-intent">systemic</span><span class="wi-intent">coaching</span><span class="wi-intent">analyse</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_jeopardy.html">Jeopardy</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">À l’origine, Jeopardy est un jeu télévisé américain disposant d’un système de questions/réponses inversées. À partir de réponses également appelées des indices, les candidats doivent trouver la question correspondante. P</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="discovery produit valeur hypotheses">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./jobs-to-be-done.html">Jobs To Be Done (JTBD) Workshop</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Identifier les &quot;jobs&quot; que les utilisateurs cherchent à accomplir avec le produit (au-delà des features). Cadre de Clayton Christensen.</p>
+      <div class="wi-intents"><span class="wi-intent">discovery</span><span class="wi-intent">produit</span><span class="wi-intent">valeur</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_kaizen-game.html">Kaizen Game</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le jeu doit démontrer les concepts suivants : • Si on ne fait rien pour s’améliorer, on ne</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="retrospective amelioration_continue">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-kalm.html">KALM – Keep, Add, Less, More</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 3–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Variante du Start/Stop/Continue avec gradation : garder, ajouter, faire moins, faire plus.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="serious_game" data-intent="amelioration_continue coaching kanban">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./kanban-bootstrap.html">Kanban Bootstrap</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Jeu de coaching Kanban pour aider une équipe à trouver ses prochaines pistes d’amélioration du flux en autonomie.</p>
+      <div class="wi-intents"><span class="wi-intent">amelioration continue</span><span class="wi-intent">coaching</span><span class="wi-intent">kanban</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="serious_game" data-intent="flow goulots kanban wip">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./kanbanzine.html">Kanbanzine</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 6–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Simulation Kanban (création d’un magazine) pour comprendre WIP limits, goulots, flux tiré et amélioration continue.</p>
+      <div class="wi-intents"><span class="wi-intent">flow</span><span class="wi-intent">goulots</span><span class="wi-intent">kanban</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="retrospective reconnaissance bien-etre motivation">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-kudo-wall.html">Kudo Wall / Mur de Reconnaissance</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 20 min</span>
+          <span class="wi-badge-meta">👥 3–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Chaque membre exprime sa gratitude envers ses collègues via des cartes Kudo. Crée de la reconnaissance et renforce les liens.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">reconnaissance</span><span class="wi-intent">bien-etre</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_lavocat-de-lange.html">L’Avocat De L’Ange</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Si l’équipe à un choix difficile à faire… Diviser l’équipe en 2 groupes : 1. Chaque groupe doit démontrer en quoi l’option qu’il préfère le moins est la meilleure 2. Pitcher son argumentaire 3. Reconsidérer en équipe le</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_la-crevasse.html">La Crevasse</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 20 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Répartissez-vous en binôme • 1ère itération : avancez le long de la crevasse en ayant vos mains en contact sans avoir les doigts lies…. et sans tomber dans la crevasse</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="clarification roles_responsibilities prise_de_conscience">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./matrice-des-attendus.html">La matrice des attendus</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Clarifier les rôles, attentes et zones grises entre acteurs pour réduire les tensions et les malentendus.</p>
+      <div class="wi-intents"><span class="wi-intent">clarification</span><span class="wi-intent">roles responsibilities</span><span class="wi-intent">prise de conscience</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_la-prairie-agile.html">La Prairie Agile</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 10 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Deux équipes, deux dessins à produire, deux instructions différentes pour le même objectif. Le jeu se déroule en 3 étapes distinctes : le dessin de l’équipe 1, le dessin de l’équipe 2, et le debrief. Avant de démarrer le</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_le-jeu-de-la-constellation.html">Le Jeu De La Constellation</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 5 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Vous allez former un cercle autour de nous. Pour chaque question posée, plus vous vous sentez proches de la réponse, plus vous vous rapprocherez du centre du cercle</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_le-labyrinthe-agile.html">Le Labyrinthe Agile</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 40 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le labyrinthe sera créé et représenté par une grille, faite en scotch de peintre, au sol. Le chemin de sortie est représenté par une série de carrés connectés allant d’une extrémité à l’autre de la grille. Lorsqu’un memb</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_le-meilleur-par-le-pire.html">Le Meilleur Par Le Pire</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Si l’équipe ou une personne à un problème à résoudre : 1. Elle l’exprime clairement 2. Les participants font la liste des pires idées possibles (pour échouer, empirer encore plus le problème, …) 3. En groupe les particip</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_le-mur-dhumeur.html">Le Mur D’Humeur</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 10 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le mur d&#039;humeur est à disposition des participants tout au long d&#039;un séminaire. Si vous souhaitez observer l&#039;évolution de l&#039;humeur en cours de séminaire, vous pouvez distribuer des pastilles d&#039;une couleur en début de jou</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_le-musee-agile.html">Le Musée Agile</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 10 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">4 participants, chacun représente les phases d’un projet classique (c’est à dire à l’ancienne…) : disons par exemple : définition, spécification, réalisation, recette. Une personne chronomètre : le temps de la première p</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_le-nud-humain.html">Le Nœud Humain</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 10 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Distinguez deux groupes (6 personnes au minimum par groupe, nombre pair de participants dans chaque groupe) et un « chef ». Appelez-le comme vous voulez : Manager, chef de projet, chef d’équipe… Faîtes sortir le Chef pen</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_le-nombre-secret.html">Le Nombre Secret</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 5 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Chaque participant écrit un nombre sur un post- it. Les post-it sont pliés et rangés (dans la poche de son rédacteur par exemple)… Il est SECRET. Les participants ont 4 minutes pour se classer par ordre croissant SANS PA</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_le-pas-japonais.html">Le Pas Japonais</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 50 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Un nombre équivalent de personnes de part et d’autres d’une case vide. Objectif : que les personnes de gauche passent à droite et celle de droite à gauche 2 règles : 1. Je peux avancer d’une case si elle est vide 2. Je p</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_le-prenom-agile.html">Le Prénom Agile</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 30 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le jeu de la multitâche se déroule en 2 itérations (plus bien entendu le débrief) : • Itération 1 : Écrire 5 prénoms, tous en même temps et mesurer le temps pour écrire un prénom et au total. • Itération 2 : Écrire 5 pré</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_le-stratege-chinois.html">Le Stratège Chinois</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Si l’équipe ou une personne à un problème à résoudre : 1. Elle l’exprime clairement 2. Chaque participant tire au hasard un des 36 stratagème chinois 3. Chaque participant formule une question inspirée par le stratagème</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="retrospective facilitation democratie">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-lean-coffee.html">Lean Coffee (Rétrospective)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Format de rétrospective sans agenda prédéfini : les sujets sont proposés par les participants, votés, puis timeboxés.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">facilitation</span><span class="wi-intent">democratie</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="mvp alignement vision discovery">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./lean-inception.html">Lean Inception</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 40h</span>
+          <span class="wi-badge-meta">👥 6–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Format de Paulo Caroli : 5 jours d&#039;ateliers intensifs pour aligner une équipe sur la vision, les personas, la journée, les features et le MVP.</p>
+      <div class="wi-intents"><span class="wi-intent">mvp</span><span class="wi-intent">alignement</span><span class="wi-intent">vision</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="discovery ux hypotheses produit">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./lean-ux-canvas.html">Lean UX Canvas</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 4–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Canvas de Jeff Gothelf pour formuler les hypothèses business, utilisateurs, fonctionnalités et résultats attendus d&#039;un produit.</p>
+      <div class="wi-intents"><span class="wi-intent">discovery</span><span class="wi-intent">ux</span><span class="wi-intent">hypotheses</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_lego4devops.html">Lego4Devops</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 50 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Lego4DevOps un est atelier de sensibilisation au DevOps. Il met en évidence de manière ludique les enjeux de cette approche. Il s&#039;adresse à un public très large et ne nécessite aucunes connaissances techniques. Comprendr</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_lego4scrum.html">Lego4Scrum</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Quand utiliser cet atelier ? • En découverte : l’idée est de supprimer tous les termes agiles de l’atelier, cela provoque le vécu, et vous pouvez y faire référence lors d’une formation par exemple, cela crée le “Tilt”. C</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_les-6-chapeaux-de-la-reflexion.html">Les 6 Chapeaux De La Réflexion</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 30 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">C’est au milieu des années 80 que de Bono a développé « les six chapeaux » suite à constat plutôt simple : nous tentons toujours d’en faire trop à la fois, et lorsque nous réfléchissons, nous avons tendance à laisser ven</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_les-chaises-agile.html">Les Chaises Agile</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 10 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Former 3 ou 4 groupes. Le Jeu se déroule</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_les-chaises-non-musicales.html">Les Chaises Non Musicales</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 4 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">On dispose dans un espace vide un nombre de chaises correspondant au nombre de participants + une chaise. Chaque participant s’assoit sur une chaise, il en reste donc une de vide. L’objectif de l’équipe est d’empêcher l’</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_les-derdians.html">Les Derdians</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le groupe est scindé en deux : d&#039;un côté les Derdians et de l&#039;autre les ingénieurs. Les Derdians habitent Derdia, pays très vallonné n&#039;ayant aucun pont. Aucun Derdian ne sait construire un pont. Actuellement, certains me</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_les-personas.html">Les Personas</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 6 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">L’animateur propose aux participants d’identifier quelques personas. Chaque groupe va travailler sur un persona puis restituer sa production, en se mettant au mieux à la place de ses usagers/clients. Le groupe va cherche</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_lost-in-transformation.html">Lost In Transformation</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          
+          
+        </div>
+      </div>
+      <p class="wi-desc">Réfléchissons sur le sens et les moyens d’une transformation sur 3 thèmes : • Pourquoi : donner du sens à une transformation, Comment : construire une transformation, • Quoi : identifier des actions pour ne plus se perdr</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="retrospective emotions engagement">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-mad-sad-glad.html">Mad / Sad / Glad</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          <span class="wi-badge-meta">👥 3–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Rétrospective axée sur les émotions : ce qui a mis en colère, attristé ou réjoui l&#039;équipe pendant le sprint.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">emotions</span><span class="wi-intent">engagement</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_marshmallow-challenge.html">Marshmallow Challenge</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le Marshmallow challenge est une métaphore pour les hypothèses cachées d’un projet: l’hypothèse dans le marshmallow challenge est que les marshmallows sont légers et pelucheux et facilement soutenus par les spaghettis. L</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="priorisation backlog amelioration_continue">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./impact-effort-matrix.html">Matrice Impact / Effort</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          <span class="wi-badge-meta">👥 3–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Placer chaque item sur une matrice 2×2 selon son impact attendu et l&#039;effort nécessaire. Focus sur les Quick Wins.</p>
+      <div class="wi-intents"><span class="wi-intent">priorisation</span><span class="wi-intent">backlog</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_matrice-now-how-wow.html">Matrice Now How Wow</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 30 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">L’axe des abscisses représente l’originalité d’une idée. Celui des ordonnées sa complexité de mise en œuvre. • Now (bleu) – Idées faciles normales et faciles à déployer. Il s’agit en général d’idées connues, déjà éprouvé</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_merge.html">Merge !</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 4 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">« MERGE ! » est un atelier de type chauffe méninges pour démarrer vos sessions de créativité. Formez deux piles de cartes de quantité égales. L’animateur pioche deux cartes en même temps et demande aux participants d’ima</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="collaboration qualite partage_connaissance technique">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./mob-programming-intro.html">Mob Programming (Introduction)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 3–8</span>
+        </div>
+      </div>
+      <p class="wi-desc">Toute l&#039;équipe travaille sur le même code, sur le même écran, en rotation : Driver + Navigators. Partage de connaissance maximum.</p>
+      <div class="wi-intents"><span class="wi-intent">collaboration</span><span class="wi-intent">qualite</span><span class="wi-intent">partage connaissance</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="priorisation backlog satisfaction_client produit">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./kano-model.html">Modèle de Kano</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Classer les features en 5 catégories (Must-Be, Performance, Attractive, Indifferent, Reverse) selon leur impact sur la satisfaction.</p>
+      <div class="wi-intents"><span class="wi-intent">priorisation</span><span class="wi-intent">backlog</span><span class="wi-intent">satisfaction client</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="priorisation backlog mvp alignement">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./moscow-prioritization.html">MoSCoW Prioritization</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Classer les items en Must Have, Should Have, Could Have, Won&#039;t Have pour cadrer un scope et aligner les stakeholders.</p>
+      <div class="wi-intents"><span class="wi-intent">priorisation</span><span class="wi-intent">backlog</span><span class="wi-intent">mvp</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="serious_game" data-intent="engagement motivation prise_de_conscience">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./moving-motivators.html">Moving Motivators</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Explorer la motivation intrinsèque (Management 3.0) et identifier des actions concrètes pour la soutenir.</p>
+      <div class="wi-intents"><span class="wi-intent">engagement</span><span class="wi-intent">motivation</span><span class="wi-intent">prise de conscience</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="bien-etre engagement mesure">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-energie.html">Niko-Niko / Baromètre d&#039;Énergie</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 5 min</span>
+          <span class="wi-badge-meta">👥 3–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Mesurer l&#039;humeur quotidienne ou hebdomadaire de chaque membre par un simple emoji ou couleur sur un calendrier.</p>
+      <div class="wi-intents"><span class="wi-intent">bien-etre</span><span class="wi-intent">engagement</span><span class="wi-intent">mesure</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="management_visuel planification alignement flux">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./obeya-setup.html">Obeya Room Setup</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 3h</span>
+          <span class="wi-badge-meta">👥 5–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Concevoir et alimenter une &quot;grande salle&quot; (physique ou virtuelle) avec tous les indicateurs de performance et d&#039;avancement d&#039;un programme.</p>
+      <div class="wi-intents"><span class="wi-intent">management visuel</span><span class="wi-intent">planification</span><span class="wi-intent">alignement</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="strategie alignement objectifs vision">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./okr-workshop.html">OKR Workshop</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 4–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Co-construire des Objectives &amp; Key Results : un objectif inspirant et 3–5 résultats clés mesurables. Format trimestriel.</p>
+      <div class="wi-intents"><span class="wi-intent">strategie</span><span class="wi-intent">alignement</span><span class="wi-intent">objectifs</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="ideation collaboration auto-organisation intelligence_collective">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./open-space.html">Open Space Technology (OST)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 4h</span>
+          <span class="wi-badge-meta">👥 20–500</span>
+        </div>
+      </div>
+      <p class="wi-desc">Format de conférence auto-organisée : les participants créent et gèrent leur propre agenda. Loi des deux pieds.</p>
+      <div class="wi-intents"><span class="wi-intent">ideation</span><span class="wi-intent">collaboration</span><span class="wi-intent">auto-organisation</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="facilitation reflexion apprentissage debriefing">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./orid-facilitation.html">ORID (Facilitation Structurée)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 30 min</span>
+          <span class="wi-badge-meta">👥 3–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Structure de debriefing en 4 niveaux : Objectif (faits), Réflexif (émotions), Interprétatif (sens), Décisionnel (actions).</p>
+      <div class="wi-intents"><span class="wi-intent">facilitation</span><span class="wi-intent">reflexion</span><span class="wi-intent">apprentissage</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_perdus-dans-le-desert.html">Perdus Dans Le Désert</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 40 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Ce jeu peut permettre de mettre en évidence qu’il faut prendre le temps de partager une vision en début de projet. Une fois que tout le monde (développeur, product owner, scrum master, clients, sponsor, …) partage la mêm</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="planification alignement safe strategie">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./pi-planning-intro.html">PI Planning (Introduction SAFe)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 8h</span>
+          <span class="wi-badge-meta">👥 20–150</span>
+        </div>
+      </div>
+      <p class="wi-desc">Introduction au Programme Increment Planning : synchroniser plusieurs équipes agile sur un objectif commun sur 8–12 semaines.</p>
+      <div class="wi-intents"><span class="wi-intent">planification</span><span class="wi-intent">alignement</span><span class="wi-intent">safe</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_picture-novel.html">Picture Novel</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 50 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">En petits groupes, après avoir brainstormé autour de leur idée, les participants en réalisent un storyboard et la mettent en scène via le roman- photo. Ils racontent « une histoire » avec des photos prises directement de</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_pitch-lean-sauvez-notre-conf-call.html">Pitch Lean / Sauvez Notre Conf Call</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 40 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Par équipe de 5, il faut créer et concevoir un produit innovant permettant de répondre aux différents « soucis » que nous rencontrons lors d ’une conf call.</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="serious_game" data-intent="flow goulots kanban wip">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./pizzas-kanban-game.html">Pizzas Kanban Game</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 6–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Simulation Kanban avec une métaphore universelle (pizza) : WIP limit, goulot d’étranglement, flux poussé vs tiré.</p>
+      <div class="wi-intents"><span class="wi-intent">flow</span><span class="wi-intent">goulots</span><span class="wi-intent">kanban</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="estimation backlog alignement collaboration">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./planning-poker.html">Planning Poker</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 3–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Estimer collectivement les user stories via des cartes Fibonacci ou T-shirt. Révèle les incompréhensions par le débat.</p>
+      <div class="wi-intents"><span class="wi-intent">estimation</span><span class="wi-intent">backlog</span><span class="wi-intent">alignement</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="risques planification retrospective hypotheses">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./pre-mortem.html">Pre-Mortem (Anticipation d&#039;Échec)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Imaginer que le projet a échoué dans 6 mois et remonter les causes. Technique de Gary Klein pour anticiper les risques.</p>
+      <div class="wi-intents"><span class="wi-intent">risques</span><span class="wi-intent">planification</span><span class="wi-intent">retrospective</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="retrospective securite_psychologique ouverture">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-prime-directive.html">Prime Directive – Norm Kerth</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 10 min</span>
+          <span class="wi-badge-meta">👥 3–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Lire et s&#039;accorder collectivement sur la Prime Directive avant toute rétrospective : chacun a fait de son mieux.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">securite psychologique</span><span class="wi-intent">ouverture</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_product-box.html">Product Box</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">L’idée est de choisir un objet, une notion, un artefact, un rôle, une société,… Un fois le sujet choisi, il faut chercher à le représenter comme une boite que l’on trouve dans un magasin. Sur la face principale, on mettr</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="vision produit strategie alignement">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./product-vision-board.html">Product Vision Board</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Canvas de Roman Pichler : vision, groupe cible, besoins, features clés et objectifs business sur une seule page.</p>
+      <div class="wi-intents"><span class="wi-intent">vision</span><span class="wi-intent">produit</span><span class="wi-intent">strategie</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="discovery ux empathie alignement">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./proto-persona.html">Proto-Persona</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Créer rapidement des personas utilisateurs à partir de la connaissance interne de l&#039;équipe, sans recherche approfondie.</p>
+      <div class="wi-intents"><span class="wi-intent">discovery</span><span class="wi-intent">ux</span><span class="wi-intent">empathie</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="planification release strategie alignement">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./release-planning-canvas.html">Release Planning Canvas</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 5–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Planifier une release en alignant objectifs, scope, risques, dépendances et jalons sur un canvas commun.</p>
+      <div class="wi-intents"><span class="wi-intent">planification</span><span class="wi-intent">release</span><span class="wi-intent">strategie</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="priorisation backlog produit">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./rice-scoring.html">RICE Scoring</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 3–8</span>
+        </div>
+      </div>
+      <p class="wi-desc">Prioriser des features avec une formule : Reach × Impact × Confidence / Effort. Score objectif et comparable.</p>
+      <div class="wi-intents"><span class="wi-intent">priorisation</span><span class="wi-intent">backlog</span><span class="wi-intent">produit</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="risques planification amelioration_continue">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./risk-storming.html">Risk Storming</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Identifier et visualiser les risques d&#039;une architecture ou d&#039;un plan sur un diagramme partagé, puis les prioriser.</p>
+      <div class="wi-intents"><span class="wi-intent">risques</span><span class="wi-intent">planification</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="retrospective feedback apprentissage">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-rose-bud-thorn.html">Rose / Bud / Thorn</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 30 min</span>
+          <span class="wi-badge-meta">👥 3–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">La rose (ce qui s&#039;est bien passé), le bourgeon (opportunité à cultiver), l&#039;épine (ce qui a posé problème). Court et visuel.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">feedback</span><span class="wi-intent">apprentissage</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="retrospective vision obstacles risques">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-sailboat.html">Sailboat / Bateau Agile</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h15</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Métaphore du voilier : le vent (ce qui nous pousse), les ancres (ce qui freine), le récif (risques), l&#039;île (objectif).</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">vision</span><span class="wi-intent">obstacles</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="evaluation scrum amelioration_continue coaching">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./scrum-health-check.html">Scrum Health Check</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Évaluer la santé des pratiques Scrum de l&#039;équipe : cérémonies, artefacts, rôles, valeurs. Identifier les dérives.</p>
+      <div class="wi-intents"><span class="wi-intent">evaluation</span><span class="wi-intent">scrum</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_scrum-manger-retro.html">Scrum Manger Rétro</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 40 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le facilitateur (le scrum master sur ce premier tour) va piocher et lire une carte question à voix haute. Il s’agit d’une phrase à trou. Les cartes « question » et cartes « réponse » sont généralement neutres. C’est l’as</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_secret-story.html">Secret Story</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 15 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Les participants ont tous envoyé leur secret, connu de personne d’autre, en amont. Puis l’animateur a affiché au mur tous les secrets sur des feuilles A4 (une feuille par secret). Les participants vont proposer à tour de</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="ressource" data-intent="catalogue serious_game formation">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">📖</span>
+          <a class="wi-link" href="./recueil-serious-games-coach-agile.html">Serious Games : le recueil (Coach Agile)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          
+          
+        </div>
+      </div>
+      <p class="wi-desc">Recueil de serious games pour animer des formations, séminaires et rétros (inspiration + fiches).</p>
+      <div class="wi-intents"><span class="wi-intent">catalogue</span><span class="wi-intent">serious game</span><span class="wi-intent">formation</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_sos-titanic-en-detresse.html">Sos Titanic En Détresse</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 15 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Le Titanic a coule, Ouf ! Vous avez réussi a embarquer sur un canot de sauvetage, mais ce canot est a l’envers et les vivres sont immergés côte oppose. Votre mission : le retourner pour survivre !</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_speed-boat.html">Speed Boat</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 40 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">L’intérêt du Speed Boat est que le jeu peut s’avérer très utile dans pas mal de contexte, notre bateau représentant selon les cas le projet de développement, notre produit, soumis aux critiques et commentaires de ses uti</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="serious_game" data-intent="backlog batch_size decoupage flow">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./split-poker.html">Split Poker</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Exercice participatif pour apprendre à découper des user stories trop grosses en items livrables.</p>
+      <div class="wi-intents"><span class="wi-intent">backlog</span><span class="wi-intent">batch size</span><span class="wi-intent">decoupage</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="planification alignement sprint objectifs">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./sprint-goal-canvas.html">Sprint Goal Canvas</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 30 min</span>
+          <span class="wi-badge-meta">👥 3–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Co-construire un Sprint Goal clair, mesurable et motivant en Sprint Planning via un canvas structuré.</p>
+      <div class="wi-intents"><span class="wi-intent">planification</span><span class="wi-intent">alignement</span><span class="wi-intent">sprint</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="sprint feedback stakeholders valeur">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./sprint-review-canvas.html">Sprint Review Canvas</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Structurer la Sprint Review pour qu&#039;elle soit orientée valeur et feedback, pas simple démonstration technique.</p>
+      <div class="wi-intents"><span class="wi-intent">sprint</span><span class="wi-intent">feedback</span><span class="wi-intent">stakeholders</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="evaluation equipe amelioration_continue bien-etre">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./team-health-check-spotify.html">Squad Health Check (Spotify)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Évaluer collectivement l&#039;état de l&#039;équipe sur 11 dimensions (livraison, fun, valeur, apprentissage...) via des cartes Awesome/OK/Sucks.</p>
+      <div class="wi-intents"><span class="wi-intent">evaluation</span><span class="wi-intent">equipe</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_stack-race.html">Stack Race</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 3 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">L’idée globale de chaque étape est de créer des piles de cubes. Il faut donc empiler les cubes les uns sur les autres. Chaque pile de cubes ne doit pas être contiguë à une autre. Il est beaucoup plus facile d’ériger de h</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="retrospective amelioration_continue">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-starfish.html">Starfish Retrospective</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 3–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">5 branches : Stop / Less / Keep / More / Start. Format en étoile de mer pour graduer les changements.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="retrospective amelioration_continue feedback">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-start-stop-continue.html">Start / Stop / Continue</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          <span class="wi-badge-meta">👥 3–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Identifier ce que l&#039;équipe doit commencer à faire, arrêter de faire, et continuer. Format direct et actionnable.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">amelioration continue</span><span class="wi-intent">feedback</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="mvp priorisation produit vision">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./story-mapping.html">Story Mapping</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 4–20</span>
+        </div>
+      </div>
+      <p class="wi-desc">Construire une vision partagée du parcours utilisateur et prioriser un MVP de manière concrète.</p>
+      <div class="wi-intents"><span class="wi-intent">mvp</span><span class="wi-intent">priorisation</span><span class="wi-intent">produit</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="backlog decoupage flow estimation">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./story-slicing.html">Story Slicing – Découpage de User Stories</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 3–8</span>
+        </div>
+      </div>
+      <p class="wi-desc">Techniques pour découper des user stories trop grosses en tranches verticales livrables (SPIDR, INVEST, Workflow...).</p>
+      <div class="wi-intents"><span class="wi-intent">backlog</span><span class="wi-intent">decoupage</span><span class="wi-intent">flow</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="estimation backlog epics">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./t-shirt-sizing.html">T-Shirt Sizing</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          <span class="wi-badge-meta">👥 3–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Estimer des epics ou fonctionnalités en tailles XS/S/M/L/XL. Rapide et adapté aux estimations grossières.</p>
+      <div class="wi-intents"><span class="wi-intent">estimation</span><span class="wi-intent">backlog</span><span class="wi-intent">epics</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="equipe alignement valeurs roles">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./team-canvas.html">Team Canvas</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h30</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Canvas visuel pour aligner une équipe sur ses objectifs, valeurs, rôles, forces et règles de collaboration.</p>
+      <div class="wi-intents"><span class="wi-intent">equipe</span><span class="wi-intent">alignement</span><span class="wi-intent">valeurs</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="equipe alignement valeurs collaboration">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./team-charter.html">Team Charter</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Co-créer la charte d&#039;équipe : mission, valeurs, façons de travailler, règles de collaboration et engagements mutuels.</p>
+      <div class="wi-intents"><span class="wi-intent">equipe</span><span class="wi-intent">alignement</span><span class="wi-intent">valeurs</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="serious_game" data-intent="estimation backlog collaboration">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./team-estimation-game.html">Team Estimation Game</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 3–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Jeu d&#039;estimation collaboratif : les stories sont triées par taille relative sans discussion, puis calibrées en points.</p>
+      <div class="wi-intents"><span class="wi-intent">estimation</span><span class="wi-intent">backlog</span><span class="wi-intent">collaboration</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="retrospective evaluation amelioration_continue">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-team-radar.html">Team Radar / Toile d&#039;Araignée</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Évaluer collectivement l&#039;équipe sur 6–8 dimensions (collaboration, qualité, livraison...) via une toile d&#039;araignée.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">evaluation</span><span class="wi-intent">amelioration continue</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_the-daily-scrum.html">The Daily Scrum</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 3 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">« The daily Scrum » est un atelier destiné à expérimenter/analyser le déroulement d’un… Daily Scrum ou Stand-Up ☺ Nous nous situons au milieu du premier sprint du projet. Le support présente : • La situation actuelle (ét</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_the-frog-factory.html">The Frog Factory</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">The Frog Factory est une simulation de kanban. Ce jeu utilise le pliage d’une grenouille en origami pour enseigner les bases de Kanban. The Frog Factory se déroule en 5 itérations de six minutes chacune. Quatre participa</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_the-helium-stick.html">The Helium Stick</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 25 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Faites des équipes et répartissez-vous face à face Soutenez le « bâton », bras tendus. Faîtes descendre le bâton tous ensemble pour le poser au sol.</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="serious_game" data-intent="kanban flow cadence wip">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./kanban-frog-factory.html">The Kanban Frog Factory</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 4–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Simulation Kanban avec origami : itérations courtes, flux, limites, et amélioration progressive du système.</p>
+      <div class="wi-intents"><span class="wi-intent">kanban</span><span class="wi-intent">flow</span><span class="wi-intent">cadence</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_the-mood-lane.html">The Mood Lane</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Cette rétrospective se passe en deux temps : Dans la partie haute de la Timeline, demandez à chaque participant d’écrire sur post-it les évènements majeurs qui se sont passés durant la période de temps indiquée au tablea</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_the-ultra-speed-ball.html">The Ultra Speed Ball</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 15 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Faire transiter une balle dans un système le plus rapidement possible. Le système c’est votre équipe. Il y a 5 itérations…et bien sûr, il y a des contraintes ☺. A la fin de chaque tentative on s’octroie un petit moment (</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="backlog refinement alignement qualite">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./three-amigos.html">Three Amigos (Refinement)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 30 min</span>
+          <span class="wi-badge-meta">👥 3–6</span>
+        </div>
+      </div>
+      <p class="wi-desc">Session entre PO, Dev et QA pour clarifier une story : la définition, les règles de gestion et les critères d&#039;acceptation.</p>
+      <div class="wi-intents"><span class="wi-intent">backlog</span><span class="wi-intent">refinement</span><span class="wi-intent">alignement</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="retrospective historique emotions apprentissage">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./retro-timeline.html">Timeline Rétrospective</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 1h15</span>
+          <span class="wi-badge-meta">👥 4–15</span>
+        </div>
+      </div>
+      <p class="wi-desc">Reconstituer la ligne du temps du sprint ou de la période avec les événements clés et les humeurs associées.</p>
+      <div class="wi-intents"><span class="wi-intent">retrospective</span><span class="wi-intent">historique</span><span class="wi-intent">emotions</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_turn-the-tables.html">Turn The Tables</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 30 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Faites assoir tout le monde et distribuez deux post-it verts et deux post-it roses par personne : • Les post-it verts représentent les choses positives • Les post-it roses représentent les choses améliorables Attention à</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_tweetospective.html">Tweetospective</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 11 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Expliquez le principe de Twitter à l’assemblée. Ils vont devoir Tweeter sur le sprint, les #, @ et emoticon sont vivement encouragés. Une fois les Tweets écrits, chaque participant vient les coller sur le flux d’actualit</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="discovery ux empathie produit">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./user-journey-mapping.html">User Journey Mapping</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Cartographier le parcours complet d&#039;un utilisateur avec ses actions, émotions, points de friction et opportunités à chaque étape.</p>
+      <div class="wi-intents"><span class="wi-intent">discovery</span><span class="wi-intent">ux</span><span class="wi-intent">empathie</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="flux lean gaspillages amelioration_continue">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./value-stream-analysis.html">Value Stream Analysis Workshop</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 4–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Analyser un value stream existant pour identifier les gaspillages (muda), calculer le ratio valeur ajoutée vs temps total.</p>
+      <div class="wi-intents"><span class="wi-intent">flux</span><span class="wi-intent">lean</span><span class="wi-intent">gaspillages</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="flow goulots lead_time amelioration_continue">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./value-stream-mapping.html">Value Stream Mapping</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 3h</span>
+          <span class="wi-badge-meta">👥 6–18</span>
+        </div>
+      </div>
+      <p class="wi-desc">Cartographier un flux de bout en bout pour rendre visibles les attentes, goulots et gaspillages, puis prioriser des améliorations.</p>
+      <div class="wi-intents"><span class="wi-intent">flow</span><span class="wi-intent">goulots</span><span class="wi-intent">lead time</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_values-advocacy.html">Values Advocacy</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 45 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Il s’agit de faire 4 groupes. Deux groupes vont alternativement devoir défendre (et annoncer les limites) des deux parties de chaque Valeur du Manifeste Agile. Les deux autres groupes faisant office de jury. Par exemple,</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_walk-stop.html">Walk &amp; Stop</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 15 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Walk &amp; Stop se déroule en 3 tours pendant lesquels les participants vont devoir physiquement effectuer un mouvement selon ce que dira l’animateur : Tour 1 : Walk &amp; Stop… et l’inverse ;) Tour 2 : Name &amp; Clap…et l’inverse</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="avance" data-type="atelier" data-intent="architecture mvp delivery planification">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./walking-skeleton.html">Walking Skeleton Workshop</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,59,48,.12);color:rgba(200,40,30,.9);border:1px solid rgba(255,59,48,.3);">Avancé</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 4–10</span>
+        </div>
+      </div>
+      <p class="wi-desc">Définir le squelette minimal de l&#039;architecture qui peut être déployé et testé de bout en bout, avant d&#039;ajouter de la chair.</p>
+      <div class="wi-intents"><span class="wi-intent">architecture</span><span class="wi-intent">mvp</span><span class="wi-intent">delivery</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_whats-that-comic.html">What’S That Comic ?</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 25 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">Chaque participant se voit attribuer une « case » de bande dessinée. Les participants peuvent parler mais n’ont pas le droit, quelque soit le moyen, de montrer leur image, leur « case ». Il faut s’ordonner dans la suite</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="" data-type="serious_game" data-intent="">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎲</span>
+          <a class="wi-link" href="./sg_wildlife-sizing-poker.html">Wildlife Sizing Poker</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(100,100,100,.08);color:var(--muted);border:1px solid rgba(100,100,100,.2);">—</span>
+          <span class="wi-badge-meta">⏱ 30 min</span>
+          
+        </div>
+      </div>
+      <p class="wi-desc">L’animateur endosse le rôle du Product Owner. Son Backlog est priorisé et il souhaite l’estimer. L’animateur aide l’équipe à « étalonner» en positionnant un élément « Léger » à 2 points, « moyen » à 8 points et « lourd »</p>
+      <div class="wi-intents"></div>
+    </div>
+
+    <div class="card wi-card" data-diff="facile" data-type="atelier" data-intent="equipe collaboration communication regles">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./working-agreements.html">Working Agreements (Accords de Travail)</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+          <span class="wi-badge-meta">⏱ 1h</span>
+          <span class="wi-badge-meta">👥 3–12</span>
+        </div>
+      </div>
+      <p class="wi-desc">Définir collectivement les règles de travail de l&#039;équipe : disponibilités, modes de communication, définition de &quot;fini&quot;, etc.</p>
+      <div class="wi-intents"><span class="wi-intent">equipe</span><span class="wi-intent">collaboration</span><span class="wi-intent">communication</span></div>
+    </div>
+
+    <div class="card wi-card" data-diff="intermediaire" data-type="atelier" data-intent="ideation collaboration intelligence_collective strategique">
+      <div class="wi-card-top">
+        <div class="wi-card-title">
+          <span class="wi-emoji">🎯</span>
+          <a class="wi-link" href="./world-cafe.html">World Café</a>
+        </div>
+        <div class="wi-badges">
+          <span class="wi-badge-diff" style="background:rgba(255,159,10,.12);color:rgba(200,110,0,.9);border:1px solid rgba(255,159,10,.3);">Intermédiaire</span>
+          <span class="wi-badge-meta">⏱ 2h</span>
+          <span class="wi-badge-meta">👥 12–100</span>
+        </div>
+      </div>
+      <p class="wi-desc">Conversations en tables tournantes autour de questions stratégiques. Chaque table accumule les idées des vagues successives.</p>
+      <div class="wi-intents"><span class="wi-intent">ideation</span><span class="wi-intent">collaboration</span><span class="wi-intent">intelligence collective</span></div>
+    </div>
+  </div>
+</main>
+
+<script>
+(function() {
+  const grid    = document.getElementById("wi-grid");
+  const counter = document.getElementById("wi-count");
+  const search  = document.getElementById("wi-search");
+  let activeType = "";
+  let activeDiff = "";
+
+  function applyFilters() {
+    const q = search.value.toLowerCase().trim();
+    let visible = 0;
+    grid.querySelectorAll(".wi-card").forEach(card => {
+      const matchType = !activeType || card.dataset.type === activeType;
+      const matchDiff = !activeDiff || card.dataset.diff === activeDiff;
+      const matchQ    = !q || card.textContent.toLowerCase().includes(q);
+      const show      = matchType && matchDiff && matchQ;
+      card.classList.toggle("hidden", !show);
+      if (show) visible++;
+    });
+    counter.textContent = visible + " résultat" + (visible > 1 ? "s" : "");
+  }
+
+  document.querySelectorAll("[data-filter-type]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeType = btn.dataset.filterType;
+      document.querySelectorAll("[data-filter-type]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      applyFilters();
+    });
+  });
+
+  document.querySelectorAll("[data-filter-diff]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeDiff = btn.dataset.filterDiff;
+      document.querySelectorAll("[data-filter-diff]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      applyFilters();
+    });
+  });
+
+  search.addEventListener("input", applyFilters);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Definition of Done Workshop — Atelier Agile | Agile Signals</title>
+  <meta name="description" content="Co-construire la Définition de Fini (DoD) de l&#039;équipe : tous les critères à respecter pour qu&#039;un incrément soit vraiment &quot;done&quot;."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://coach-agile.com/agile-signals/ateliers/definition-of-done-workshop.html"/>
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="Definition of Done Workshop — Agile Signals"/>
+  <meta property="og:description" content="Co-construire la Définition de Fini (DoD) de l&#039;équipe : tous les critères à respecter pour qu&#039;un incrément soit vraiment &quot;done&quot;."/>
+  <meta property="og:type"        content="article"/>
+  <meta property="og:url"         content="https://coach-agile.com/agile-signals/ateliers/definition-of-done-workshop.html"/>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Definition of Done Workshop","description":"Co-construire la Définition de Fini (DoD) de l'équipe : tous les critères à respecter pour qu'un incrément soit vraiment \"done\".","url":"https://coach-agile.com/agile-signals/ateliers/definition-of-done-workshop.html","publisher":{"@type":"Organization","name":"Agile Signals","url":"https://coach-agile.com/agile-signals"}}</script>
+
+  <link rel="stylesheet" href="../style.css"/>
+  <style>
+    /* ── Layout page atelier ─────────────────────────────── */
+    .wp-wrap   { max-width: 820px; margin: 0 auto; padding: 16px 16px 40px; }
+    .wp-hero   { margin-bottom: 20px; }
+    .wp-kicker { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+    .wp-h1     { margin: 0 0 10px; font-size: clamp(22px, 4vw, 32px); line-height: 1.2; }
+    .wp-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+
+    .wp-badge-type  { background: rgba(88,86,214,.08); color: rgba(70,65,200,.9); border: 1px solid rgba(88,86,214,.2); padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .wp-badge-diff  { padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .wp-badge-meta  { background: rgba(100,100,100,.06); color: var(--muted); border: 1px solid rgba(100,100,100,.15); padding: 5px 10px; border-radius: 999px; font-size: 12px; }
+
+    .wp-grid { display: grid; gap: 14px; margin-top: 14px; }
+    @media (min-width: 600px) { .wp-grid { grid-template-columns: 1fr 1fr; } }
+
+    .wp-section { border-top: 1px dashed var(--line); padding-top: 16px; margin-top: 16px; }
+    .wp-section h2 { font-size: 14px; margin: 0 0 10px; }
+    .wp-section p  { margin: 0; line-height: 1.6; font-size: 14px; }
+
+    .wp-tip { display:flex; gap:8px; align-items:flex-start; background:rgba(88,86,214,.06); border:1px solid rgba(88,86,214,.18); border-radius:12px; padding:10px 12px; font-size:13px; line-height:1.5; }
+    .wp-tip-icon { font-size:15px; flex-shrink:0; margin-top:1px; }
+
+    .wp-pill-row { display:flex; flex-wrap:wrap; gap:6px; margin-top:4px; }
+    .wp-intent-pill { background:rgba(88,86,214,.08); color:rgba(70,65,200,.9); border:1px solid rgba(88,86,214,.18); padding:4px 9px; border-radius:999px; font-size:12px; }
+    .wp-tag { background:rgba(100,100,100,.06); color:var(--muted); border:1px solid rgba(100,100,100,.12); padding:4px 9px; border-radius:999px; font-size:12px; }
+    .wp-tags-row { display:flex; flex-wrap:wrap; gap:6px; margin-top:4px; }
+
+    .wp-link { display:inline-flex; align-items:center; gap:6px; color:rgba(88,86,214,.9); font-weight:700; font-size:14px; text-decoration:none; }
+    .wp-link:hover { text-decoration:underline; }
+
+    .muted-text { color: var(--muted); font-size:13px; margin:0; }
+    .back-link  { text-decoration:none; font-weight:700; color:var(--accent); font-size:14px; }
+    .back-link:hover { text-decoration:underline; }
+
+    .breadcrumb { font-size: 12px; color: var(--muted); margin-bottom: 18px; }
+    .breadcrumb a { color: var(--muted); text-decoration: none; }
+    .breadcrumb a:hover { color: var(--text); }
+    .breadcrumb span { margin: 0 5px; }
+
+    .cta-card { text-align: center; padding: 24px 20px; margin-top: 20px; }
+    .cta-card p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+    .cta-btn { display: inline-block; background: var(--accent); color: #fff; font-weight: 800; padding: 12px 22px; border-radius: 14px; text-decoration: none; font-size: 15px; }
+    .cta-btn:hover { filter: brightness(.93); }
+
+    .header .header-top { max-width: 820px; margin: 0 auto; }
+    .header-nav { display:flex; align-items:center; gap:14px; margin-left:auto; }
+  </style>
+</head>
+<body>
+
+<!-- ── Header ──────────────────────────────────────────────────────────────── -->
+<header class="header">
+  <div class="header-top">
+    <div class="brand">
+      <img class="logo" src="../logo.png" alt="Agile Signals"/>
+      <div>
+        <h1>Agile Signals</h1>
+        <p class="subtitle">Ateliers &amp; Serious Games</p>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <a class="back-link" href="../index.html">← Retour à l'app</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ── Main ────────────────────────────────────────────────────────────────── -->
+<main class="wp-wrap">
+
+  <!-- Breadcrumb -->
+  <nav class="breadcrumb" aria-label="Fil d'Ariane">
+    <a href="../index.html">Agile Signals</a><span>›</span>
+    <a href="./index.html">Ateliers</a><span>›</span>
+    Definition of Done Workshop
+  </nav>
+
+  <!-- Hero card -->
+  <div class="card wp-hero">
+    <div class="wp-kicker">🎯 Atelier</div>
+    <h2 class="wp-h1">Definition of Done Workshop</h2>
+
+    <div class="wp-badges">
+      <span class="wp-badge-type">Atelier</span>
+      <span class="wp-badge-diff" style="background:rgba(52,199,89,.12);color:rgba(30,160,50,.9);border:1px solid rgba(52,199,89,.3);">Facile</span>
+      <span class="wp-badge-meta">⏱ 1h</span>
+      <span class="wp-badge-meta">👥 3–12</span>
+    </div>
+
+    <!-- Description -->
+    <div class="wp-section">
+      <h2>🧭 Description</h2>
+      <p>Co-construire la Définition de Fini (DoD) de l&#039;équipe : tous les critères à respecter pour qu&#039;un incrément soit vraiment &quot;done&quot;.</p>
+    </div>
+
+    <!-- Quand l'utiliser -->
+    
+    <div class="wp-section">
+      <div class="wp-tip">
+        <span class="wp-tip-icon">💡</span>
+        <span><strong>Quand l'utiliser :</strong> Au démarrage d&#039;une équipe Scrum ou quand la qualité des livrables est inconsistante sprint après sprint.</span>
+      </div>
+    </div>
+
+    <!-- 2 colonnes : intents + tags -->
+    <div class="wp-grid">
+      <div class="wp-section">
+        <h2>🎯 Intentions</h2>
+        <div class="wp-pill-row"><span class="wp-intent-pill">qualite</span><span class="wp-intent-pill">alignement</span><span class="wp-intent-pill">scrum</span><span class="wp-intent-pill">standards</span></div>
+      </div>
+      <div class="wp-section">
+        <h2>🏷️ Tags</h2>
+        <div class="wp-tags-row"><span class="wp-tag">qualite</span><span class="wp-tag">dod</span><span class="wp-tag">scrum</span><span class="wp-tag">standards</span></div>
+      </div>
+    </div>
+
+    <!-- Lien source -->
+    
+    <div class="wp-section">
+      <h2>🔗 Ressource</h2>
+      <a class="wp-link" href="https://www.scrum.org/resources/blog/done-understanding-definition-done" target="_blank" rel="noopener">
+        Voir l'atelier complet ↗
+      </a>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="card cta-card">
+    <p>Découvre tous les ateliers et métriques agiles dans l'outil Agile Signals.</p>
+    <a class="cta-btn" href="../index.html">Ouvrir Agile Signals →</a>
+  </div>
+
+</main>
+</body>
+</html>

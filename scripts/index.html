@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Agile Signals — Diagnose team problems. Choose the right metrics. Act.</title>
+<meta content="Agile Signals helps Scrum Masters and Agile leaders diagnose team problems, choose the right metrics, and take action." name="description"/>
+<!-- Open Graph / Social -->
+<meta content="Agile Signals" property="og:title"/>
+<meta content="Diagnose team problems. Choose the right metrics. Act." property="og:description"/>
+<meta content="website" property="og:type"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- HEADER -->
+<header class="header">
+<div class="header-top">
+  <div class="brand">
+    <img class="logo" src="logo.png" alt="Agile Signals"/>
+    <div>
+      <h1>Agile Signals</h1>
+      <p class="subtitle">Diagnose team problems. Choose the right metrics. Act.</p>
+    </div>
+  </div>
+
+  <!-- Language switch -->
+  <div class="lang-switch" aria-label="Language">
+    <button data-lang="fr">FR</button>
+    <button data-lang="en">EN</button>
+  </div>
+</div>
+
+<section class="entry-points" aria-label="Point d’entrée">
+  <button class="entry-btn is-active" id="nav-signals" type="button">
+    <span class="entry-icon">🔍</span>
+    <span class="entry-title">Problèmes</span>
+    <span class="entry-subtitle">Je pars d’un signal observé dans mon équipe</span>
+  </button>
+  <button class="entry-btn" id="nav-guided" type="button">
+    <span class="entry-icon">🧭</span>
+    <span class="entry-title">Intentions</span>
+    <span class="entry-subtitle">Je sais ce que je veux améliorer</span>
+  </button>
+  <button class="entry-btn" id="nav-library" type="button">
+    <span class="entry-icon">📏</span>
+    <span class="entry-title">Métriques</span>
+    <span class="entry-subtitle">Explorer toutes les métriques disponibles</span>
+  </button>
+  <button class="entry-btn" id="nav-retro" type="button">
+    <span class="entry-icon">🔄</span>
+    <span class="entry-title">Rétros</span>
+    <span class="entry-subtitle">Planifie ta prochaine rétrospective</span>
+  </button>
+</section>
+</header>
+<!-- MAIN -->
+<main class="container">
+<!-- LIST VIEW -->
+<section class="view" id="list-view">
+<div class="library-toolbar">
+  <input autocomplete="off" id="search" placeholder="Search a team problem…" type="text"/>
+  <button class="link-btn" hidden="" id="clear-search" type="button">Clear</button>
+</div>
+<div class="filters">
+  <button class="chip is-active" data-filter="all"><span class="chip-label">All</span></button>
+  <button class="chip" data-filter="Delivery"><span class="chip-icon">🚀</span><span class="chip-label">Delivery</span></button>
+  <button class="chip" data-filter="Flow"><span class="chip-icon">🌊</span><span class="chip-label">Flow</span></button>
+  <button class="chip" data-filter="Qualité"><span class="chip-icon">🔬</span><span class="chip-label">Qualité</span></button>
+  <button class="chip" data-filter="Produit"><span class="chip-icon">📦</span><span class="chip-label">Produit</span></button>
+  <button class="chip" data-filter="Amélioration continue"><span class="chip-icon">🔄</span><span class="chip-label">Amélioration</span></button>
+  <button class="chip" data-filter="Collaboration"><span class="chip-icon">🤝</span><span class="chip-label">Collaboration</span></button>
+  <button class="chip" data-filter="Management"><span class="chip-icon">🎯</span><span class="chip-label">Management</span></button>
+  <button class="chip" data-filter="Organisation"><span class="chip-icon">🏗️</span><span class="chip-label">Organisation</span></button>
+</div>
+<div class="meta">
+<span id="count"></span>
+</div>
+<div class="grid" id="problem-list"></div>
+<footer class="footer">
+<span>
+          💡 Tip: add this page to your home screen for an app-like experience.
+        </span>
+</footer>
+</section>
+<!-- DETAIL VIEW -->
+<section class="view" hidden="" id="detail-view">
+<button class="back-btn" id="back" type="button">
+        ← Back
+      </button>
+<div class="card detail-card">
+<div class="detail-head">
+<h2 id="problem-title"></h2>
+<div class="badges">
+<span class="badge" id="category-badge"></span>
+<button class="fav-btn" id="fav-btn" title="Favorite" type="button">☆</button>
+</div>
+</div>
+<div class="section">
+<h3>📏 Metrics</h3>
+<ul class="bullets" id="metrics"></ul>
+<p class="hint">
+            💡 Tip: tap a metric to see its definition and impact.
+          </p>
+</div>
+<div class="section">
+<h3 id="label-hypothesis">🧠 Hypothesis</h3>
+<p class="paragraph" id="hypothesis"></p>
+</div>
+<div class="section">
+<h3 id="label-action">🛠️ Action</h3>
+<p class="paragraph strong" id="action"></p>
+</div>
+<div class="section">
+<h3>🧪 Actions à tester</h3>
+<ul class="actions-list" hidden="" id="actions-to-test"></ul>
+</div>
+<div class="section" hidden="" id="workshops-section">
+<h3>🎯 Ateliers recommandés</h3>
+<div id="workshops-list"></div>
+</div>
+<!-- Retro CTA -->
+<div class="section retro-cta-section">
+  <button class="retro-cta-btn" id="detail-retro-btn" type="button">
+    🔄 Préparer une rétro sur ce signal
+  </button>
+</div>
+</div>
+</section>
+
+<!-- LIBRARY VIEW -->
+<section class="view" hidden="" id="library-view">
+  <div class="meta">
+    <span id="library-count"></span>
+  </div>
+
+  <div class="library-toolbar">
+    <input autocomplete="off" id="metric-search" placeholder="Rechercher une métrique…" type="text"/>
+    <button class="link-btn" hidden="" id="clear-metric-search" type="button">Clear</button>
+  </div>
+
+  <div class="library-filters">
+    <select id="dimension-filter" aria-label="Dimension">
+      <option value="all">Toutes les dimensions</option>
+    </select>
+    <select id="category-filter" aria-label="Catégorie">
+      <option value="all">Toutes les catégories</option>
+    </select>
+    <label class="checkbox">
+      <input id="only-metric-favs" type="checkbox"/>
+      <span>Favoris</span>
+    </label>
+    <label class="checkbox">
+      <input id="only-in-plan" type="checkbox"/>
+      <span>Dans mon plan</span>
+    </label>
+  </div>
+
+  <div class="grid" id="metric-list"></div>
+
+  <div class="card plan-card">
+    <div class="plan-head">
+      <h3>📌 Mon plan de mesure</h3>
+      <button class="link-btn" id="plan-clear" type="button">Vider</button>
+    </div>
+    <div id="plan-list" class="plan-list"></div>
+  </div>
+</section>
+
+<!-- GUIDED VIEW (Intentions) -->
+<section class="view" hidden="" id="guided-view">
+  <div class="card" id="guided-step"></div>
+</section>
+
+<!-- RETRO VIEW -->
+<section class="view" hidden="" id="retro-view">
+
+  <!-- Form card -->
+  <div class="card retro-form-card">
+    <div class="modal-kicker">🔄 RÉTRO PLANNER</div>
+    <h2 class="retro-form-title">Planifie ta rétrospective</h2>
+
+    <label class="retro-field">
+      <span class="retro-label">Objectif — quel problème veux-tu adresser ?</span>
+      <textarea id="retro-objective" rows="3"
+        placeholder="Ex: Notre vélocité stagne depuis 3 sprints malgré les efforts. L'équipe semble démotivée…"></textarea>
+    </label>
+
+    <div class="retro-form-row">
+      <label class="retro-field retro-field--sm">
+        <span class="retro-label">Durée</span>
+        <select id="retro-duration">
+          <option value="45">45 min</option>
+          <option value="60">1 heure</option>
+          <option value="90" selected>1h30</option>
+          <option value="120">2 heures</option>
+        </select>
+      </label>
+      <label class="checkbox retro-remote-check">
+        <input id="retro-remote" type="checkbox"/>
+        <span>Remote / Distanciel</span>
+      </label>
+    </div>
+
+    <button class="modal-ok retro-generate-btn" id="retro-generate" type="button">
+      Générer le plan →
+    </button>
+  </div>
+
+  <!-- Plan output (filled dynamically) -->
+  <div id="retro-plan-output" hidden=""></div>
+
+  <!-- Métriques à suivre (pré-remplies depuis le signal) -->
+  <div class="card retro-metrics-card" id="retro-metrics-card" hidden="">
+    <div class="modal-kicker">📏 MÉTRIQUES À SUIVRE APRÈS LA RÉTRO</div>
+    <p class="small" style="margin:6px 0 10px; color:var(--muted)">
+      Issues du signal associé. Ajoute-les à ton plan de mesure pour tracker l'impact de la rétro.
+    </p>
+    <div id="retro-metrics-list"></div>
+    <button class="small-btn primary" id="retro-add-metrics-btn" type="button" style="margin-top:10px">
+      ➕ Ajouter au plan de mesure
+    </button>
+  </div>
+
+</section>
+</main>
+<!-- MODAL OVERLAY -->
+<div class="modal-overlay" hidden="" id="modal-overlay"></div>
+<!-- METRIC MODAL -->
+<div aria-labelledby="modal-title" aria-modal="true" class="modal" hidden="" id="metric-modal" role="dialog">
+  <div class="modal-header">
+    <div class="modal-header-left">
+      <div class="modal-kicker">📏 MÉTRIQUE</div>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <div class="modal-badges" id="modal-meta"></div>
+    </div>
+    <button aria-label="Close" class="modal-close" id="modal-close" type="button">✕</button>
+  </div>
+
+  <div class="modal-content">
+    <!-- Comprendre -->
+    <details class="modal-details" open="">
+      <summary class="modal-details__summary">🧭 Comprendre</summary>
+      <div class="modal-block">
+        <div class="modal-label" id="modal-label-definition">Définition</div>
+        <div class="modal-text" id="modal-definition"></div>
+      </div>
+      <div class="modal-block">
+        <div class="modal-label" id="modal-label-outcome">Résultat ciblé</div>
+        <div class="modal-text" id="modal-outcome"></div>
+      </div>
+      <div class="modal-block">
+        <div class="modal-label" id="modal-label-impact">Impact attendu</div>
+        <div class="modal-text" id="modal-impact"></div>
+      </div>
+    </details>
+
+    <!-- Note d'usage -->
+    <div class="modal-usage-tip" id="modal-usage-wrap" hidden="">
+      <span class="modal-usage-icon">💡</span>
+      <span id="modal-usage"></span>
+    </div>
+
+    <!-- Anti-patterns -->
+    <details class="modal-details" id="modal-antipatterns-wrap" hidden="">
+      <summary class="modal-details__summary">⚠️ Anti-patterns</summary>
+      <div class="modal-block" id="modal-antipatterns"></div>
+    </details>
+
+    <!-- Si ça ne bouge pas -->
+    <p class="modal-helper">🧠 Si ça ne bouge pas…</p>
+    <div class="modal-block">
+      <div class="modal-text" id="modal-if-not-moving"></div>
+    </div>
+  </div>
+
+  <div class="modal-actions">
+    <a class="modal-seo-btn" id="modal-seo-link" hidden="" target="_blank" rel="noopener">Fiche →</a>
+    <button class="modal-secondary" id="ask-ai" type="button">Ask AI</button>
+    <button class="modal-ok" id="modal-ok" type="button">OK</button>
+  </div>
+</div>
+<script src="retro-engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

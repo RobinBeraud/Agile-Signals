@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>[EBM] Dans les grandes organisations, — Métrique Agile | Agile Signals</title>
+  <meta name="description" content="particulièrement, les différentes parties d’une organisation"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://coach-agile.com/agile-signals/metrics/ebm_dans_les_grandes_organisations.html"/>
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="[EBM] Dans les grandes organisations, — Agile Signals"/>
+  <meta property="og:description" content="particulièrement, les différentes parties d’une organisation"/>
+  <meta property="og:type"        content="article"/>
+  <meta property="og:url"         content="https://coach-agile.com/agile-signals/metrics/ebm_dans_les_grandes_organisations.html"/>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"[EBM] Dans les grandes organisations,","description":"particulièrement, les différentes parties d’une organisation","url":"https://coach-agile.com/agile-signals/metrics/ebm_dans_les_grandes_organisations.html","publisher":{"@type":"Organization","name":"Agile Signals","url":"https://coach-agile.com/agile-signals"}}</script>
+
+  <link rel="stylesheet" href="../style.css"/>
+  <style>
+    /* ── Layout page métrique ─────────────────────────────── */
+    .mp-wrap   { max-width: 820px; margin: 0 auto; padding: 16px 16px 40px; }
+    .mp-hero   { margin-bottom: 20px; }
+    .mp-kicker { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+    .mp-h1     { margin: 0 0 10px; font-size: clamp(22px, 4vw, 32px); line-height: 1.2; }
+    .mp-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .mp-badge-dim { background: rgba(0,122,255,.08); color: rgba(0,100,220,.9); border: 1px solid rgba(0,122,255,.2); padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .mp-badge-cat { background: rgba(100,100,100,.06); color: var(--muted); border: 1px solid rgba(100,100,100,.15); padding: 5px 10px; border-radius: 999px; font-size: 12px; }
+
+    .mp-grid { display: grid; gap: 14px; margin-top: 14px; }
+    @media (min-width: 600px) { .mp-grid { grid-template-columns: 1fr 1fr; } }
+
+    .mp-section { border-top: 1px dashed var(--line); padding-top: 16px; margin-top: 16px; }
+    .mp-section h2 { font-size: 14px; margin: 0 0 10px; }
+    .mp-section p  { margin: 0; line-height: 1.6; font-size: 14px; }
+
+    .usage-tip { display:flex; gap:8px; align-items:flex-start; background:rgba(255,204,0,.08); border:1px solid rgba(255,200,0,.25); border-radius:12px; padding:10px 12px; font-size:13px; line-height:1.5; }
+    .usage-tip-icon { font-size:15px; flex-shrink:0; margin-top:1px; }
+
+    .ifnm-sub { font-size: 12px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin: 14px 0 6px; }
+
+    .muted-text { color: var(--muted); font-size:13px; margin:0; }
+
+    .back-link { text-decoration:none; font-weight:700; color:var(--accent); font-size:14px; }
+    .back-link:hover { text-decoration:underline; }
+
+    .breadcrumb { font-size: 12px; color: var(--muted); margin-bottom: 18px; }
+    .breadcrumb a { color: var(--muted); text-decoration: none; }
+    .breadcrumb a:hover { color: var(--text); }
+    .breadcrumb span { margin: 0 5px; }
+
+    .cta-card { text-align: center; padding: 24px 20px; margin-top: 20px; }
+    .cta-card p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+    .cta-btn { display: inline-block; background: var(--accent); color: #fff; font-weight: 800; padding: 12px 22px; border-radius: 14px; text-decoration: none; font-size: 15px; }
+    .cta-btn:hover { filter: brightness(.93); }
+
+    /* Pills pour les métriques liées */
+    .pill { text-decoration: none; }
+    .pill .dot { display:inline-block; width:7px; height:7px; border-radius:999px; background:var(--accent); }
+
+    /* header override for pages métriques */
+    .header .header-top { max-width: 820px; margin: 0 auto; }
+    .header-nav { display:flex; align-items:center; gap:14px; margin-left:auto; }
+  </style>
+</head>
+<body>
+
+<!-- ── Header ──────────────────────────────────────────────────────────────── -->
+<header class="header">
+  <div class="header-top">
+    <div class="brand">
+      <img class="logo" src="../logo.png" alt="Agile Signals"/>
+      <div>
+        <h1>Agile Signals</h1>
+        <p class="subtitle">Métriques pour équipes agiles</p>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <a class="back-link" href="../index.html">← Retour à l'app</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ── Main ────────────────────────────────────────────────────────────────── -->
+<main class="mp-wrap">
+
+  <!-- Breadcrumb -->
+  <nav class="breadcrumb" aria-label="Fil d'Ariane">
+    <a href="../index.html">Agile Signals</a><span>›</span>
+    <a href="./index.html">Métriques</a><span>›</span>
+    [EBM] Dans les grandes organisations,
+  </nav>
+
+  <!-- Hero card -->
+  <div class="card mp-hero">
+    <div class="mp-kicker">📏 Métrique</div>
+    <h2 class="mp-h1">[EBM] Dans les grandes organisations,</h2>
+
+    <div class="mp-badges">
+      <span class="mp-badge-dim">Team Engagement &amp; Organizational Agility</span>
+      <span class="mp-badge-cat">EBM - Ability to Innovate (A2I)</span>
+      <span class="mp-badge-cat">id: ebm_dans_les_grandes_organisations</span>
+    </div>
+
+    <!-- Définition -->
+    <div class="mp-section">
+      <h2>🧭 Définition</h2>
+      <p>particulièrement, les différentes parties d’une organisation</p>
+    </div>
+
+    <!-- 2 colonnes : résultat + impact -->
+    <div class="mp-grid">
+      <div class="mp-section">
+        <h2>🎯 Résultat ciblé</h2>
+        <p>Mieux piloter l’atteinte d’un objectif stratégique via mesure, expérimentation et feedback (EBM).</p>
+      </div>
+      <div class="mp-section">
+        <h2>📈 Impact attendu</h2>
+        <p>Alignement renforcé, apprentissage continu, meilleure probabilité d’atteindre les objectifs.</p>
+      </div>
+    </div>
+
+    
+    <!-- Usage note -->
+    <div class="mp-section">
+      <div class="usage-tip">
+        <span class="usage-tip-icon">💡</span>
+        <span>À utiliser comme signal (tendance), pas comme cible isolée.</span>
+      </div>
+    </div>
+
+    
+    <!-- Anti-patterns -->
+    <div class="mp-section">
+      <h2>⚠️ Anti-patterns à éviter</h2>
+      <ul class="bullets"><li>Comparer les équipes entre elles (contexte différent ≠ performance).</li><li>Fixer une cible arbitraire (target) sans comprendre le système.</li><li>Lier la métrique à des bonus/évaluations individuelles.</li><li>Interpréter une valeur isolée au lieu d’une tendance (et sans contexte).</li><li>Optimiser la métrique au détriment de la valeur client.</li><li>Faire des enquêtes trop fréquentes (survey fatigue) sans actions derrière.</li><li>Briser l’anonymat des réponses et créer de la défiance.</li></ul>
+    </div>
+
+    <!-- Si ça ne bouge pas -->
+    <div class="mp-section">
+      <h2>🧠 Si ça ne bouge pas…</h2>
+
+      <p class="ifnm-sub">Ce que ça peut vouloir dire</p>
+      <ul class="bullets"><li>Le système derrière la métrique est contraint (goulot, dépendances, files d’attente) : la métrique ne bougera pas sans agir sur le flux.</li><li>La mesure est peut‑être bruitée ou incomplète : vérifier la qualité des données et la définition opérationnelle.</li></ul>
+
+      <p class="ifnm-sub">Actions à tester</p>
+      <ul class="bullets"><li>Identifier 1–2 irritants majeurs (via rétro/1:1) et lancer une action concrète à court terme.</li><li>Réduire la surcharge (priorisation, WIP) et protéger du temps de travail profond.</li><li>Rendre visibles les décisions et l’avancement pour renforcer la confiance.</li></ul>
+
+      <p class="ifnm-sub">Autres métriques à vérifier</p>
+      <p class="muted-text">—</p>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="card cta-card">
+    <p>Découvre les problèmes d'équipe liés à cette métrique dans l'outil Agile Signals.</p>
+    <a class="cta-btn" href="../index.html">Ouvrir Agile Signals →</a>
+  </div>
+
+</main>
+</body>
+</html>
