@@ -1,0 +1,20 @@
+{
+  "subtitle": "Diagnostiquer les problèmes d’équipe. Choisir les bonnes métriques. Agir.",
+  "search_placeholder": "Rechercher un problème d’équipe…",
+  "filters_all": "Tous",
+  "filters_delivery": "Delivery",
+  "filters_flow": "Flow",
+  "filters_quality": "Qualité",
+  "filters_product": "Produit",
+  "filters_improvement": "Amélioration",
+  "filters_collaboration": "Collaboration",
+  "filters_management": "Management",
+  "filters_org": "Organisation",
+  "metrics_tip": "Astuce : touche une métrique pour voir sa définition et son impact.",
+  "hypothesis": "Hypothèse",
+  "action": "Action",
+  "back": "Retour",
+  "modal_definition": "Définition",
+  "modal_outcome": "Résultat ciblé",
+  "modal_impact": "Impact attendu"
+}

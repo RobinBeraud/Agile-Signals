@@ -1,0 +1,20 @@
+{
+  "subtitle": "Diagnose team problems. Choose the right metrics. Act.",
+  "search_placeholder": "Search a team problem…",
+  "filters_all": "All",
+  "filters_delivery": "Delivery",
+  "filters_flow": "Flow",
+  "filters_quality": "Quality",
+  "filters_product": "Product",
+  "filters_improvement": "Improvement",
+  "filters_collaboration": "Collaboration",
+  "filters_management": "Management",
+  "filters_org": "Organisation",
+  "metrics_tip": "Tip: tap a metric to see its definition and impact.",
+  "hypothesis": "Hypothesis",
+  "action": "Action",
+  "back": "Back",
+  "modal_definition": "Definition",
+  "modal_outcome": "Target outcome",
+  "modal_impact": "Expected impact"
+}
