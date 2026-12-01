@@ -49,10 +49,8 @@ Issues and pull requests are welcome. The most useful contributions are on the c
 
 ## Licenses
 
-This repository mixes code and content, and they do not carry the same license.
-
-- **Code** (`app.js`, `retro-engine.js`, `style.css`, `scripts/`, HTML templates): MIT License, see [LICENSE](LICENSE).
-- **Content** (the JSON libraries and the pages generated from them): the metric library draws heavily on *Le guide ultime des métriques agiles* by Jean-Christophe Pagès, included as `guide-metrique.pdf` and published under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The content is shared under the same terms: reuse it with attribution, not for commercial purposes.
+- **MIT** ([LICENSE](LICENSE)): the code, and the content written for this project: the signals (`data.json`), the intentions, the workshop library and the retrospective activities.
+- **Metric library** (`metrics-library.json` and the pages in `metrics/`): the metrics themselves, their names and formulas, are common industry knowledge and free to use. About two thirds of the definitions reuse the wording of *Le guide ultime des métriques agiles* by Jean-Christophe Pagès, included as `guide-metrique.pdf` and published under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Those texts keep the terms of the guide: reuse them with attribution, not for commercial purposes.
 - **EBM entries**: the metrics tagged `[EBM]` quote or adapt the *Evidence-Based Management Guide* © Scrum.org, included as a PDF and published under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ---
